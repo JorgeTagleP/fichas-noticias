@@ -1,15 +1,13 @@
 {
- "dia": "2026-12-01",
- "fichas": 2083,
+ "dia": "2026-12-02",
+ "fichas": 2153,
  "fuentes": 93,
  "criticos": [
   "Sullana (Piura)",
-  "Carhuaz (Áncash)",
+  "Motupe (Lambayeque)",
   "Zarumilla (Tumbes)",
+  "Carhuaz (Áncash)",
   "Tumbes (Tumbes)",
-  "Chongoyape (Lambayeque)",
-  "Paita (Piura)",
-  "Casma (Áncash)",
-  "Huaraz (Áncash)"
+  "Chongoyape (Lambayeque)"
  ]
 }
