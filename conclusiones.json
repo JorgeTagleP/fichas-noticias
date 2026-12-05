@@ -1,0 +1,4058 @@
+{
+ "generado": "2026-12-05T18:41:43.767Z",
+ "lecturaFichas": 2211,
+ "analizadas": 1886,
+ "aviso": "Noticias de prensa, tal como las publicó cada medio. Sirven para priorizar la atención; las cifras oficiales son las de INDECI, SENAMHI y MINSA.",
+ "frases": [
+  "Ejes del Gobierno con más noticias de problemas: trabajo articulado y unidad («un solo puño») (13 de 69) y respuesta humanitaria ágil (13 de 89).",
+  "Prioridad para salvar vidas: Sullana (Piura), Carhuaz (Áncash) y Tumbes (Tumbes). Señal principal: inundaciones urbanas, huaicos y quebradas activas y desborde o crecida de ríos.",
+  "Por departamento, las noticias de peligro se concentran en Piura y Tumbes; muchas no nombran el distrito, así que hay que confirmar con el COER dónde está la gente afectada.",
+  "Riesgo de aislamiento en Carhuaz, Chiclayo, Chongoyape, Huaraz, Canoas de Punta Sal y San Cristóbal de Rajan: abastecer antes del corte de vías.",
+  "Aumentan las noticias de peligro en los últimos 3 días en Sullana, Carhuaz, Tumbes, Chiclayo y Trujillo.",
+  "Aviso rojo en las noticias de los últimos 3 días: «Ríos en Piura y Tumbes en alerta roja por riesgo de desbordes» (Gestión). Confirmar el aviso vigente en senamhi.gob.pe y activar la evacuación preventiva de las zonas expuestas.",
+  "Salud: Áncash (36 noticias de dengue, 1 de leptospirosis), Lambayeque (35 noticias de dengue), Piura (22 noticias de dengue, 5 de leptospirosis), La Libertad (27 noticias de dengue), Lima (11 noticias de dengue), Cajamarca (4 noticias de dengue) y Tumbes (2 noticias de dengue).",
+  "14 noticias recientes señalan brechas en la atención; la más reciente: «Varias zonas de las regiones de Piura y Tumbes, en el norte de Perú, amanecieron este sábado inundadas tras una intensa lluvia de cinco horas provocada por el fenómeno de El Niño. La emergencia obligó a movilizar a efectivos del Ejército y de la Marina de Guerra para evacuar a los pobladores y drenar el agua acumulada, mientras los vecinos exigen la presencia de la mandataria Dina Boluarte en la zona.».",
+  "53 cifras de prensa difieren de la oficial; usar siempre la cifra oficial."
+ ],
+ "ejes": [
+  {
+   "id": "vidas",
+   "nombre": "Prioridad nacional: proteger las vidas",
+   "cita": "«Lo que tenemos que cuidar y priorizar son las vidas humanas». Se identificaron 1800 puntos de riesgo y se priorizaron 536.",
+   "fuente": "El Peruano (diario oficial), 15/10/2026",
+   "url": "https://elperuano.pe/noticia/306932-presidenta-fujimori-anuncia-importantes-acciones-del-gobierno-frente-al-fenomeno-el-nino",
+   "menciones": 27,
+   "recientes": 11,
+   "estados": {
+    "En marcha": 5,
+    "Con problemas": 5,
+    "Mencionado": 17
+   },
+   "porDep": {
+    "Tumbes": {
+     "total": 4,
+     "problemas": 1
+    },
+    "Piura": {
+     "total": 12,
+     "problemas": 3
+    },
+    "Lambayeque": {
+     "total": 2,
+     "problemas": 1
+    },
+    "Cajamarca": {
+     "total": 0,
+     "problemas": 0
+    },
+    "La Libertad": {
+     "total": 6,
+     "problemas": 1
+    },
+    "Áncash": {
+     "total": 2,
+     "problemas": 1
+    },
+    "Lima": {
+     "total": 3,
+     "problemas": 0
+    }
+   },
+   "compromisos": [],
+   "problemas": [
+    {
+     "id": "USF-N-261205-0004",
+     "titulo": "Varias zonas de las regiones de Piura y Tumbes, en el norte de Perú, amanecieron este sábado inundadas tras una intensa lluvia de cinco horas provocada por el fenómeno de El Niño. La emergencia obligó a movilizar a efectivos del Ejército y de la Marina de Guerra para evacuar a los pobladores y drenar el agua acumulada, mientras los vecinos exigen la presencia de la mandataria Dina Boluarte en la zona.",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlJDMDlTTV92WkF0OW83WDNNTHdFYzdvSVVEcnM5aHFjUmkybVZtcTB5ekVjc0FYeXA1N2JXcm9xQTVpRHBhLWs2YVU1UDAyUVcwYml5NkEwaWkweHRHV3JvQlE0QXVqQ2lZcG8zZ3RiSzZWNUd6VHBkQ2tLTzlpclp1a0tOX0NPYnhPMDVablpJdlFvb3ZmVFN6OEhmY3lKTlhBYjFtejN1RXUweHFKSnV5Nkw2dHRfLUY5aVphdFBCY0Fub255Vmk4c1Q1aFMtcXc2d1hDTzdHYlNPTGNZ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T18:06:04.000Z",
+     "senales": [
+      "damnificados",
+      "inundacion",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261201-0616",
+     "titulo": "Ríos de la provincia del Santa: detectan duplicidades y retrasos en obras de prevención",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUV2N3hQWktVdnN3bWY0eWJ1YzV1SnktWGhLdVQ5MFpDYWNfMnJSSEZvWWRfbVpSSVNRa2VvVkg1Y0ZRYkgyX2lIUkF2MWNUdjZxUk5KSDNwTHlDbXJwT19NbUdWampUMU81Q1dfd0tmdWo2NVEwMElyRHBVdFloOHNzT0VUcnJLRFhCODNsN0kzRmFONENMUFh2bmJ6bGlhREl3NGRmTGxsd1BmVmprSWZVaTRmQQ?oc=5",
+     "medio": "Radio RSD",
+     "fecha": "2026-12-01T19:56:47.000Z",
+     "senales": [],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261128-0881",
+     "titulo": "Lluvias golpean Lambayeque y Piura: miles de familias afectadas y cuestionan falta de prevención",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUDVlYWFxZ0dza1VKdHRmRk1MSUZLZFJwTkhEUUVaZUlxX0R0SkZVamJCWExwMmRYZTdVdHpHbDlzUEF1Y2JoVEJkNWJmLWVRZmVyV3E2bVR4REx2RWw0QlBuM2F2WE5vMEo3c000eWM0d0h6STVuWnZrZW1tb3YzdzNraVJOcFdnXzBBb3NmRE5lUWh6SV94VmN6MGdKYVBXM2R6WXJucXozNjlYOTNKdTIyMFg4bTN6TTU0Zmd1eHFsM1FPb0FGdjJDdGw?oc=5",
+     "medio": "radio uno 93.7",
+     "fecha": "2026-11-28T03:17:53.000Z",
+     "senales": [
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    }
+   ],
+   "avances": [
+    {
+     "id": "USF-N-261205-0038",
+     "titulo": "Beneficencia de Trujillo refuerza la prevención del dengue y fumiga el Cementerio General de Miraflores",
+     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYVZBNVBtYkFOTERXMWVaYk1jVzFxcUlFbzJRMDBWOXRnWnlHb3NPQkZubmhGcXRCZ3lsR1pRNFZiTTRIWkdoZTZMVkZnX2FDanlZQ3MwQk1sVVVfZWtBU180Tk9UUlYxQ3ZaNDZYeUgxaTBXZDdpVHNMc0VvdnVRYnlmbHhWbl95YVFkS0ZHNkdQUGgwM0Y3V3pXMGtJMFVQTXA2S0IzVW0wb0RyRU9kc2h3MnVSQTZ2cnJ3SmtNT1BQTllpaGlKeUM2STgzT01qWHl1RTZmTlQxcTc1VWlzWF9jeFBQV2xlM2UwcEM1RDQ3TTVhaUlMS1E5LXhBNFk3dHpz0gGXAkFVX3lxTE81My04SGk1YTRXVkVnWm1veUh6YlpDR3hLdjhRNGk3amFDVjFnTDh6STRzQlBrdFA5cE04cHBETTVCd3dCdklTUERQTDROMG92M2xKZ1FsdjVQMWl0U3RHZjBvSmxEUHp2cjBwY09Vc2ZIamcwejE5d1MxS3dzSGRDR2plOTJEdUN3emMzRzFOblg2YmdtYTZDV1VvTnlkVXZlVFdqSjRxTmszTXV3Y2lEbElhd3lEOEJXdDFjSlpiNHZqaERIRTN4eE85WWJBaVBINENtd0lCbzUycFZjLUdaUzg3VEhSTjhrZzJOYkxWMk1jcEdKQnlrRmRWMjktUm42bHBYY1lMbUZGem5Jc2Q3SmFoX2NVVQ?oc=5",
+     "medio": "Diario Correo",
+     "fecha": "2026-12-05T15:17:50.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261204-0288",
+     "titulo": "Lima: conoce los puntos críticos donde se ejecutaron trabajos para prevenir desbordes",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmxybElRTm04TVpCRFJNeXBUYVJTZm5nWS1ITmFJbjdaNWZOWmJ3Vkx2a2dKUUVuMlc2dkg5T0pLbHhVX0NDU1FMdG04UHI3ck9XNDYtaW1aQnRXdy1zcVFBQUVMeEpOT3B6ZnRfOWFtMGpDV3AxeEFrVjFoZWdyQm14cHdJU3N2RTFvZHFxa2loVVBzUDM5eWJkTHlNRGMyVXE2STNleW1qTGptMkdScXNvMzlrMnA3UXNXbGNzWWtISzI3QVA3OUZjaw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T07:10:21.000Z",
+     "senales": [
+      "desborde"
+     ],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261118-1435",
+     "titulo": "🔵⚪️ El río Tumbes alcanzó un caudal de 1.399,36 m³/s, superando el umbral rojo de crecida, pero logró mantenerse dentro de su cauce gracias a los trabajos de limpieza y descolmatación ejecutados por la ANA. Estas obras permitieron evitar inundaciones en zonas vulnerables como Polvadera, pese a la erosión registrada en algunos tramos de las defensas ribereñas. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.at/zFWry",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTmo4VW8yeVBUUVZ0WlpCUTVSSkZGMWZqV0syWExiejF1SkpKalkzbkNQbDJWcFRvNG5HLWtkeWxGcDFhcG9iNFN5UFFBV3ZKMThESkFDTjF1Nk9zS3ByeXd3LTdkR09LaC15cHNNR18xTFVHUTdnMXhUcXlIbGl0NGIyMVFIYXQ2QmdXYjBmREdQUTJNUHFHUWdBV0tNNTNlWW9OQmY4T1NXU2MxMkU1OVFoTXVBeUR3ZHlxbmJVS0V3Zy1QaERaWW0xWmoyMjdRR2RhX25XOFNocFQ5bXRZWHgyaHBqYlpZazI4Y25YSGpaOGxWemU1Wll1bw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-11-18T08:00:00.000Z",
+     "senales": [
+      "desborde",
+      "inundacion"
+     ],
+     "estado": "En marcha"
+    }
+   ]
+  },
+  {
+   "id": "articulacion",
+   "nombre": "Trabajo articulado y unidad («un solo puño»)",
+   "cita": "«Trabajando unidos y con un solo puño vamos a levantarnos». El Gobierno ofrece «una intervención articulada y simultánea en las regiones más vulnerables» y pide a empresas, instituciones y políticos sumarse.",
+   "fuente": "Presidencia (gob.pe) y El Peruano, 15/10/2026",
+   "url": "https://www.gob.pe/institucion/presidencia/noticias/1457275-presidenta-keiko-fujimori-ante-fenomeno-el-nino-trabajando-unidos-y-con-un-solo-puno-vamos-a-levantarnos-y-salir-mas-fuertes-como-pais",
+   "menciones": 69,
+   "recientes": 36,
+   "estados": {
+    "En marcha": 13,
+    "Con problemas": 13,
+    "Mencionado": 43
+   },
+   "porDep": {
+    "Tumbes": {
+     "total": 13,
+     "problemas": 2
+    },
+    "Piura": {
+     "total": 26,
+     "problemas": 6
+    },
+    "Lambayeque": {
+     "total": 7,
+     "problemas": 4
+    },
+    "Cajamarca": {
+     "total": 3,
+     "problemas": 0
+    },
+    "La Libertad": {
+     "total": 3,
+     "problemas": 0
+    },
+    "Áncash": {
+     "total": 11,
+     "problemas": 0
+    },
+    "Lima": {
+     "total": 8,
+     "problemas": 2
+    }
+   },
+   "compromisos": [],
+   "problemas": [
+    {
+     "id": "USF-N-261205-0004",
+     "titulo": "Varias zonas de las regiones de Piura y Tumbes, en el norte de Perú, amanecieron este sábado inundadas tras una intensa lluvia de cinco horas provocada por el fenómeno de El Niño. La emergencia obligó a movilizar a efectivos del Ejército y de la Marina de Guerra para evacuar a los pobladores y drenar el agua acumulada, mientras los vecinos exigen la presencia de la mandataria Dina Boluarte en la zona.",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlJDMDlTTV92WkF0OW83WDNNTHdFYzdvSVVEcnM5aHFjUmkybVZtcTB5ekVjc0FYeXA1N2JXcm9xQTVpRHBhLWs2YVU1UDAyUVcwYml5NkEwaWkweHRHV3JvQlE0QXVqQ2lZcG8zZ3RiSzZWNUd6VHBkQ2tLTzlpclp1a0tOX0NPYnhPMDVablpJdlFvb3ZmVFN6OEhmY3lKTlhBYjFtejN1RXUweHFKSnV5Nkw2dHRfLUY5aVphdFBCY0Fub255Vmk4c1Q1aFMtcXc2d1hDTzdHYlNPTGNZ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T18:06:04.000Z",
+     "senales": [
+      "damnificados",
+      "inundacion",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261205-0113",
+     "titulo": "🔴🔵 El alcalde provincial de Piura, Juan Cevallos, advirtió que las intensas lluvias de este 4 de diciembre complican Castilla, especialmente El Indio y avenida Irazola, donde el aumento del agua amenaza con inundar el Hospital Cayetano Heredia. 🌐Más info",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcVkxY1I0TWF2MlU5OUgxRkkxZE11WGRoV0J2c0dFaGhkQlQtVHdxY0k1U3h0LTJiSU1Pd19QQmJUOE4xMm1qczZ3d0hPWnVROGRpY3F6NmdkRVlzdVFJTnpxNE4wZXlKSGV1UzRncnhMbXdidTdOVC1iOGtlNG5OSkxaMldTTGo0c1RLWEl2SEprcHhXcWZTVDBEdDk4MjM1ZVNoT3VybUxmTm9makVYemFBWHZZLXZ0TlA3X2JWZ2NkWTZCME5EMWFON2JNU0pCTGEtVHZRTm9ZaFM5dWhOVXoxZXphUQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T02:54:09.000Z",
+     "senales": [
+      "inundacion",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261204-0224",
+     "titulo": "Piura: Defensoría del Pueblo advierte riesgo de saturación de servicios de salud y exige respuesta articulada ante incremento del dengue",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM2FUNlJHeko0bUNUeDlpV21xYkhOUVVsdlFlU1pYY1NWYXlRVzk4M0M5YnRNR0xoa1JhSGdWQ1k2UHU4REJsLUU2TXBKZEpZODdLOHF6cXYzdXgwZUFXTDI3Y2duM1l1Q1kwcXVHaUJyMVE1cVF3WkhmMkc4XzhJZFpIZ2JrWmlkMUN6RVU3YW55dmQyQmZieG85YWZkXzhEcmtDWTEzUktveGtCbXNjUXJiTHBGUVNVVUl4aHBGMVVfNXpidDdtWTZlQmtzekxJR18yM25fMU5rNE5DVnhfTDB1TkRoamFnUXRxRWxwT0RRSFFWd09FYW9n?oc=5",
+     "medio": "Defensoria del Pueblo Peru",
+     "fecha": "2026-12-04T16:03:15.000Z",
+     "senales": [
+      "dengue",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    }
+   ],
+   "avances": [
+    {
+     "id": "USF-N-261205-0049",
+     "titulo": "Marina de Guerra enviará vehículos anfibios para rescatar a personas en zonas inundadas de Piura",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTGJURGtrdFQ1RDU5cm11TmhHUklMRUZ5d01Ub3ZzbXlaQkdrbXh4U3gxdm9PVU9iNGZJbmpXM1c5VDRBNVhFdjhHdVRQMGpQaExZTUFNeHdJQmI0T2R1WUVoeTgzRE96N3RQdjFkSDMwcHhOUTE1MGhJd3VVazM0RzJQd0NlQUJhRVZtS3BVVGdRQTRhNVoyVzEyaU96bUlrQVVvOVA1dVBnUGIzQTRKU3F4ZEk1TkJkZjFMcW42SnA4YUl1TjdldFJselhoNmJ3QmsyRm8tcnBDeXNBNDJmd0tYNWV5NlpydWh1bzRhVdIB7wFBVV95cUxOTGJURGtrdFQ1RDU5cm11TmhHUklMRUZ5d01Ub3ZzbXlaQkdrbXh4U3gxdm9PVU9iNGZJbmpXM1c5VDRBNVhFdjhHdVRQMGpQaExZTUFNeHdJQmI0T2R1WUVoeTgzRE96N3RQdjFkSDMwcHhOUTE1MGhJd3VVazM0RzJQd0NlQUJhRVZtS3BVVGdRQTRhNVoyVzEyaU96bUlrQVVvOVA1dVBnUGIzQTRKU3F4ZEk1TkJkZjFMcW42SnA4YUl1TjdldFJselhoNmJ3QmsyRm8tcnBDeXNBNDJmd0tYNWV5NlpydWh1bzRhVQ?oc=5",
+     "medio": "Diario Correo",
+     "fecha": "2026-12-05T14:36:22.000Z",
+     "senales": [
+      "inundacion"
+     ],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261205-0119",
+     "titulo": "Piura: Fuerzas Armadas trabajan para retirar agua acumulada en las calles tras intensa lluvia",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRklaX190Q1J5NUFkZ0h3XzhrUThDNzVYVkxNQ0VpeUE4dzJqTFdEQlRKTWctVGxzbzdJTThUZk5ZejdjUEJXT0lVc3hsSmtiSTRaQWZOVXczVFYwUjB4XzBRanV3X2Z4alM5NUJHV3AtZnNGa2JES0llNWU4RFVWdFFmeHNlYTlCRlI1NUVudTlkc3ZqSnZ1SnlESURLWHZNTGUzX3htSE5fejFBRXdkOElCU3AxSmJ2UW9PYm92NmlJalZvZTJfQ1R1SS1HU1U?oc=5",
+     "medio": "RPP Noticias",
+     "fecha": "2026-12-05T02:18:40.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261202-0585",
+     "titulo": "El Niño en Tumbes: Ejército despliega 'lanzapuente' para restablecer el tránsito y facilitar el abastecimiento en Matapalo",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMGowUldMZEJLajBlcjNfb2FaRUR4UG96VWdvVnVvMXU4TFg2RHJMVmt2QzVhWWVQdlZYbE1QdFhUQlJIUncySzBBb1V0bkVvSEdQalprQklmV0dmdThIeWM3Y0FvellmM2xSSm5KdjRzZnJJX19Xcm8zZUZuNzZ3U21oTlpNamJ0SHA2SzBjR0NTQ080OWZjbjBHaVEtQnZSQi1jcHpKXzNaSnpjWWh4WUVJYmhYQS1zdWVVZ1FQbmpySng2TW5taUNqaERxekRDRnNmU0dXXzk2ZzJqUVROQzNobS1MQ21JRUYtYjlyZmlnQdIBjAJBVV95cUxQVEE5Zkd0MEQwQzVZUjJVeDE0c1F6QVFPcEI0bFVkdlk2N2hoN2dVT1p5aXp3X01Cb0dXa285V2p2bGhzVnRISF9WN3h6Nm9Yc2hnWlI1bFhJTDhPcGNRR2hsdWktb294VTJhVW9hclBGSnVGUTJyeDdIOEZXemh1WFpIQXhHX2RJOWNZV001SS1XaEZQWDNRbDhHbjloTHdjdURiMGFHc1VKNXJUeWFaV0IzZlJ0MXlKYUVIaG90dHp4bTZOX3o4b01aM1VCczMwSkpMRkhmZEhoMGRLMnpVUjhwRkNXenp1d3ZsRXNFX0dtODNLU3pESFBYbkc0TU4xWUhSRVJuLXhYNnNn?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-12-02T00:24:00.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    }
+   ]
+  },
+  {
+   "id": "prevencion",
+   "nombre": "Obras de prevención y descolmatación",
+   "cita": "«El río Tumbes está limpiándose a máxima velocidad. El río Piura casi hemos culminado. En Lambayeque […] se está trabajando en los ríos La Leche y Reque». Avance declarado: 70 % de los 536 puntos.",
+   "fuente": "El Peruano (diario oficial), 15/10/2026",
+   "url": "https://elperuano.pe/noticia/306932-presidenta-fujimori-anuncia-importantes-acciones-del-gobierno-frente-al-fenomeno-el-nino",
+   "menciones": 13,
+   "recientes": 5,
+   "estados": {
+    "En marcha": 9,
+    "Con problemas": 2,
+    "Mencionado": 2
+   },
+   "porDep": {
+    "Tumbes": {
+     "total": 5,
+     "problemas": 1
+    },
+    "Piura": {
+     "total": 1,
+     "problemas": 1
+    },
+    "Lambayeque": {
+     "total": 3,
+     "problemas": 0
+    },
+    "Cajamarca": {
+     "total": 0,
+     "problemas": 0
+    },
+    "La Libertad": {
+     "total": 0,
+     "problemas": 0
+    },
+    "Áncash": {
+     "total": 2,
+     "problemas": 0
+    },
+    "Lima": {
+     "total": 3,
+     "problemas": 0
+    }
+   },
+   "compromisos": [
+    {
+     "nombre": "Limpieza del río Tumbes",
+     "menciones": 3,
+     "problemas": 0,
+     "ultima": {
+      "id": "USF-N-261118-1435",
+      "titulo": "🔵⚪️ El río Tumbes alcanzó un caudal de 1.399,36 m³/s, superando el umbral rojo de crecida, pero logró mantenerse dentro de su cauce gracias a los trabajos de limpieza y descolmatación ejecutados por la ANA. Estas obras permitieron evitar inundaciones en zonas vulnerables como Polvadera, pese a la erosión registrada en algunos tramos de las defensas ribereñas. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.at/zFWry",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTmo4VW8yeVBUUVZ0WlpCUTVSSkZGMWZqV0syWExiejF1SkpKalkzbkNQbDJWcFRvNG5HLWtkeWxGcDFhcG9iNFN5UFFBV3ZKMThESkFDTjF1Nk9zS3ByeXd3LTdkR09LaC15cHNNR18xTFVHUTdnMXhUcXlIbGl0NGIyMVFIYXQ2QmdXYjBmREdQUTJNUHFHUWdBV0tNNTNlWW9OQmY4T1NXU2MxMkU1OVFoTXVBeUR3ZHlxbmJVS0V3Zy1QaERaWW0xWmoyMjdRR2RhX25XOFNocFQ5bXRZWHgyaHBqYlpZazI4Y25YSGpaOGxWemU1Wll1bw?oc=5",
+      "medio": "Facebook",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "senales": [
+       "desborde",
+       "inundacion"
+      ],
+      "estado": "En marcha"
+     }
+    },
+    {
+     "nombre": "Río Piura",
+     "menciones": 0,
+     "problemas": 0,
+     "ultima": null
+    },
+    {
+     "nombre": "Ríos La Leche y Reque (Lambayeque)",
+     "menciones": 0,
+     "problemas": 0,
+     "ultima": null
+    }
+   ],
+   "problemas": [
+    {
+     "id": "USF-N-261201-0625",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | Agricultores de Zarumilla, en Tumbes, exigen la descolmatación de una quebrada y la rehabilitación de las vías ante el riesgo de nuevas lluvias. Advirtieron que, si la quebrada se activa, sus cultivos de plátano y limón podrían perderse. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVHduanRPczVod3Jfb2FqZmQyMUJ6YTc3MWRkMlcxWWgydHBZRG5wY08xUmVmX3o2dGRjeWhfTkliOGVjX0V0aERKMWdkSGxPSTZCNzhNV09zYlJyWlBURWhJYUNreW5ucUg1TVFMUUt3N2tfOGpiMk1OdjdLVWxzVm1SUHFWaDZnVTR5Z2F0eVZ6RG9OV3d0MkNBR0RLM3VJaU5iekdPX095Nk5QUE1LN1p5V2VwRlhZbEdodXdEUlJOeEE4bXVfTlBaSjFMUzJBbEM5ZTlvSk1iMG9tUDZ2R0F1M2JjQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-01T17:53:53.000Z",
+     "senales": [
+      "huaicos",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261120-1315",
+     "titulo": "Piura: aumenta el caudal del río y vecinos anuncian protestas por falta de descolmatación",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJ0QWtXSW1LNVhRV09DWkYySE5oNW04OFNvZU9ha25NMDN4MldxZHhLUHRwUDBiR3NCS3N6dXZkMzRhWGNfRUpTdU9fci1DMGlxQWxxcDYwN2FSanh2bWF3TG5YaUtvU3dLS3JtcDJNUmRoaUEzY3NQR0JQYWc0OFlfdjU?oc=5",
+     "medio": "soltv peru",
+     "fecha": "2026-11-20T08:00:00.000Z",
+     "senales": [
+      "desborde",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    }
+   ],
+   "avances": [
+    {
+     "id": "USF-N-261204-0256",
+     "titulo": "Lima: Contraloría advierte riesgos en trabajos de limpieza y descolmatación del río Huaura",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQkRLMGhaNGt6eTJaVXl5MHZXeGN1MloyYXpobG1EVWJBSjRWNU04YWFfQm8wcHdiNEszX0UteDNLeG1fVnRzTHhISGx5VEVTbFdmRG8tcmdlaDh6LV9tcFB1RGdFSnZ1andPM3VpN3h2Smg1MVNaSnN3NnM5SHZUVmFESmdyT1VkLWszV3hnZzQ4Z3R1dndud182MHNCYUxvOXNndWN5SllydUJWeWFEc0FWcVo?oc=5",
+     "medio": "AGROPERÚ Informa",
+     "fecha": "2026-12-04T13:30:57.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261204-0288",
+     "titulo": "Lima: conoce los puntos críticos donde se ejecutaron trabajos para prevenir desbordes",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmxybElRTm04TVpCRFJNeXBUYVJTZm5nWS1ITmFJbjdaNWZOWmJ3Vkx2a2dKUUVuMlc2dkg5T0pLbHhVX0NDU1FMdG04UHI3ck9XNDYtaW1aQnRXdy1zcVFBQUVMeEpOT3B6ZnRfOWFtMGpDV3AxeEFrVjFoZWdyQm14cHdJU3N2RTFvZHFxa2loVVBzUDM5eWJkTHlNRGMyVXE2STNleW1qTGptMkdScXNvMzlrMnA3UXNXbGNzWWtISzI3QVA3OUZjaw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T07:10:21.000Z",
+     "senales": [
+      "desborde"
+     ],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261204-0320",
+     "titulo": "Refuerzan limpieza de ríos y quebradas en Áncash con maquinaria llegada de Lima",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFJHSlJTa0d2bldPYTBlcldpVnpFNnhtd0NXd2x3eXR6cUt1bG5uWDZrSWFjamY1Nzk2OFpkV0o1MjlNR1FmSkVqY241X1dNNC1aa29iLXRKcU1pZUNVWDYyY0NwQVU2YjlXWWxBbkgxZERkRXhzZGpBT2cta0toSjhTSk0tRDZua1JBVzB3a2lMVl9UWWNTN081eWF1WWQ2RzZZaXpaSk5KdktTQWxhcm44Zw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T00:12:00.000Z",
+     "senales": [
+      "huaicos"
+     ],
+     "estado": "En marcha"
+    }
+   ]
+  },
+  {
+   "id": "conectividad",
+   "nombre": "Infraestructura y conectividad",
+   "cita": "«Hemos enviado 20 puentes al norte de nuestro país». Además, 22 helicópteros y cinco buques de la Marina disponibles.",
+   "fuente": "El Peruano (diario oficial), 15/10/2026",
+   "url": "https://elperuano.pe/noticia/306932-presidenta-fujimori-anuncia-importantes-acciones-del-gobierno-frente-al-fenomeno-el-nino",
+   "menciones": 50,
+   "recientes": 22,
+   "estados": {
+    "En marcha": 10,
+    "Con problemas": 2,
+    "Mencionado": 38
+   },
+   "porDep": {
+    "Tumbes": {
+     "total": 7,
+     "problemas": 1
+    },
+    "Piura": {
+     "total": 16,
+     "problemas": 0
+    },
+    "Lambayeque": {
+     "total": 14,
+     "problemas": 1
+    },
+    "Cajamarca": {
+     "total": 2,
+     "problemas": 0
+    },
+    "La Libertad": {
+     "total": 2,
+     "problemas": 0
+    },
+    "Áncash": {
+     "total": 8,
+     "problemas": 0
+    },
+    "Lima": {
+     "total": 4,
+     "problemas": 0
+    }
+   },
+   "compromisos": [
+    {
+     "nombre": "Puentes modulares en el norte",
+     "menciones": 2,
+     "problemas": 0,
+     "ultima": {
+      "id": "USF-N-261129-0830",
+      "titulo": "MTC traslada cinco puentes modulares desde Lima hacia Lambayeque ante lluvias por el fenómeno El Niño",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeS12SWExRXczVVBNRnM4OTc1Vll6VFc4Ykk2a1VjeG9OOW93V2g0aFpXREtSdkIwMjhCUnFKZnZZY2pzSzBkdjB2MTltc09LRkM2UGlIUnJuSGJIRUl1cmNjdUYyYzk2Y3QxcTdWVWRnTWdtRDdla25PelM2ZlJpQ1pJbUt1dDJpQVdIVHJqUmJRQnQxNC13czZleUk3b1BZVThpRTJzbzhoNGcyT1ZxbHBCNUxKUmUzSXA1NWJnS09Hdw?oc=5",
+      "medio": "Exitosa Noticias",
+      "fecha": "2026-11-29T01:32:00.000Z",
+      "senales": [],
+      "estado": "Mencionado"
+     }
+    }
+   ],
+   "problemas": [
+    {
+     "id": "USF-N-261203-0362",
+     "titulo": "🔴🔵 #ExitosaTeEscucha 🎤 | Pobladores del caserío Capitán Hoyle, en Tumbes, denunciaron que están en abandono, aislados y que no han recibido ayuda humanitaria. El teniente gobernador de este sector, José Astudillo, afirmó que \"ninguna autoridad nos visita\" ni que han recibido apoyo de alguna entidad. \"No tenemos carretera, no tenemos trabajo\", agregó. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWDRVX0hrNzNlNlBzVTQ0TE1KYVYtVVpvaWUtQTA0VWZibzN6Y1RHbUIyU3FaaDR6b2lzOWEyWGhCNDdfUGhVZnV6MlBmakhEVmt5dFh3LTBRR2RxMHhaWEJFRXpFeXBhN296cmNBSGc4NTU5Q1R3d1BEVEhHcEJBMUZ0d2Vsa3E2bWRVaEs0djdlSGtaY19DNnlyc0c3b3l6YzlEeHc1dDRJc0ZCd3k3Q0g4UXY2ZC1LS3Vja2FnRnFGSklTREpZVW9QVkhQVGItOGxYT3lJb3hnQ0U2em40NnBMNVJrb1NUOGc?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-03T20:01:21.000Z",
+     "senales": [
+      "aislamiento",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261106-2170",
+     "titulo": "Lambayeque: Colapso de puente artesanal Sorronto deja aislados a cuatro caseríos en Oyotún",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFBaNDR6TkctaFlNT0w3Q0FuejNINDV2NjdIWnpWckc1Q3RJRkxveHZJT2IzeURjcktLT19JUDRXZnY0Mm1oRVB0OXl5dzBwWmRkOWtmemNieHdlMmU2am05YTNuQW92MWNyMDdVSHlNaENFMGVYYmpKQmJsZDdVQlFYTHdhbmJTcWw5RWUzbnZ5LVR5UVl3Y2lWUHFNdFR5SDFPYUVpbWU3dHlQLTR1eVFCdUFZc3M2ak9Z?oc=5",
+     "medio": "La Lupa",
+     "fecha": "2026-11-06T08:00:00.000Z",
+     "senales": [
+      "aislamiento"
+     ],
+     "estado": "Con problemas"
+    }
+   ],
+   "avances": [
+    {
+     "id": "USF-N-261204-0298",
+     "titulo": "Piura refuerza su respuesta ante El Niño: B.A.P. Paita llega con equipos hidrojet, vehículos anfibios y helicóptero",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNFA5azNQdmFkMjdWQ2F1U3JIQmtWUjlUc1Z1N0V0NFlGQXdsTXpLblQzd3VOQnNUTVdjRURhWDNWaTNOMll2Q05XMnd1NHNtSjAyeFJmenNueFF4azdSQVVfYXU4Wko3TWVKZUlQN0pWWW1zUi1GTTl4azVvZC1YakhxMW4zR3NqSGJ1NTF5NFFmdkVNRS1mY1hYcW95RWhDUFJhSGo4ZTFhTE9DMGhOd0ZkVl9jaVE4UEFwV0tCOHFLRWZsZUowWTVpVE4tb192MWxvYkxiRjVxTnItdVQ3SE1WNV9md9IBgAJBVV95cUxQci1kd3ZpOEJVUEZIclVuTVdjcEFXSkRoNG9ueUtZMDEyME51WFlyV3czVTBzVGJpTV9PQXVmX28tOGx3TnY3OW1Qb0hUMVAySUNwTjF4X2dadklWQjhNb2pYZFlMWFdxaFNORmVzNEdfbXVlMjVoTDFwYnBJSG1MRFdseTdnUThtYVU1emhpd2l5bnpuM09DWURJUFlycTR4N3RrelJLbU5VV180S1g5X2VReEUzaG5kcG00TVNRNjdPUG5Gc1NqZXU4YkpJbmUtbmh0dDltS0hsXzdVX1k3bllhdUo0bFJycm02bW1aU1lXM3RxMFNENG5TYm9OVmNT?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-12-04T02:51:00.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261203-0376",
+     "titulo": "¡Refuerzos por mar! Buque de la Marina llega a Piura con vehículos anfibios y un helicóptero para enfrentar El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXR0M2lEXzV0VVdqRHh2RWdXX29uY2VUT1JKRTZvdW1sOUJ4Wi1oOWREUkJIQlh2Wks3bUZmREtCaU84YUxLQUVFZnVweWNCV3Rrck5hRWw1YWVRUVNaZDdFNEtZN2dldTZEdldUX0JSVnc0bVJZODNvMUx1LThycXZUSW01WlJpSFg0UGlldDdUOWlqbFlJR2VuQkRfcGNGc2VmWnRqU2VSTkJkaDg4OVluRTZDZXRIZDdhc2xJY1U5dFd2ZmtvaGtEV2Jiazc4?oc=5",
+     "medio": "Perú 21",
+     "fecha": "2026-12-03T17:50:27.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261203-0384",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | El incremento del caudal del río La Leche registrado en las últimas horas ha dejado aislados a dos caseríos del distrito de Mórrope, en la región Lambayeque. El agua cubrió y destruyó el tramo habilitado para cruzar, impidie",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWUt4REplR19RdkhDMXFXR2VnN2xaTUZJbEtpanJUcUx4LVlfc2dqLVRPTV9QM0ZZUVQtRnZJTHB0eFdVN2dOUDJ1d1A5dFgyVS1Cd0ZYQWZibDI5RlFvM0c4cl84Zkt5a1NVRWdTckFSS1pPZGFFQTdSV05UUzZLYWIxZGRHWFZGNFFPOS1QOGhma0ctTlY1cGFGdzJvMTQzWXJORHdyM0puM25id09yM1NLaFRZN0ZuMkp2ZU1zQTd5aGZwMEpqbzd1em0xMVRtNU9zbW8wSHpKcDRuWkFRdUdXRjNxWlVQUWdJM21pcVp2SmZ2OC1IQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-03T17:05:20.000Z",
+     "senales": [
+      "aislamiento",
+      "desborde"
+     ],
+     "estado": "En marcha"
+    }
+   ]
+  },
+  {
+   "id": "humanitaria",
+   "nombre": "Respuesta humanitaria ágil",
+   "cita": "«Se van a construir albergues para 30,000 personas». Hospitales de campaña «movilizados en Tumbes, en Piura y en Lambayeque». Reserva de 5600 toneladas de ayuda humanitaria.",
+   "fuente": "El Peruano (diario oficial), 15/10/2026",
+   "url": "https://elperuano.pe/noticia/306932-presidenta-fujimori-anuncia-importantes-acciones-del-gobierno-frente-al-fenomeno-el-nino",
+   "menciones": 89,
+   "recientes": 45,
+   "estados": {
+    "En marcha": 18,
+    "Con problemas": 13,
+    "Mencionado": 58
+   },
+   "porDep": {
+    "Tumbes": {
+     "total": 24,
+     "problemas": 5
+    },
+    "Piura": {
+     "total": 37,
+     "problemas": 6
+    },
+    "Lambayeque": {
+     "total": 3,
+     "problemas": 0
+    },
+    "Cajamarca": {
+     "total": 1,
+     "problemas": 0
+    },
+    "La Libertad": {
+     "total": 23,
+     "problemas": 2
+    },
+    "Áncash": {
+     "total": 2,
+     "problemas": 0
+    },
+    "Lima": {
+     "total": 3,
+     "problemas": 0
+    }
+   },
+   "compromisos": [
+    {
+     "nombre": "Albergues temporales",
+     "menciones": 9,
+     "problemas": 0,
+     "ultima": {
+      "id": "USF-N-261202-0463",
+      "titulo": "Mindef garantiza albergues temporales ante riesgo de inundaciones en el norte del Perú",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOV9ObUlYQTlkZkFqLVo0NGRCSWRnRG5GaU40Ml9TTE80RXdHS0RTWkZtQ2NxVVRGTWFNWG9ORDlTUzBaRVR4UThwTUNvMVpCU0p3ODB2NmZqczd5cXFpZktJSDYwOWNCcWRLU213TzhkaVpRbU5ucVJfY015eURzS3ZudjAwZlVfc1MwbUpZMUFGMExMOGRvbUg0aE92V3hqTzQyTHRhclNZTlR4QkhHQW1YSDZwUDBJUDZxM0ItVmIxMXhDZWfSAeABQVVfeXFMTXlGQ2YwQ1EwM2ZnM0FRSzFYTTJCM2tuRmhhTkFDWW5qSHgzNVMtZlNPZ1JuT1loRUFlY203aUV4cExFUXhJVjJZRklITHhuRGFKaGpkYmIzTUhBak5XM28tbkVxeE52OFo1M2Jsc0dRM1FfeF9DRnd5SkxIaFRRQndwNDdyVTR4N2QtQlpFRURFd294N3p5dnBkVklLSUZCb2hndi14Sl9LN2t2b0lJWmJVeDlkRXlJekctS1FMVTJJSHZoRHNRVnoxd29KTE9RMTBiUlV6SUQ0bXRzOUhTcU8?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-02T22:42:00.000Z",
+      "senales": [
+       "damnificados",
+       "inundacion"
+      ],
+      "estado": "Mencionado"
+     }
+    },
+    {
+     "nombre": "Hospitales de campaña",
+     "menciones": 6,
+     "problemas": 1,
+     "ultima": {
+      "id": "USF-N-261120-1316",
+      "titulo": "Piura: Marina de Guerra instala hospital de campaña trasladado por el BAP Paita",
+      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFJPVnpWd0kyb19hZy1acjNma2M0SFZTY2F2SkZGM2c1MmlXMy01Z09jVnRCUExrY0FQdFdHVk5QdzNUc0htYW4xTWc0cVNuR2FWeDBpbGJlZnBnbHdPY1BudDJkSTdaWGxzdGZrQnlHYm1iSktYYk9wMnZPb0dnRXg1UE0wM2h1RU92MldhN25hd2U2UTg5MDYtOGFwa0lXV19sSw?oc=5",
+      "medio": "Perú 21",
+      "fecha": "2026-11-20T08:00:00.000Z",
+      "senales": [],
+      "estado": "En marcha"
+     }
+    },
+    {
+     "nombre": "Entrega de ayuda humanitaria",
+     "menciones": 10,
+     "problemas": 1,
+     "ultima": {
+      "id": "USF-N-261204-0273",
+      "titulo": "Exitosa Noticias. . 🔴🔵#ExitosaPerú🇵🇪🇵🇪 | En medio de la emergencia por las lluvias asociadas al fenómeno El Niño, la Fiscalía encontró ayuda humanitaria almacenada en un local del distrito de Veintiséis de Octubre, en Piura, donde también había agua e",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPM1VlR2V2Sk1SWk4tTlg0dTRZUDBBN1E1eVJEUXVIM2prX1lCZWw0dXhUdGk4RDE4WXRhdEdyZVRDeEJzc2Y4dWFJT2lGeS1icWRRdDVMdGk0aktRVFlrUmNic1k4RGVZcTFZbloxOElpRE1LUTRIbld0R2MzSWJBNm8zN2ZjM1NQUFRyOUl5VkJfZzd1RGJVME44QjFJX29TVWVuWko1N2doVkFRX1lybllPZk5vWXNXSjgzNE8xTHY3elBSa0dTR3dvbEV5bTlVRXVWdmZvTm1vemdyUzRmNFZDdHBadnpYMGZsNw?oc=5",
+      "medio": "Facebook",
+      "fecha": "2026-12-04T12:00:48.000Z",
+      "senales": [],
+      "estado": "Mencionado"
+     }
+    }
+   ],
+   "problemas": [
+    {
+     "id": "USF-N-261205-0013",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Vecinos del sector Los Polvorines, en Piura, continúan afrontando las consecuencias de las inundaciones. Los residentes denunciaron que el Ministerio de Vivienda llevó una motobomba sin combustible al lugar, lo que impid",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeVZpR2N4SWNON0wwRHMtQkdXakFxeWJwNU1Oak1Hb0tGbU9hMjJycGkxTkZMY1QtZmpkSTZZVHZNTzJwQlRwTmlZTDZmTWxtM1ZveWl1UzROTU9MZ1RwdDZxb0tMckZDbWRCLWhCNnhRaGd0QzZkbE5xNFdpZUc3UjR3UDNKYldBU25LR2R6NXZKbkxEQjlNbjR3azJqSXB3aTRaNDFHU1ZKRjRKYWl0NGN6VFZscG5sUDcxWlRYSzQta2Z2R0ZGNFYzQXZOUWUxX09yZ3BKZk9hTjk0M3c1RkVzLUkwQmdqSGVFelhjNHd1dw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T17:12:21.000Z",
+     "senales": [
+      "inundacion",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261205-0026",
+     "titulo": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Más de 40 viviendas resultaron afectadas por las inundaciones en el sector El Calamar, en Puerto Pizarro, Tumbes. Ante la acumulación de agua, los vecinos piden apoyo urgente con motobombas para drenar sus viviendas y evitar mayores daños. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSUE2cVdFR1pucVBlQW0xVXkwazk4NGFzSFpVbGdIN2xER2xPY2E2U3dQbDEyUDR0N3NDeGxlZWNFdDJRVU05S3YyclpwSE1jNTA0NzduTk40U1VjVnNwZ1VBTzdqanNVT0RFLU0xbjNXaHVmR2RjanVTNzlJWW9QcFRSNkZIc3l3Nk9lMG0wclBhbjgtcXlrMUJyTTVBN3RzZlRTckJJR0NKbUNHVFpKM1pDNUZMY2NvRnNEZXoyTlBabDQxTW1fWTJvVWFvbGpSZGhvVDdNWDNmZWY1M3hSSy1mZGZ1WjFvRHhYbkgxdW9laEFtZ0RmbzBERmVSNXJSNEhlQTBkZDE?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T16:05:28.000Z",
+     "senales": [
+      "inundacion",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    },
+    {
+     "id": "USF-N-261205-0029",
+     "titulo": "Piura amanece bajo el agua tras casi cinco horas de lluvia: vecinos denuncian fallas en las motobombas",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVUhuRjZTRTUtMkF3SXoyNkZ1cDdaOHNSUlRuQjNnZzZWRnM2UzZjcVBDWHdnX0RlOHgwNnpWeWI5Q2xSUFVDRDRhUkVBVzNiZ083R3hmSU1kM2JRM2hCa3B5N3NxMWd6TWFqUU1sdkNoZDlCSDA1WlJMclZTb1E3MVlYTWRvMXRjQnVLUlhqazhMWkExdVQ1dkNqY25IdHRfUy1PZnJKVHhpcVFRZk43UWI2ajJRdENfNjM2c3ZBUW1WTERkUi1fWjJOdUE4RkZKY1A5ZEpIblQ4aWNXTHB3TmJzT29EUdIB6wFBVV95cUxPeTBSV1dBQmU0VnVpQXgxdlVIbGhmaU9aS0d4Y1hNY09xMVhqZkZKQ2pMWlYyNEJNR3NRVGNkak9PWUFrQVY2NVR6ZDJCWWtZN1lDZkxMYWp0Tkh0Zm5ybGR1Z0hQa0ViZWdURDZwTEZJR2IwV09id2hsUVZSNWVMam9ZSkprejI0cjBkc25zM2ZVWmJmNzJkbkk1TGlZUFpYMTc4U0l5X2tRblVHTzJWX1VNclhJUGNFS0ZGVGdSNV9WbEJ2WXlOaUtLLWxQQXFzZHVNM0dQYTN1WXhzcHRkaW5aelVEMEhaRktJ?oc=5",
+     "medio": "La República",
+     "fecha": "2026-12-05T15:55:29.000Z",
+     "senales": [
+      "inundacion",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    }
+   ],
+   "avances": [
+    {
+     "id": "USF-N-261203-0351",
+     "titulo": "Piura: MIMP entrega ayuda humanitaria a más de 300 familias afectadas por lluvias",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0xxTzdSZFZ0NlJsemlYNlJRb3JFalVic0FpX3F4NWcxNVh0dkZyTUJJaHE3MUNfaHp4Umkzb2R1NDc1SllZeGp4S1FTVTZrWE1yRjRKS0tyUkdnYXNyejlwR0hXQkRtaGt4SGF6WmxoUzFfRU1vekVFWl9mb1EwWm8wcEpQcFpCX29vZG1qZ2xMOWhGekQ2UGJlbzFvLXlBek9EMFp2blZORklkeHFNQlhqcWplUzFLc3Q5ODVLdUNlQQ?oc=5",
+     "medio": "tvperu.gob.pe",
+     "fecha": "2026-12-03T21:04:00.000Z",
+     "senales": [
+      "damnificados"
+     ],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261202-0469",
+     "titulo": "Minedu entrega 37 motobombas para proteger colegios de Piura frente a lluvias e inundaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1FDZ3oyQktVMDcwdm5WNWRraW94V1Biam1EMzZHeTdENEJ1R1diSGpWUTNkclhVcE5BUzNVRnd6Y29hNUFZNlZfWFZ5VGNwY1htS1UyVmxZSDBveHRodkstbnZGZmpfMUhteTZjUmp5dG11a0FjZ0NiSVB1elFGb0J5bzMzZkQzWWF0REt4TE5JNy03ZXRGUFI4ZGFZTHNMUW9peVBERHVfTHpGbWpCUHBJQzhCTVI0RVVoWjRKT3ZoNHBQV0U4?oc=5",
+     "medio": "El Peruano",
+     "fecha": "2026-12-02T21:54:00.000Z",
+     "senales": [
+      "inundacion"
+     ],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261130-0703",
+     "titulo": "Papa León XIV expresa su preocupación por emergencia en Piura y Tumbes, y envía mensaje de solidaridad a damnificados",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVkR0TkxKOEpaUjlGUF96dFdfZ1Y4cW8tSjJrWkRreUYzajZEWmRYeUtkaHluTnE4UXB2bk42MGNOX1ZLaWw2ckMwcWpLLXdINUpFMjlwenFESW95RTJpYXRzRXF3OTBBVzlZdnhvRTVrbG44SGpGM013SHFPUVpDQmRxU05CY2RyV01TNjZ2RnBVU24zZTlqXzFlYlFLLWI5N2hGMWNhdzR5VzZRU2VmSkRWVEkwcE5GbW4ydTh0QVBWRDZCd0RQU1dZOWp0cHBsaU9vREcxZHFkOWc5eTVJZDVFM2g3NkoteUNWeDFGVnVkNElfdnpGV2ln0gH_AUFVX3lxTE15M3AxV08tMlVFNG1ic0ZMdzlFVWFucE9MQkhuUHRYbVdUay0zWTF6TXpXUnhLRzB6VFF5MTdwUE9lWXJfSF9KNkh2aERKWVJiUTVLazRtaDU5OTZDSWIwMjRXMkpYRDVqRUFIUTBteVFOR3BCV291ZmxiamRLcjBRNzJkeFB4cGFac0tiUG8xcnh1dnIxUDQ3eC1Iay1NSFNCNlpqZEtIbVE4NXZOSlJQdUZod1NEbGhmRFBkWGR4T3NMb1BzLURvVWw0N3ZhcThXVkpENGNJU25wc0ZKQjdRelo5LTFIRGpCVzdWc3lWZTdvbFFBaFpjUS1QVUg3Zw?oc=5",
+     "medio": "La República",
+     "fecha": "2026-11-30T21:54:54.000Z",
+     "senales": [
+      "damnificados"
+     ],
+     "estado": "En marcha"
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "nombre": "Inversión y soporte económico",
+   "cita": "22 decretos supremos y de urgencia aprobados, 14 de ellos por 2000 millones de soles. Fondo de Contingencia: de 800 millones a 10,000 millones de soles para enero.",
+   "fuente": "El Peruano (diario oficial), 15/10/2026",
+   "url": "https://elperuano.pe/noticia/306932-presidenta-fujimori-anuncia-importantes-acciones-del-gobierno-frente-al-fenomeno-el-nino",
+   "menciones": 17,
+   "recientes": 10,
+   "estados": {
+    "En marcha": 3,
+    "Con problemas": 1,
+    "Mencionado": 13
+   },
+   "porDep": {
+    "Tumbes": {
+     "total": 6,
+     "problemas": 1
+    },
+    "Piura": {
+     "total": 7,
+     "problemas": 0
+    },
+    "Lambayeque": {
+     "total": 0,
+     "problemas": 0
+    },
+    "Cajamarca": {
+     "total": 2,
+     "problemas": 0
+    },
+    "La Libertad": {
+     "total": 0,
+     "problemas": 0
+    },
+    "Áncash": {
+     "total": 2,
+     "problemas": 0
+    },
+    "Lima": {
+     "total": 0,
+     "problemas": 0
+    }
+   },
+   "compromisos": [],
+   "problemas": [
+    {
+     "id": "USF-N-261201-0625",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | Agricultores de Zarumilla, en Tumbes, exigen la descolmatación de una quebrada y la rehabilitación de las vías ante el riesgo de nuevas lluvias. Advirtieron que, si la quebrada se activa, sus cultivos de plátano y limón podrían perderse. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVHduanRPczVod3Jfb2FqZmQyMUJ6YTc3MWRkMlcxWWgydHBZRG5wY08xUmVmX3o2dGRjeWhfTkliOGVjX0V0aERKMWdkSGxPSTZCNzhNV09zYlJyWlBURWhJYUNreW5ucUg1TVFMUUt3N2tfOGpiMk1OdjdLVWxzVm1SUHFWaDZnVTR5Z2F0eVZ6RG9OV3d0MkNBR0RLM3VJaU5iekdPX095Nk5QUE1LN1p5V2VwRlhZbEdodXdEUlJOeEE4bXVfTlBaSjFMUzJBbEM5ZTlvSk1iMG9tUDZ2R0F1M2JjQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-01T17:53:53.000Z",
+     "senales": [
+      "huaicos",
+      "brecha"
+     ],
+     "estado": "Con problemas"
+    }
+   ],
+   "avances": [
+    {
+     "id": "USF-N-261203-0401",
+     "titulo": "Piura en emergencia por Fenómeno El Niño: ¿Cuánto dinero invirtió el gore y en qué se distribuyó el presupuesto?",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ3diZWRpZUstb3Z6QkpvTUhjckpkVTdfRWF3YzRpenY5d1p5ZlZ4YThEQThSSmtQdkdlLTVfTmRYVWJIQXlJQ1ptRDVjV1ktVXc0MzZZZG8waDZyZkc5TGFZZDJnZy1mWEVXNWtTVGhCRHd6OHlsNFlLNE5LTTlWVDVXblo4eFFoMmxlUTlHNjZVN2VRWjZPYWU3Q2RGVlB4WlZlOEJyWEtqOUQyVlVTMW1fRVdWVFFldzZvR2xLcTBvdGZxT1U1aUhGZkNyMkdEMWk1bWZVX3NOTklsb3dyaHZFa3rSAf8BQVVfeXFMTTd3dHA5WUVWcFVKbF9sREpsR2d4Mi03UGJaNGFrWjJaQVZSMG9wbWliQWtqbkVnXzBvOUtUZUpMNWRNNFdwWUtMVHNGY3ZkUFZtS1lKRWExa05maW1QZERpc2dYaGUyQk4zZXRQUU40dXZVNHM4Q0EyMTh2QVlQUEtpbkJjUzRnUVBaQ0pNMjVlMmNnenJxUDhJVGU1MHRTeDZwUDczWmlvV29KMGVHb19zMEd6UW9FWTJJbG9mRlBFbHFwM1JheTdKVnVwWE8xT0FkVGdlOEZpTTFjTENqeUN5NDRXN2Nwb1hrWkpRVXlITF90bVpucTlZQ0M3RHVz?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-12-03T14:49:00.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261202-0506",
+     "titulo": "Piura: Aceleran proceso de entrega de Bonos de Arrendamiento de Emergencia (BAE)",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSk5MMV83WFRSa3RCck1qOGxsWVRLdWpYeHNsVDNBcl95Vm9iOWlxVmxaQWdJRUt5V3FVbUFnWXY1SnFVYkZoYS1fOUJVZjVkN0taTG9BWVhnakdTSXV2NFJiMDVURlI5Y3dOc1Bfc2dSUHpNVnNLMmtQQ3J2Q0NPcGJUa3JWSGRqc0VLYkJhdGRWU2NFYXpubEYwNlFGVVBtQVNxRXVB?oc=5",
+     "medio": "Revista Construir",
+     "fecha": "2026-12-02T17:37:00.000Z",
+     "senales": [],
+     "estado": "En marcha"
+    },
+    {
+     "id": "USF-N-261108-2109",
+     "titulo": "Tumbes: entregan 230 motobombas para agricultores con cultivos dañados por desbordes",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNU01Y3hpVkV0VFlYY0xuVGluV1kzcS14UlJtM2pvSkc0TlotTTBYTUtkVGUwOVNQdzBhLXJLcU01TnJlcmlXdDhsdHhiTm02VTlhN3M4cjh6aE92TnV2LVRmUHk2WWlfRDJPYnJubVVDWmhPdDZDWXR6Sm1mV2lZVG5zM1B4bkpZYWVOdFRmNy02RkZMZ3JiSnA5Tk5TR0lMZkVvZmRFN2lnNlI1dDdEV2gtNXNDV2ZtdmYwdFpEZw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-11-08T08:00:00.000Z",
+     "senales": [
+      "desborde"
+     ],
+     "estado": "En marcha"
+    }
+   ]
+  }
+ ],
+ "prioridad": [
+  {
+   "nombre": "Sullana",
+   "nivel": "distrito",
+   "departamento": "Piura",
+   "provincia": "Sullana",
+   "distrito": null,
+   "puntaje": 299,
+   "menciones": 29,
+   "ultima": "2026-12-05T16:09:01.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 13
+    },
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 7
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 3
+    },
+    {
+     "id": "leptospirosis",
+     "nombre": "Leptospirosis",
+     "n": 3
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 2
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 3
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 2
+    },
+    {
+     "id": "electrico",
+     "nombre": "Rayos y riesgo eléctrico",
+     "n": 2
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Botas y guantes; no caminar en agua de desagüe; atender pronto la fiebre."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0025",
+     "titulo": "Segunda Elección Regional: ONPE reubica local de votación en Sullana por lluvias",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRDB4RUhJTi1USXFwSi1JSGxmaHY4c3pDWHpDbVhhRHUtVFNGZllCSlRmTmhOeTZHbjJTclJ1S2hBZ2ZjSmxXZjZYNDZ0bHJuQTZoN0cxdGFuVl9EU3lsdVp1MjlfREttX1hiazZDSFdndlN0c2pWVnR3eVlqVGpOTWJoT3hseS02VHd2TE0tM3BjT0dtWENob1lIOE15dVNFR2JBNVd5YVI4OVk2YktLRllFMEJpRTNXWHBTWXRueWx0b21YT1N1emJKdzRiamtib0hXSw?oc=5",
+     "medio": "www.radionacional.gob.pe",
+     "fecha": "2026-12-05T16:09:01.000Z",
+     "senales": [
+      "damnificados"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0121",
+     "titulo": "🔴🔵 Con este deceso en el hospital de Sullana, la región Piura alcanza 23 muertes y supera los 23,000 casos confirmados de dengue, escenario al que se suman cerca de 3,700 diagnósticos de leptospirosis.",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUExJMkIwdnJZQUE1Y0xDUHFOb3lncjR0bGVhWWk4akJkSmlUdjZRdkp6dFRBa0o1TUlXLTcySjkteVhVOHR6anZZd1M4Nk1CWE1iY1E2aVJpTlhKRlZiV2pxYmJvOWpjNUl0ajZsU1BDR3dDNGtNTGJDdnAtNDRWb1U1aU1nM2RZanFncnFqRGU3dnltN0huQlBZbEtORGJ0VDV6TVhSckJ5NnVJM21Qa0RoaHMtNVRuMWMydFBuLWpvMTNxWWNQVHQ0SGNKYzRNYTI5TmpNRGdYeHJLWnRzUGVEaWk?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T02:14:17.000Z",
+     "senales": [
+      "dengue",
+      "leptospirosis"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0232",
+     "titulo": "Joven embarazada de 18 años muere por dengue tras no conseguir cama UCI en hospital de Sullana en Piura",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcEdBdTZ4VVJKWFNfeTNHVnpxTDZUNmxRRTkzYThvOHI1MEl3TlNlbERxM0VFWXJncmk3OVBsYUxTYldiRHNOSE4tdHFFT0xSQXo0Y2hLTm9nY1VqX3hLNFJUSGwwdTRYWGNUTHdHWXJ6bXZPdklMYnVXb1d1OVNKNTYwcHlMRmtJTzZsaXF6T3E2dGg3SWJENmE0TGlHaFFKTFdlTEZqcWRUUVRwd2dYeTBraWhQazZFd0x5UV9IdUM0WWVDOGdGeTczWFR4Tm1waHhrR0N0dXZtNGpmZlpZQndNYVc1U1HSAewBQVVfeXFMUElkd0xLVDQzcHFfVFlOYmhSWEVSNGw1LVQ2RmdPLUxoVmF6TEluY1c0WHpucjVkUVkxQThqZjIwc0lVbVhyb0JoV3VPNEl4N0tmckxUMzh0WE9MX3NsT2EzbUxrOWtxeWdSZkxYb3cwWmRVbVhibDQwVHZvd0tDcXl1Q0RjVTNRUFFfcVVyY1BHTTRDVUpjZmh5RjFRYlZJbGpydG5Pc2ZWVHMyWElxYktqc0pVcVU0RE9sMUtYMkNXTTZ6SXpoTFZOWHVjRGRuYndSUjVyTTFPN19qSGgtbXRDaXhISHc2Ml9EUWc?oc=5",
+     "medio": "La República",
+     "fecha": "2026-12-04T15:10:20.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0258",
+     "titulo": "Muertos por dengue en Piura siguen subiendo: madre gestante de 18 años fallece en Sullana",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc3FRMnNxRHZkTmpuQW83c1Z3OUU2aV9BSHNNTndBdHhjVDZfeVZIQ0hYOHdDcU1SSEZ2eHBFaTltLTlfR3E1Sl96OGhaVUZiTUJMVUtaeHktQnNUQXZaUHVmNWVYWG0weWpUbTltUTBwd2g4dXdUQTNKMi02eTZISi1jQXhUT1ZMaXBicW9zdm1yU2ctZzBPYzBQVzkwMEcxTzJHazc2d3RwZWt2RmZzRldNa0sxNkR5Y1hDbEdUMUIxVnd2ZnNDSWZxMF9xLWlsZ1VBRNIB6AFBVV95cUxOU2VLczdtaGlicm1xT3lRTEtrNXpEbFBjaUpiZy1wVVBWaE96N0lQdGpDWnBxUjZZUmxPbkI4XzhJSllnZkxxVkpOSDdQRXMyZGR5S193TDRENFdpSWlQUFlpMnYweUVqcTZXdXQxZkVua1BYdEotVlQtd095S1dvUk0ybVJLV3ozZ3ZfWWZxazA1NHZZUXl4QXlVZkxDWThBWkdUWlRBbWkzVmQ0Z0w2YXNkWWZDQ0k2U1c2eDkyRmlOQnpMV29kZ0k5VjVMQTlnT1BqdXRJMUZpTkluaDRIdF9WN1FYenB1?oc=5",
+     "medio": "El Comercio Perú",
+     "fecha": "2026-12-04T13:29:40.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ],
+   "prioridad": "Crítica"
+  },
+  {
+   "nombre": "Carhuaz",
+   "nivel": "distrito",
+   "departamento": "Áncash",
+   "provincia": "Carhuaz",
+   "distrito": "Carhuaz",
+   "puntaje": 275,
+   "menciones": 11,
+   "ultima": "2026-12-05T02:10:25.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 9
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 4
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 3
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 1
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Llevar ya víveres, agua segura, medicinas y combustible; asegurar comunicación por radio o satélite.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0123",
+     "titulo": "Carhuaz: Derrumbe por intensas lluvias restringe tránsito peatonal en tramo Carhuaz–Cajamarquilla",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2o2VHE4UnRvR0dhNkREU2dIVVZodTVsSnAta0pTcXV5bjE1NHBINnVDN2FfVk16LWRDNnRnOE9BSW1iSHV6SHdPSFFWRzhGa21kYXprRWpURWE2V0FXZzBhbkEtMVdNRXJJNUswU3lXTWx3VEZyc0dULVlHQjJodnJSa2ItZkNWZzV0VjBjczJGREpNVm0tQ3ktWnFMc2pHYzJxVHBKNDU3a19jSEF6V1R3anF1MWZaeGVoWE43UnYyYzBsdXJUZXVqLWY?oc=5",
+     "medio": "Ancash al día",
+     "fecha": "2026-12-05T02:10:25.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0200",
+     "titulo": "Carhuaz: derrumbe restringe paso peatonal hacia centro poblado de Cajamarquilla",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXVvZEpHUHpGM0lxMFNQa2VvSFAyX2dPa045eDBNYUtyVzRTVHNZS1VwdE9waXV6bTNqZWVzQTJMcHJwMThiQWJ4OUc2Zk9RN3lVRXZYekdOeGxVenFKdld5dnV5NUpVZ1hQM0xQOUZ2ZzlvTTdEZkU0eDJUTmpzZ3FHMDZiLUlOam9hTTMxTEZYTG91VVBQQ01RUmlFQ2d6WTBYaXZLQVJrNGM?oc=5",
+     "medio": "Radio RSD",
+     "fecha": "2026-12-04T18:50:22.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0308",
+     "titulo": "Lluvias intensas Carhuaz: desborde de río y precipitaciones afectan viviendas, colegio y puente en Marcará",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVW9Pd2lLT1RiYS1Yb2VWd3hsMHRRVnhJWUUzUHo3OWZROEFId2FBMU9MeVFjNy1Yb0NQNGx1VTFBNWFpWWdaaVpUbkNGUTlpcVZmU3B5X0xOWDJvd1lKY0VFOUsyZzJXN2d5b3lxZlNyTUk1ZTFiV2xJQTN5TlczNjJxR0laSTNFVXp5OWhqTG1QRExqNXk4NllmSGZ5eEk?oc=5",
+     "medio": "luminanoticias.pe",
+     "fecha": "2026-12-04T01:41:37.000Z",
+     "senales": [
+      "desborde",
+      "damnificados"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0333",
+     "titulo": "Áncash: lluvias y huaico afectan 5 viviendas y servicio de agua potable en Carhuaz",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3prZjlTLUN1TUpXUTlMZFlDS1ZzVTFQMVg0LXVQZWI5R1pOZ3dCRVdTWEMzUDdRalNDWjdpLVc4OVVyNGNEMkNkT2lBVW5haUdhX3JsVUtKSjhXT1M4TEVtbkdmTnUzU3BTNGN6bjlIdEhLbklocUZibVZocEFMcHpmaUpsR3NnWFRRQjJvSUpFeWJ4d19HaXRtNzFzYU9IcEJZODh2bnJEU0U1MGFV?oc=5",
+     "medio": "Radio RSD",
+     "fecha": "2026-12-03T22:47:41.000Z",
+     "senales": [
+      "huaicos",
+      "damnificados",
+      "agua"
+     ]
+    }
+   ],
+   "prioridad": "Crítica"
+  },
+  {
+   "nombre": "Tumbes",
+   "nivel": "provincia",
+   "departamento": "Tumbes",
+   "provincia": "Tumbes",
+   "distrito": null,
+   "puntaje": 173,
+   "menciones": 22,
+   "ultima": "2026-12-05T17:38:47.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 19
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 4
+    },
+    {
+     "id": "muertes",
+     "nombre": "Muertes o personas arrastradas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Señalizar o cercar el peligro que causó la muerte (ríos, reservorios, zanjas, cables)."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0008",
+     "titulo": "Puerto Pizarro registra 143.9 mm de lluvia en 14 horas; río Tumbes supera umbral rojo",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRk9Ec19OckRYZFBid1lGcGZlaDYycUx3YUtSQzk1alVGUkZLYjdPZTRrMjUyVmtEQTdnYVpHd2V4eHdzQ2J2djE2ZTF6dktnVUNPenBLR1M3RzFUY3FLNHp1MXdIRFlyQkNEd2RBLUZVaERjVGphMks5elI3d1JHdDE4Z2k4Y0FNbEl2UHRXUjFqWlBkbm00UlplemVZZkV5QXYzUm1GU3pCOWpfbGxramkwbmhWa2M?oc=5",
+     "medio": "Crónica Viva",
+     "fecha": "2026-12-05T17:38:47.000Z",
+     "senales": [
+      "desborde"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0033",
+     "titulo": "¡Alerta! Río Tumbes ingresó al umbral rojo y hay riesgo de desborde",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnBUZ1oxT1dBZktWMGU2YzlldVlVd1BjTlNRbmg3YXc3cklKbF9kcGhpUF95c3QtbEhybEZiektWUDlUWlItdmNmeG0wdDBxcmVoWUJJOWxGaFBGSnJIcHVLSXJyYTZhS1NacENsdkJvclVpdzlmSVZYNzVoZVNHd0JEVnRlWC1Jb2E5dEJJMU9HZjdvVWxfOXNtclVON0I0OUZ5TVV5WkVMbDRib3c?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-05T15:36:01.000Z",
+     "senales": [
+      "desborde"
+     ]
+    },
+    {
+     "id": "USF-N-261129-0819",
+     "titulo": "Río Tumbes baja su nivel y el agua se retira de zonas inundadas",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZy1VX185M1I2QlNTM1lJQ1BTaHJZUjJ1MlAxN01NYW5ITF9iZC1aY0pnT1B3ZEFfNldJdEpDY2FNV2RYVkoxOVJZcVB3R2xtdmVrREJXZ09mSm5BR2lHVmRsZ2tlaDZDdEc1UTZqM3hZelJQTExUdFpwMkRxU2dZRUxRYUdBZW5IWlFGNXpDV19rU2lSLWk2Tk1kdC1xRTZJcFBsWUJRdDlQQWd6Z2c?oc=5",
+     "medio": "tvperu.gob.pe",
+     "fecha": "2026-11-29T14:21:52.000Z",
+     "senales": [
+      "inundacion"
+     ]
+    },
+    {
+     "id": "USF-N-261128-0848",
+     "titulo": "Poblado de Cerro Blanco se inunda tras el desborde del río Tumbes",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTFnb1BiZnd5T0xsMjVJRTFWb0paSXljWWtwUEtUaGM3NDhTT2JzRWM1dWFXc25NWXhZNTlOUUNIc3UteHNPRFB4c2NVZHNXWEVKYVhWbENXZFFRUEdIT1gwalFiRUM5bkFmT2lVU2p6LWxnak82WEJTX2NHcUZpbVFYTzNEVGlXNkVQNlAtbWVxS0tXd0VJTzhSLTg4Y3ZxYktjUDVoVHpSS3N2WllBVmprdVpTeTg?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-11-28T18:32:05.000Z",
+     "senales": [
+      "desborde",
+      "inundacion"
+     ]
+    }
+   ],
+   "prioridad": "Crítica"
+  },
+  {
+   "nombre": "Chiclayo",
+   "nivel": "distrito",
+   "departamento": "Lambayeque",
+   "provincia": "Chiclayo",
+   "distrito": "Chiclayo",
+   "puntaje": 140,
+   "menciones": 8,
+   "ultima": "2026-12-05T13:48:04.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 4
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 2
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 2
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 1
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Llevar ya víveres, agua segura, medicinas y combustible; asegurar comunicación por radio o satélite.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0060",
+     "titulo": "Fallece el vicario de Lambayeque tras registrar complicaciones de salud por dengue en Chiclayo",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVXF1TXc4WGI3Um9NeXlCV1JKMUlkdDdHWUxYMkstb0JELWYyQzVpYU96VWNzeFBjUWdvR0hLTmFIQlhIQ1RlR2lPSTdLNzR0cmdOYjg4YUN2ODE5OWFBTnc5dHUxSFlIVHZBcmh6akpYTDhNRkZGYnVob0VLYUlMcmJ3dVRjclZIbmdIQWZWQTh1dHg0b2tYY0xnYWs1MlhNNW9NaFVRNHR3NTdEcWc5VzlEamNrdWRUYUZSYlZnMFlUaU96SnBsMGVoV1FFNkRqdVhYLUV4eUczV2JHdUctbTdVa9IB9wFBVV95cUxQTzBRMUtBc1ZvU1I0aC1lMFAtNWZmSHlUbDZ1S0ZnYldCcmwwWUZVN2NZb0RMT212OFFZNnR2TnQxVUVtdnpUMktTZ1ZrMl9TbElNX1pJbmNtbTJ0QmRieW1iTHRJMi1xTDlud3NCSkVRRzduRml2c08xUURPS01RdW80dEgwa3NiOEo5elcxYkhKXy1kX0NrTURxZDUxT2d2UTVDMmFsaFJUd2RJVEtDRVk4dkJCTW9ja21HaEhMMnJsVEk4VHNXaXJBUGIzbzlpRElpdjNRTFQxYlM5ajVFMXlkdmVMMkFnUEhCVFVwYy1tNmxjMVVV?oc=5",
+     "medio": "El Comercio Perú",
+     "fecha": "2026-12-05T13:48:04.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0067",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En Chiclayo, la quebrada Badén Juana Ríos disminuye su caudal y permite recuperar parcialmente la transitabilidad en el distrito de Chongoyape. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONjdFcWlHTkFkd3NyU3J3RFZDN0ZlTGIwSDJLWTRlTE55LWRUdGlGVXNfakpUenhpWTBpTnBaQ005N2Y5UGx1NmpQaGF5dFdncmVQVVpSdThuN1ljSDZoeXMzdjFWeXB1aUNMb3lOZmpYNVdqRGpKZjlNN0ZCR0VhQ2pLeU51dG91YXZ1WmRjZ2I1X0l1cTdiRDNNT1N4UFVsTWExU0tLcVlNejd1N0l1NzZoQ3ZvSk5QZEVmSURDdnhVNDJkT0pieGFKelpfUXJGTG44VkNySXV5SXJpSlVGYXIyYXh5Snh3MFkzcE42SU5Na05SU0hv?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T13:18:32.000Z",
+     "senales": [
+      "desborde",
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0085",
+     "titulo": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | En Chiclayo, la comunidad católica de Lambayeque se encuentra de luto tras el fallecimiento del vicario Simeón Gonzales Cruzado, amigo del papa León XIV, a causa del dengue. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnlrQldja3lWcFg1eXJ6OTRMV0V5M0lfOFhKbjFPaFJqNWdpeFlXVGRvUmNJZXJneHlWZWNPekpHN1I0YzdQX1hLVkRDQk1jYTdtT3plbHg1VXdocGtONDNLUkRXMVZua2ZfeFZBTkd2UlM5cEpEcEJucDliZFA4bHMtM1dZYU0zcFZSbm1kMlBnVldmVm13Q2Z1UmtlZjIxSE5DM0thOUQyVEhvcXkzdDlVOFRHOFdxSUJBM29CTi1wemR5MVdvcTQ3WmhFVGZKZHVCUGh3clVYeXUtVkpGOFFyZS10MXpjV1RZ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T11:45:09.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0367",
+     "titulo": "Chiclayo: pobladores de Tinajones aislados tras vía enlodada por fuertes lluvias [VIDEO]",
+     "enlace": "https://rpp.pe/rotafono/eventos-naturales/lambayeque-chiclayo-pobladores-de-tinajones-aislados-tras-via-enlodada-por-fuertes-lluvias-fenomeno-el-nino-video-noticia-1721106",
+     "medio": "RPP Noticias (sección Lambayeque / RPP Chiclayo)",
+     "fecha": "2026-12-03T19:09:58.000Z",
+     "senales": [
+      "aislamiento"
+     ]
+    }
+   ],
+   "prioridad": "Alta"
+  },
+  {
+   "nombre": "Trujillo",
+   "nivel": "distrito",
+   "departamento": "La Libertad",
+   "provincia": "Trujillo",
+   "distrito": "Trujillo",
+   "puntaje": 139,
+   "menciones": 10,
+   "ultima": "2026-12-05T13:30:19.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 7
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 2
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 2
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0062",
+     "titulo": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En Trujillo, el Centro de Operaciones de Emergencia Regional (COER) de La Libertad descartó la activación de la quebrada del cerro Cabras, tras las inundaciones registradas en Wichanzao. 📻 95.5 FM 📡 6",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSnRCZ2hxOUVSVGN3UTVHVWdlMnBiMk9BRU1aTmJ6UTNNS3djUklBQjlIbThUb1d1dm9jTlhIRGJkVlM1Wk96azJlZGhqdlhxTWdreXRYMzg5VEJZclJFcksyN25iWFVsMHdOeVZ3RXlsdUFZUVpnUlVVNmVEZ3RQYXJjY2NmbGFDb0szb0dvNU9feU85RlhfZkVuakctZVJ5WGczcUNzbWwybENXV3p2ZEpfWU5PSjA1Yk9xVFRzWFdfb3J1bG82czNFSEg1dUFEa0xjSkZHRUlaSE94bkZTTjBjQkMxX0VBNWNZ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T13:30:19.000Z",
+     "senales": [
+      "huaicos",
+      "inundacion"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0164",
+     "titulo": "Dengue en La Libertad: hospitales de Trujillo...",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHE5aWl3Ull3UGJjTWRkVHJJbTNlUmNMd3FTQ0Y0UW5XNFZwN0wyUTVWSjZpQ1lvNTlXWV96clFfQTVCUVctTlhGRGRrQTdqck5wcHdxUy15U01vQUZyX1owNERKVHFPbndfU0k2bEw2X1BRYjNKNF92UlBnRk9ERDlLREUtVlBRczBFRXNueU9uWmpWMzU5OWlEMWRsM09ibzZub1g0aVAxTnlTa3p4SdIBsAFBVV95cUxQMHE5aWl3Ull3UGJjTWRkVHJJbTNlUmNMd3FTQ0Y0UW5XNFZwN0wyUTVWSjZpQ1lvNTlXWV96clFfQTVCUVctTlhGRGRrQTdqck5wcHdxUy15U01vQUZyX1owNERKVHFPbndfU0k2bEw2X1BRYjNKNF92UlBnRk9ERDlLREUtVlBRczBFRXNueU9uWmpWMzU5OWlEMWRsM09ibzZub1g0aVAxTnlTa3p4SQ?oc=5",
+     "medio": "Panamericana TV",
+     "fecha": "2026-12-04T22:17:36.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0216",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Los centros de salud de Trujillo continúan desbordados ante el incremento de casos de dengue. Pacientes deben esperar en los pasillos mientras reciben atención en instalaciones que no se encuentran en óptimas condiciones. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQN202QkYtejB2TlNpWUJhakozMXJIS21RQUJHMXZBSGtQWHVXS2JVZE8yLXJsR25LV1pEX1ZpaUdIcnVLc1BnWFlrYWtnN0hia3RMWWFXUThjVUUwQnRLUWNCSWFId3RtLTFUNmlfU3hjMzlaczNRT0w3dG5LYjVGS3dMNnhDV2U2bG5Hd0hpeTYwMnhDREtFNi15SWwzSlhubXhGQjdueEplUFN6QjNKaUtlcVk3NFlvcmxOZXg1X2NGM29yOGhYeHBEMFNRZ2RnUzg5MHFYU3lmcE1zUkkyaEI3b2Q2akpxeHdEbmFuTmg?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-04T17:04:46.000Z",
+     "senales": [
+      "desborde",
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261202-0478",
+     "titulo": "Sancionarán a quienes impidan acciones contra el dengue en Trujillo",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT0MzQ0xiN2R3ajBzSUdfQy1nR1lpTHRKcklpMlA3dEdkejNuQ3NzNF9GNUpzZEFZbFpnazQ2M2ZrVkxhVVcydTI3d1JVMWtDZG82UGFQZk1NNUx6X3g5cjJ5SXJTSHVRUU1ldGY2OVZjdEpHNkVLRDVlRU0xUG1QM1NibE9UMzh1T0Z2THhlbTAzRV93Sk1ndHYxcjlBY2dUMUk0YlRjXy1hcmN2d3FXdHZrMjNFOVdEdnBIUDNoTGlHU0tTTWdPSkVMSjjSAeABQVVfeXFMUHkxdDJqdDdkLVVJWW8wYXYwMVNJZWlnRmZBOEtZY0ZyNlRMNTB2Sndkdk1NZVFVOUs5bkhQYWxPa19HOTZQVS1zYng3YUZvLThBckk4ZVdvMWVaWEEwc2pPUzZET2RFU3dxUkt3SUpnRlNlX2x1STR2VkR0Q1BWOHQ2NGtxcjZyVTR5Ry1PR0g4MXR6U3J3eHZuUDQ5ZnJBNEVVdHh3b1FKaGtRSzFnblEyNFRLTF9Ob2xtcklid1EyUkxuYXBBeU1TX0huMnFoZm5nUm5ZWHV4ekJTV1FCeWY?oc=5",
+     "medio": "Diario Correo",
+     "fecha": "2026-12-02T21:09:53.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ],
+   "prioridad": "Alta"
+  },
+  {
+   "nombre": "Salas",
+   "nivel": "distrito",
+   "departamento": "Lambayeque",
+   "provincia": "Lambayeque",
+   "distrito": "Salas",
+   "puntaje": 96,
+   "menciones": 2,
+   "ultima": "2026-12-05T18:33:00.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 2
+    },
+    {
+     "id": "muertes",
+     "nombre": "Muertes o personas arrastradas",
+     "n": 1
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Señalizar o cercar el peligro que causó la muerte (ríos, reservorios, zanjas, cables).",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0001",
+     "titulo": "Lambayeque: desborde del río Salas deja alrededor de 25 damnificados en Nuevo Dinamarca",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeEZyeGhZcXZfVFAzVzJhN1NUX2VzM2JVMnVxN1VWQV9nR09aTHY5OW5uX3FuSmpxNWZ6X1FvazdFdlI2YmFZVnAzOWdKYWJYWjdqSWhzVWFZU2VaNzNIeURLSUZjaVMxMTJDdlEzdjNtYnRFb0NOTHQ2U3VrRWhrZ0dCR1JhMnNkVDcycHdVV1p0aVh6SWIwbjFzVmdxU056SGNWbDFyeHBNMkdmMXIyOGFJU2k0VGMtOUhkLVZlaGh4bWNHaGc?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-05T18:33:00.000Z",
+     "senales": [
+      "desborde",
+      "damnificados"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0290",
+     "titulo": "Lambayeque: policías rescatan a 2 personas que eran arrastradas por caudaloso río en Salas",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYkdsZmtrTlc3dnZDRjNXZzZTUy15d0xFSjA2S2RtRTJFOVdIamttR3QtS1hCVHlqVl9EdWloOVZVSUIyNVpUc2ZZbVRwUG1BTFVwMVRQdGtROVFXTk11QVJWWVpVVzctTHd3WDVpYWY4SE1WY00wSXZCSE8zR2cwbE5PZmhoR21lTGdpcDdkOHhXMUZ2MXR4QlJNOERxdDlteHF1RW8zaWtBYVltNzA5b2xXZUVwdEE4VDVsSzhXWGtkbGc?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T06:44:44.000Z",
+     "senales": [
+      "muertes",
+      "desborde"
+     ]
+    }
+   ],
+   "prioridad": "Alta"
+  },
+  {
+   "nombre": "Zarumilla",
+   "nivel": "distrito",
+   "departamento": "Tumbes",
+   "provincia": "Zarumilla",
+   "distrito": "Zarumilla",
+   "puntaje": 91,
+   "menciones": 14,
+   "ultima": "2026-12-01T17:53:53.000Z",
+   "tendencia": "baja",
+   "senales": [
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 10
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 6
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 6
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 2
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Llevar la brecha al COER, a INDECI y a la Defensoría del Pueblo, con nombre y lugar."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261201-0625",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | Agricultores de Zarumilla, en Tumbes, exigen la descolmatación de una quebrada y la rehabilitación de las vías ante el riesgo de nuevas lluvias. Advirtieron que, si la quebrada se activa, sus cultivos de plátano y limón podrían perderse. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVHduanRPczVod3Jfb2FqZmQyMUJ6YTc3MWRkMlcxWWgydHBZRG5wY08xUmVmX3o2dGRjeWhfTkliOGVjX0V0aERKMWdkSGxPSTZCNzhNV09zYlJyWlBURWhJYUNreW5ucUg1TVFMUUt3N2tfOGpiMk1OdjdLVWxzVm1SUHFWaDZnVTR5Z2F0eVZ6RG9OV3d0MkNBR0RLM3VJaU5iekdPX095Nk5QUE1LN1p5V2VwRlhZbEdodXdEUlJOeEE4bXVfTlBaSjFMUzJBbEM5ZTlvSk1iMG9tUDZ2R0F1M2JjQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-01T17:53:53.000Z",
+     "senales": [
+      "huaicos",
+      "brecha"
+     ]
+    },
+    {
+     "id": "USF-N-261120-1266",
+     "titulo": "Desborde del río Zarumilla y delincuencia marcan la jornada en Perú",
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlYyY2dZanIwOWZRbFpsbHNRelliaEVsVVlGUFh0NWVrRUJ6cjVHdXFLbWM5dy0xZjNPRUpzSmo3bVA0RnFkMWdwTWxieGkzMm9lWTdnYXN0dmh4cWlmSVQ2aGVuV2lweVd3R0JBbjNqWVQzV1Z5d0h6YVhHNFh3VUFCdHpSakVHb0JzLQ?oc=5",
+     "medio": "Consulta Monterrey",
+     "fecha": "2026-11-20T20:51:41.000Z",
+     "senales": [
+      "desborde"
+     ]
+    },
+    {
+     "id": "USF-N-261120-1280",
+     "titulo": "El Niño: reportan desborde del río Zarumilla en Tumbes",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTkI3X3cwYmJLdldVZy1teW5BX2hranFocjg2dzVmTXF6eDR4NjhzTjdVY1VManVIT2tjQWo1VVR2OC1IRUJTdndMZk53QXBXNUFRNS1mUVBBY3pkNXdOamJMUzZLOUltc2dySGZzTVB5TXNKb2wyNElDWEhldWdpY0ZZdnNibEFlRGhMWTNESQ?oc=5",
+     "medio": "Gestión",
+     "fecha": "2026-11-20T08:00:00.000Z",
+     "senales": [
+      "desborde"
+     ]
+    },
+    {
+     "id": "USF-N-261120-1288",
+     "titulo": "Río Zarumilla se desborda e inunda casas en Aguas Verdes",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZVc2dIOEthYXJuaUU3S0NmazBpdUFVM0hVNVVIT3k0RjJsMjh6VDVHcWhzbUp5Y0ZsZFJGdkM5cnRhR0RCT2lxQzhWdWxORm8tUWRNWXp6cUtWY3UwdTN4NUU2ZkZBVVhyN3pDalFtbFJGbFlXclZXaXRmUklZblhwY2ZZYzRyZEJNVnBka1pBbWVXN1U3NVB2d0VNbU9UU3FPWDRRaFpEZlZWRmVFd9IBtgFBVV95cUxNeUt0dFhDN1QzUXR4cWtuSF9jZG04WmVSMTF0cWlBTEhoUHNXVjV6bXhRU1NCQlZmclVWM3VycGNQbzZIYXp6OWtFSzlHR01abVZtT1Q2MTk3Y29UMmNHeFF3SEQ3WkRmUWNzcENBVDNoVXhNVFpLT2FpWERpM013RnUwd09TUTBpOWZtbDhheXc5SktueG5jZjNtLUVMczVELW1pWXhDZnVPUmZFWTNObmRFNTdiZw?oc=5",
+     "medio": "América TV",
+     "fecha": "2026-11-20T08:00:00.000Z",
+     "senales": [
+      "desborde",
+      "inundacion"
+     ]
+    }
+   ],
+   "prioridad": "Alta"
+  },
+  {
+   "nombre": "Chongoyape",
+   "nivel": "distrito",
+   "departamento": "Lambayeque",
+   "provincia": "Chiclayo",
+   "distrito": "Chongoyape",
+   "puntaje": 86,
+   "menciones": 4,
+   "ultima": "2026-12-05T13:18:32.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 4
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 2
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Llevar ya víveres, agua segura, medicinas y combustible; asegurar comunicación por radio o satélite."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0067",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En Chiclayo, la quebrada Badén Juana Ríos disminuye su caudal y permite recuperar parcialmente la transitabilidad en el distrito de Chongoyape. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONjdFcWlHTkFkd3NyU3J3RFZDN0ZlTGIwSDJLWTRlTE55LWRUdGlGVXNfakpUenhpWTBpTnBaQ005N2Y5UGx1NmpQaGF5dFdncmVQVVpSdThuN1ljSDZoeXMzdjFWeXB1aUNMb3lOZmpYNVdqRGpKZjlNN0ZCR0VhQ2pLeU51dG91YXZ1WmRjZ2I1X0l1cTdiRDNNT1N4UFVsTWExU0tLcVlNejd1N0l1NzZoQ3ZvSk5QZEVmSURDdnhVNDJkT0pieGFKelpfUXJGTG44VkNySXV5SXJpSlVGYXIyYXh5Snh3MFkzcE42SU5Na05SU0hv?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T13:18:32.000Z",
+     "senales": [
+      "desborde",
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0442",
+     "titulo": "Exitosa Noticias. . 🔴🔵#ElInformativoDeExitosa📺📺 | Las intensas lluvias continúan generando emergencias en la región Lambayeque. En Olmos, varias viviendas resultaron afectadas por el ingreso de agua, mientras que en Chongoyape se activaron las quebradas. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRDVyUGxSaVFzNFhyQ3pSM1ZGek9RQmhWVExXYWNhUzRTbVpGa0o4c0FnZkxBYmpSZHBqcHgwX01yaFhQSTFjU0pQNXI0U3M5a1dyYkhyM0YzeFMyaXhMRkppUGp6dC00VFRIUWQ3ZnZRUFRlYWV6aF9qY3k1MWRsNWZISXZlSEhRcTFnSm1Wd1R2V3VGZnNvcV9hZUd4WW9jZUdFVkI4OFRNcWE2MGVSaENHZ3BpemJGazBUSHBPMHpSWXpaVzdlQ3RaZ0xmUERFbkl2bXhsbklSdnluSGNtdnZtbTRpQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-03T02:48:05.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261130-0756",
+     "titulo": "🔵⚪️ La repentina crecida de la quebrada Juana Ríos, en Chongoyape, Lambayeque, arrastró una miniván y una mototaxi. Los pasajeros de la miniván lograron ponerse a salvo. El incremento del caudal estaría relacionado con las intensas lluvias registrada",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZkNfR2xWZmVSbGdmQ0I4dl9jZU10TUhMb3YtZ0lJbEFyc3ZqNFZZX0tJMWlyYWUzSFB4QlBpYng5eDlySWpQMEsweU41dFdPSHlPU0czNlVuLVExLVcwM0NWRllua3U0ZmVfSElIN2gydnJpcDYyLWF1NkpXTTBQS0pWa2c4RkhoU3BQM3RwY1FhbXhkWjF0ZkxtdjJOLWlIdXJDTUFldnhtWFdLZlhjVDMwdWoyOGJQSkRMQy0weFZMZks1NTAxNUVnODBobnAzT0ZZa1JvdDh0WkF4NWhfT0xHQ1o4RkRyQ3c?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-11-30T14:41:56.000Z",
+     "senales": [
+      "desborde",
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261127-0926",
+     "titulo": "Lambayeque: pobladores de Chongoyape y Cajamarca aislados tras activación de quebradas en Chiclayo [VIDEO]",
+     "enlace": "https://rpp.pe/rotafono/emergencias/lambayeque-pobladores-de-chongoyape-y-de-cajamarca-aislados-tras-activacion-de-quebradas-en-chiclayo-fuertes-lluvias-fenomeno-el-nino-video-noticia-1720102",
+     "medio": "RPP Noticias (sección Lambayeque / RPP Chiclayo)",
+     "fecha": "2026-11-27T14:40:57.000Z",
+     "senales": [
+      "aislamiento",
+      "huaicos"
+     ]
+    }
+   ],
+   "prioridad": "Alta"
+  },
+  {
+   "nombre": "Huaraz",
+   "nivel": "distrito",
+   "departamento": "Áncash",
+   "provincia": "Huaraz",
+   "distrito": "Huaraz",
+   "puntaje": 79,
+   "menciones": 13,
+   "ultima": "2026-12-04T16:10:15.000Z",
+   "tendencia": "baja",
+   "senales": [
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 6
+    },
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 4
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 4
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 2
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 1
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261204-0221",
+     "titulo": "Huaraz: adulto mayor de 86 años con dengue grave permanece en UCI",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnZoS0syRUxNNEplUlVqTExyQkdOVmFqcWZ4RkNPdjd4X0Y0VWRTQThuRFdZS2FOT2wtODM2RUY5SWg5cUR3SGRNNEVmS2JxbExSOEZoNGh6RVYyX2lzSS10NmRGTU5kQmxjb2ZSdWJ1S1ZtWFoyT1lIS3VFcDluWFZ2U0E4bHJwVkNuR2gwTlpTZmVtaHF4cGo2UTBJZ2lRVnRIdDJB0gGrAUFVX3lxTE01SHNxc0kzTktQT3h6b2NxN1QwS20xcWdCYzRTeUQxWWQyN1dHak1WQ0syWjhGMzFHQWlpa2dkRWRraXV0a3BYa2tZQ3BvZXpWNnVMOEhfaG1zQS1Jb2tud1V6WkdmYWlEQm1yTWQzcFlHS0loMVBZR2ptLURrcWpiMGI1eVVWYXhfUERCVlFoUE9OUW82VHROampLc0ZMcFRab3BaVXBIdm5qSQ?oc=5",
+     "medio": "Ancash Noticias",
+     "fecha": "2026-12-04T16:10:15.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261201-0692",
+     "titulo": "Huaraz: Fuertes vientos dañan dos viviendas en el caserío de Ututupampa",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlpiME9BQmd4TUF6SFJoT3JFd3c2SDR6ZjQxRlhkOGw2UWJfY1IxTFdsdWlDYlVYT0RZZHAyQnFkSzZaM1pyVGdOTGp3NFkxYUY0d29yc1lJOWdLVjVQWmR2ejhzM3dSSER1Vm15YmdCUGJ5YldRdHM4WE9LOWR3UWh4QnhaVTBkdmtncWF0Z29HNVE0RkI4TmtKQmtQRmNtelhwSm1RU1JUNTU5MmfSAbMBQVVfeXFMT3hVbGFSbHo2VXlLdzN0em5sRVNMaS01X2c4NUpVR1Q5YkFMZVBJdjJ3a0RzOWUydHY4Y01qbWhGTTFZRk83ZFhqWURPOEo3NEFER3FnbFZjOXlfMUZJaHU4SUU5ZVBpQ3lndUkxOFR2U1dZVHRzWUN6enJaa0ljSUxLdWxLekFDNEotU2NNQnEtYzZEeUxxb2xBVUVsOEg1aFdBcElub3VnWTdxNTMtVFFHSkE?oc=5",
+     "medio": "Ancash Noticias",
+     "fecha": "2026-12-01T00:34:07.000Z",
+     "senales": [
+      "damnificados"
+     ]
+    },
+    {
+     "id": "USF-N-261128-0880",
+     "titulo": "Áncash: huaico interrumpe el tránsito en la vía Huaraz-Casma debido a intensas lluvias",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXZsMkZpbjB1eExJaDFJd1E2VldpVXkyckkxUDA1ck5nWGhIM0lvYXEyYzZHcW9Pa2tranNxYVRkbm55RFdpcEtiN3JVM3hpM3VGTmhYQ25Veml3OHdYUlNLYzFuT2dRTEEtMFBPaHV0MU43ZmhoV3FzOXJCT2s1NlJpZ0Q5VWR3VmJKS2tDVkZYZWhuNUZVMWY2N3piY2JZa0NXQmNwdnlqbnJWMlo1V242c2h5TXl0eC01VTNTZEpVbll2cUV0Y2dBRmI?oc=5",
+     "medio": "RPP Noticias",
+     "fecha": "2026-11-28T03:18:27.000Z",
+     "senales": [
+      "aislamiento",
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261120-1277",
+     "titulo": "Áncash: reportan caso de dengue en hospital de Huaraz",
+     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YNHAwWlg1NEcxODA5YTdnSXRmQjdQT1hDRV9fSW4yWUhPVWFLa1pYemUzNE0yUXhNRTF6a2ZsUjhVM0xTa2R0UGZTYzBRNUhmQ3Z4N1BWVXVaenpmWU1KVnBJUm1wdFN3YjdRQjA4YnBvNUE?oc=5",
+     "medio": "soltv peru",
+     "fecha": "2026-11-20T13:46:55.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ],
+   "prioridad": "Alta"
+  },
+  {
+   "nombre": "Paita",
+   "nivel": "distrito",
+   "departamento": "Piura",
+   "provincia": "Paita",
+   "distrito": "Paita",
+   "puntaje": 64,
+   "menciones": 9,
+   "ultima": "2026-11-29T23:45:04.000Z",
+   "tendencia": "baja",
+   "senales": [
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 7
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 2
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 2
+    }
+   ],
+   "acciones": [
+    "Agua segura (cloración, cisternas) y reparación de desagües.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261129-0790",
+     "titulo": "Buque de la Armada llega a Paita con 18 mil litros de agua potable para afectados por lluvias",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSEdINzdwaGI5ZThucWxUUS13V0JqaWstdl80V0E1ekhBc0M3c3R3cXNpWk96Y0hvMDJPd0dWZ25WMHp5YzFqTFZlWUNON2ZYYWpUUW05NW04eXVMWk5RaXhBalY2TGctcFpzejZXZ09HZmdvMHhHOTE1cHR3Y2pOeFpYMGdaejF3NUpnNWk0NWRycVo0UFNHcGVYc2JYeFBiUHRsc1ZKek03LW51bjNUVWpPWXVJU2hVaVBhLXc5YXlQZ1NZMEN4Q29xaTBpc3A3?oc=5",
+     "medio": "Gestión",
+     "fecha": "2026-11-29T23:45:04.000Z",
+     "senales": [
+      "agua"
+     ]
+    },
+    {
+     "id": "USF-N-261129-0800",
+     "titulo": "🔴🔵🚨 #EXCLUSIVO | En entrevista con Exitosa, el ministro de Defensa, Rafael Belaúnde Llosa, indicó que esta mañana arribó a Paita (Piura) el BAP Tacna con 2 200 litros de agua potable y medicamentos para atender a los damnificados y personas afectad",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjlMRXB1anpzZjgzaTVrU2oyZ1FnM2w2MW9mTWRFN2hPa1pScUd6dDdjMG1NRVozQjg2UVRWd2pmMHpSUllYVHBsc0ppWUtVemhXU2IxWFZweUljVUI0SDVIckU5ZV93eXZzNS1mQlFCME84VnZHMXFmdGc0RGZfR2d6Q0FKUzNxWkdFc3lwdTRiMkNGYWM1YV9pUUdLa2R1b3gzWW9OVC1zbDBMSlAwRFA5U0psOHB0UllrNlhJV1F3Qi1wVlltdUI2azFsNF8xdEZJeHd4U083THpRU3NHWGh5ODNBQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-11-29T21:02:57.000Z",
+     "senales": [
+      "damnificados",
+      "agua"
+     ]
+    },
+    {
+     "id": "USF-N-261124-1118",
+     "titulo": "Fenómeno El Niño: Piura soportó lluvias de hasta 134 litros por m² e inundaciones afectaron Tambogrande, Chulucanas y Paita",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaWEyZGtjQW9KX1VqNjBabVNnQktzU05IYk9INm9Eb0MySVRxU3pIUnczajc5LTZLWmp5VktPdnM5d0duZWJGdEh3c0Q2bEtNeHBJczRJMmRoUkpjNXZSeXlVQ2VZMnFiUDIyMWF6ZVc4ekxZXzBSYUxBRURzcHVOSGIwamo2NG9jSjF6dXgwTDJPd2FrRnhkMlhsZGhNOFo1dC1WNWZ4M1c0MkF3SG04dF9LTUtNVzc2QlBUaEZ6TGZZcHhUUXNZbkJ1Z2xVNm5NOTFIdDRSR2lOeGdSM1czUFgwVEJoclJKNHp0bnljR01ya3JHNkJ3bDZWaEFUZ9IBgwJBVV95cUxOMVlxMEM2aUxpcEdzMUNFQ1hrdnlIZUE2RndfYWk0WTJsOVh2TXdXLWQxTUYxVU1WbFZRVUdZeGZsbVZsaTJiVV9ENzBRWUllQTZrdGk2bE0xUS1rdDl0UHJoUWVYUUJsc0NuOUMwTFVKSDFCaE1Nc1NHbUxQVFBhNHNISGR5QTZsdVlDUFdZeE0wVTVoRTVLSlZDbHRKXzBQSE5fZ2UzZmwtNDVZbC1MSm5XOUdWT2dDVF81X2hwWkY3c3ZfZmRLN2hJOHFlanhXVElqbEMzbzk5Sk5KVU1EeWxEUGM4ekxhaHRtOWMwaXh4SE11WVozTW5pQ1JaV09JZnhJ?oc=5",
+     "medio": "La República",
+     "fecha": "2026-11-24T08:00:00.000Z",
+     "senales": [
+      "inundacion"
+     ]
+    }
+   ],
+   "prioridad": "Alta"
+  },
+  {
+   "nombre": "La Libertad",
+   "nivel": "distrito",
+   "departamento": "Áncash",
+   "provincia": "Huaraz",
+   "distrito": "La Libertad",
+   "puntaje": 63,
+   "menciones": 3,
+   "ultima": "2026-12-05T02:10:25.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 3
+    }
+   ],
+   "acciones": [
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0123",
+     "titulo": "Carhuaz: Derrumbe por intensas lluvias restringe tránsito peatonal en tramo Carhuaz–Cajamarquilla",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2o2VHE4UnRvR0dhNkREU2dIVVZodTVsSnAta0pTcXV5bjE1NHBINnVDN2FfVk16LWRDNnRnOE9BSW1iSHV6SHdPSFFWRzhGa21kYXprRWpURWE2V0FXZzBhbkEtMVdNRXJJNUswU3lXTWx3VEZyc0dULVlHQjJodnJSa2ItZkNWZzV0VjBjczJGREpNVm0tQ3ktWnFMc2pHYzJxVHBKNDU3a19jSEF6V1R3anF1MWZaeGVoWE43UnYyYzBsdXJUZXVqLWY?oc=5",
+     "medio": "Ancash al día",
+     "fecha": "2026-12-05T02:10:25.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0200",
+     "titulo": "Carhuaz: derrumbe restringe paso peatonal hacia centro poblado de Cajamarquilla",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXVvZEpHUHpGM0lxMFNQa2VvSFAyX2dPa045eDBNYUtyVzRTVHNZS1VwdE9waXV6bTNqZWVzQTJMcHJwMThiQWJ4OUc2Zk9RN3lVRXZYekdOeGxVenFKdld5dnV5NUpVZ1hQM0xQOUZ2ZzlvTTdEZkU0eDJUTmpzZ3FHMDZiLUlOam9hTTMxTEZYTG91VVBQQ01RUmlFQ2d6WTBYaXZLQVJrNGM?oc=5",
+     "medio": "Radio RSD",
+     "fecha": "2026-12-04T18:50:22.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    }
+   ],
+   "prioridad": "Media"
+  },
+  {
+   "nombre": "Cajamarquilla",
+   "nivel": "distrito",
+   "departamento": "Áncash",
+   "provincia": "Ocros",
+   "distrito": "Cajamarquilla",
+   "puntaje": 63,
+   "menciones": 3,
+   "ultima": "2026-12-05T02:10:25.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 3
+    }
+   ],
+   "acciones": [
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0123",
+     "titulo": "Carhuaz: Derrumbe por intensas lluvias restringe tránsito peatonal en tramo Carhuaz–Cajamarquilla",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2o2VHE4UnRvR0dhNkREU2dIVVZodTVsSnAta0pTcXV5bjE1NHBINnVDN2FfVk16LWRDNnRnOE9BSW1iSHV6SHdPSFFWRzhGa21kYXprRWpURWE2V0FXZzBhbkEtMVdNRXJJNUswU3lXTWx3VEZyc0dULVlHQjJodnJSa2ItZkNWZzV0VjBjczJGREpNVm0tQ3ktWnFMc2pHYzJxVHBKNDU3a19jSEF6V1R3anF1MWZaeGVoWE43UnYyYzBsdXJUZXVqLWY?oc=5",
+     "medio": "Ancash al día",
+     "fecha": "2026-12-05T02:10:25.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0200",
+     "titulo": "Carhuaz: derrumbe restringe paso peatonal hacia centro poblado de Cajamarquilla",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXVvZEpHUHpGM0lxMFNQa2VvSFAyX2dPa045eDBNYUtyVzRTVHNZS1VwdE9waXV6bTNqZWVzQTJMcHJwMThiQWJ4OUc2Zk9RN3lVRXZYekdOeGxVenFKdld5dnV5NUpVZ1hQM0xQOUZ2ZzlvTTdEZkU0eDJUTmpzZ3FHMDZiLUlOam9hTTMxTEZYTG91VVBQQ01RUmlFQ2d6WTBYaXZLQVJrNGM?oc=5",
+     "medio": "Radio RSD",
+     "fecha": "2026-12-04T18:50:22.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    }
+   ],
+   "prioridad": "Media"
+  },
+  {
+   "nombre": "Chulucanas",
+   "nivel": "distrito",
+   "departamento": "Piura",
+   "provincia": "Morropón",
+   "distrito": "Chulucanas",
+   "puntaje": 62,
+   "menciones": 6,
+   "ultima": "2026-12-04T05:04:15.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 4
+    },
+    {
+     "id": "muertes",
+     "nombre": "Muertes o personas arrastradas",
+     "n": 1
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Señalizar o cercar el peligro que causó la muerte (ríos, reservorios, zanjas, cables).",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261204-0293",
+     "titulo": "Desborde del río Yapatera arrasa cultivos de mango y limón en Chulucanas tras intensas lluvias en Piura",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHlNUlFONjJlTVBrdU9IZmFBdDR0LXZLangwTm5YX1lhaEduZTZ4Vk02dVFacXg3SGtSSWFFUHNkbVY5cVBEak9BMDRlUmJ6allwUUxFOW5FUEI3NWs0X3ZsamlCbnIxN1pXLVVmTEo5RUN6X21iNGM0U1RFT1YzVGdMbW5UdlhBWG9TdXU1UnUyUDhLYl9BLXJCMHZpWXROOEs4?oc=5",
+     "medio": "RPP Noticias",
+     "fecha": "2026-12-04T05:04:15.000Z",
+     "senales": [
+      "desborde"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0301",
+     "titulo": "🔴🔵#ElInformativoDeExitosa📺📺 | Momentos de tensión se vivieron en el distrito de Chulucanas, provincia de Morropón, luego de que dos trabajadores de salud fueran arrastrados por la fuerte corriente del río Yapatera cuando intentaban cruzarlo a bordo de una motocicleta. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQanhVaXhtald6TjVLUXdpR0VmZ0VPTWt5TWZfTlRudG84dFFpQkRLQ3BRcmk1SEFWY2tXcXRmVlowY0tDVHd3YmlPNnVXeC1WbDlEazAwM0xvYUNHaEtHRFRHMldveWVqaDRkRlJjZ1YwdXdBcE1GRmFjZDI3NTR0UURrVnVDMmc4N01JdHEtNmhqTEFsVWhZajA2eG9XZjUyOVRQSTlvZEtldDR4VGdmZERPeDR3RUtRQTJMTUlqYWxLOEZIb3B2SWxEN1dEb25KOExZSWoyUjF5VmtkSmhQUl9IQ1A?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-04T02:26:05.000Z",
+     "senales": [
+      "muertes"
+     ]
+    },
+    {
+     "id": "USF-N-261124-1118",
+     "titulo": "Fenómeno El Niño: Piura soportó lluvias de hasta 134 litros por m² e inundaciones afectaron Tambogrande, Chulucanas y Paita",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaWEyZGtjQW9KX1VqNjBabVNnQktzU05IYk9INm9Eb0MySVRxU3pIUnczajc5LTZLWmp5VktPdnM5d0duZWJGdEh3c0Q2bEtNeHBJczRJMmRoUkpjNXZSeXlVQ2VZMnFiUDIyMWF6ZVc4ekxZXzBSYUxBRURzcHVOSGIwamo2NG9jSjF6dXgwTDJPd2FrRnhkMlhsZGhNOFo1dC1WNWZ4M1c0MkF3SG04dF9LTUtNVzc2QlBUaEZ6TGZZcHhUUXNZbkJ1Z2xVNm5NOTFIdDRSR2lOeGdSM1czUFgwVEJoclJKNHp0bnljR01ya3JHNkJ3bDZWaEFUZ9IBgwJBVV95cUxOMVlxMEM2aUxpcEdzMUNFQ1hrdnlIZUE2RndfYWk0WTJsOVh2TXdXLWQxTUYxVU1WbFZRVUdZeGZsbVZsaTJiVV9ENzBRWUllQTZrdGk2bE0xUS1rdDl0UHJoUWVYUUJsc0NuOUMwTFVKSDFCaE1Nc1NHbUxQVFBhNHNISGR5QTZsdVlDUFdZeE0wVTVoRTVLSlZDbHRKXzBQSE5fZ2UzZmwtNDVZbC1MSm5XOUdWT2dDVF81X2hwWkY3c3ZfZmRLN2hJOHFlanhXVElqbEMzbzk5Sk5KVU1EeWxEUGM4ekxhaHRtOWMwaXh4SE11WVozTW5pQ1JaV09JZnhJ?oc=5",
+     "medio": "La República",
+     "fecha": "2026-11-24T08:00:00.000Z",
+     "senales": [
+      "inundacion"
+     ]
+    },
+    {
+     "id": "USF-N-261123-1156",
+     "titulo": "Lluvias en Piura inundan viviendas en Chulucanas y Tambogrande: COEN emite alerta roja",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVDBwaHZKTmNmOFBCN2J1b05DZm9BdHQxbEVlVUNocVdqYnNDUmdKTDQ5S0R5ckhmTXV6SHlCei1PSC01UE5KbEQ1em5qREgyWDZxUkZqdlVlc1F5M1VvY1d6UXFUaTl1Q1V3SDhXWXdDZGN5WjRTTzlwTHhZN0FoTzQwZGU4X0FEeGlsUVhCWXNlUVQzbF9Na1d5X1pqVGtaWGZCN0MwXzR5cW5WZk0xa2VPNURUampQM1hYWWdKcUhwNVd3dV9raTl1Z27SAeABQVVfeXFMTVZOWGRFSlZTbzloVHNtaGtQRThMbHhjOFJvVHppbGJjR2ZyNlFlY3dhNWJvbGlqdU9meTEyRGx4MG8tTGJMcW1XM0NLcXluNE4ybUJ6bHY3UFlZcGFTYjVQdUlaNTNCLTBrMlAwY1o3ejdqTzc2YWZtMi1xOWhWUllWcXh3cTlZWW9MU0J5d28ycTE5Znl1YkNYUTJZc2ZfUkdJMFVGTHY0SUdleFZkcmRYVnAtQ2FqVDRWRWFKazgxdlRoYW1pYmxNWjlTNHh6V1l2b1AybmN0aDhRMjRkeXA?oc=5",
+     "medio": "Diario Correo",
+     "fecha": "2026-11-23T08:00:00.000Z",
+     "senales": [
+      "inundacion"
+     ]
+    }
+   ],
+   "prioridad": "Media"
+  },
+  {
+   "nombre": "Otuzco",
+   "nivel": "provincia",
+   "departamento": "La Libertad",
+   "provincia": "Otuzco",
+   "distrito": null,
+   "puntaje": 53,
+   "menciones": 3,
+   "ultima": "2026-12-04T00:41:14.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 3
+    }
+   ],
+   "acciones": [
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261204-0317",
+     "titulo": "🔴🔵 #InformamosYOpinamos 🗯🗯 | En la región La Libertad, pobladores del caserío de Huamanmarca, en la provincia de Otuzco, viven momentos de angustia debido a que un deslizamiento de tierra y lodo sepultó una vivienda de la zona. Las lluvias continúa",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2lSdDE0OHdvcTctMUNIYUVvSjdLaGd1VFI5S3RRN1p1ek9vOWlYaUFiMkQwckl0UkRuSm5XdGh5NGlyMkd4S01meGtzaDVqWmEtSGttaTBab0NOSlBleVYzVUVnbTk5RnlDUHBGaGV6ZFdJQWNnc1cyaTJZcWliQkZJcmpDblpGVHNfNjNuUDA1LWtDVC0zOFFuWmxTaEtWcFdjaEQyTnZ6dVZ6dWNxQXo1aFBlbWZrTS1wREF1c0R2RzlEN1BTYzl6UDhmS1JWTjViNmktVC1WUkFrUXNfc0phOTFndHJMeWc4dQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-04T00:41:14.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0319",
+     "titulo": "Huaico arrasa vivienda y diez cabezas de ganado en Mache, Otuzco",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90NVk5ek5zOGt3cWh6UW1Ialp2MWZ3dF9Qbzk1b2lXNnowNzRGX3lBajMtUkFtNmlDbGVxbVpCdWUzRDlpdU1yVFZGMnphUWVibzRIODNUWHd4aUNWZEdfeWdyVHpXSVJ4R0o2ZnhCYU0wV3Yzd1E?oc=5",
+     "medio": "Diario Ahora",
+     "fecha": "2026-12-04T00:24:32.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261130-0724",
+     "titulo": "La Libertad: restringen el tránsito vehicular tras deslizamiento y activación de quebrada en Otuzco",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWEIwMkxTS3Z2a2tzQ3dFRHRzVm1YZEdWMS1RSVZFalpnUWZ5Rk8wazhfU0xhSVgwRzBEVkRDWjRtYTQ5VEJKMzlJdldHY0Z4OTQ2QnRzNURjVDc4STEtR2JGNGRRMEtYcGY4elJKb21CbldGd3h0S2hqd29XRGpfQkdnOTB4R2Z4ZnpsckRmSnFTRW5ENDFJR2l4VHRtSnZYbTlNMEI0MzBySC1CVkdQc2d2aS1BZWZKemQ4RjVUSnBnc1p0Z0ZMa2JyNEFrc25QOFQxRXhvMXJfR1k0Tmdpc0Qwc3czanBybXhqSw?oc=5",
+     "medio": "Trujillo en Línea",
+     "fecha": "2026-11-30T19:07:00.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    }
+   ],
+   "prioridad": "Media"
+  },
+  {
+   "nombre": "Canoas de Punta Sal",
+   "nivel": "distrito",
+   "departamento": "Tumbes",
+   "provincia": "Contralmirante Villar",
+   "distrito": "Canoas de Punta Sal",
+   "puntaje": 50,
+   "menciones": 1,
+   "ultima": "2026-12-02T18:33:12.000Z",
+   "tendencia": "baja",
+   "senales": [
+    {
+     "id": "muertes",
+     "nombre": "Muertes o personas arrastradas",
+     "n": 1
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 1
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 1
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Señalizar o cercar el peligro que causó la muerte (ríos, reservorios, zanjas, cables).",
+    "Llevar ya víveres, agua segura, medicinas y combustible; asegurar comunicación por radio o satélite.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261202-0497",
+     "titulo": "🔴🔵 #ExitosaTeEscucha 🎤 | Las intensas lluvias en Tumbes dejaron su primera víctima mortal. Eusebio Aguirre, un adulto mayor que se encontraba delicado de salud, falleció tras quedar aislado por la crecida de quebradas en el distrito de Canoas de Punta Sal. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNczY5TE5qdVcwLUxDNW1jNVVseURFVEpoVzllNWJiQU5jQXBadWFkX2ZHeFJ3djlVUjdfV1BpN2ZMSlRUc2EwRXN3anh0cEJRbF81Qi1JOFRmdU5ibV9UTWt0SUF1YUowWm0wVGR0WWoyT1FCN1EyWGhSaVh1MVZZRXFkQ0d2T3diVHl0ZUlobnN3d05OTTFxTVFhR0dWaHBObFZiQ1l6U3lKWThfVHl2ekZnY0otMldwbXVfN1RybTZSU0RPZGMwcTA2TzZKZDZKUmVBT0lBQi0xUk95WFF2TnhFNnM?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-02T18:33:12.000Z",
+     "senales": [
+      "muertes",
+      "aislamiento",
+      "desborde",
+      "huaicos"
+     ]
+    }
+   ],
+   "prioridad": "Media"
+  }
+ ],
+ "departamentos": [
+  {
+   "nombre": "Piura",
+   "nivel": "departamento",
+   "departamento": "Piura",
+   "provincia": "Piura",
+   "distrito": null,
+   "puntaje": 1601,
+   "menciones": 122,
+   "ultima": "2026-12-05T18:06:04.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 75
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 25
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 13
+    },
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 14
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 12
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 14
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 4
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 5
+    },
+    {
+     "id": "electrico",
+     "nombre": "Rayos y riesgo eléctrico",
+     "n": 4
+    },
+    {
+     "id": "leptospirosis",
+     "nombre": "Leptospirosis",
+     "n": 2
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0004",
+     "titulo": "Varias zonas de las regiones de Piura y Tumbes, en el norte de Perú, amanecieron este sábado inundadas tras una intensa lluvia de cinco horas provocada por el fenómeno de El Niño. La emergencia obligó a movilizar a efectivos del Ejército y de la Marina de Guerra para evacuar a los pobladores y drenar el agua acumulada, mientras los vecinos exigen la presencia de la mandataria Dina Boluarte en la zona.",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlJDMDlTTV92WkF0OW83WDNNTHdFYzdvSVVEcnM5aHFjUmkybVZtcTB5ekVjc0FYeXA1N2JXcm9xQTVpRHBhLWs2YVU1UDAyUVcwYml5NkEwaWkweHRHV3JvQlE0QXVqQ2lZcG8zZ3RiSzZWNUd6VHBkQ2tLTzlpclp1a0tOX0NPYnhPMDVablpJdlFvb3ZmVFN6OEhmY3lKTlhBYjFtejN1RXUweHFKSnV5Nkw2dHRfLUY5aVphdFBCY0Fub255Vmk4c1Q1aFMtcXc2d1hDTzdHYlNPTGNZ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T18:06:04.000Z",
+     "senales": [
+      "damnificados",
+      "inundacion",
+      "brecha"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0005",
+     "titulo": "¿Por qué Piura y el norte del Perú se inundan cada vez que llueve? La explicación científica detrás de una emergencia que se repite con El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNekdMbld5T0w2aGVIX3BUMVpjM2hNTjRYWnlnSVNxR1l2aG9jOFFNTWp0c3VOS3F5eVdFVkcyLTRJS3gtN3ZCdVBfQkNvTWJjTUZ0MDE0WWhLM2RyLW00cHhrRGswOUJ4SnZNaG1ETWxuaDN0QWEwTC12VmxsTUc4YmNjVzBmeXBKcllLUG8zM1c4MnVfVXJQVnNxdjMyQ2ZIYjNDbGR6bkgwUHB0YlVuSk1IeXFNQkRUTTJxWVJfM18zRkp3MGlyVEQyV1cwMHIyRDYtVVU0QmhwMVFjZXlYZTQxTlA5WmIydmx1YVBNTzhrZllhZkVJSjJfS2tybnF2RzlzM1NCNTc1cjhQY29r0gGqAkFVX3lxTE9MSkZfbnJ3bnhYSHhuMWpTWnN5ZFAxWkl3Q093eDdScTFKcmJmREFxNkE2ZWxZdDNEaldKREdTVk1KV2NMLUlrVGtqM2F1N0xJYVZGaThJSUhmWFl4VktieHM0NHZDMW1EbUt5eHRYZkdOUHFJOWFoaGlYbVRhQlVJaE1IUnBzRUpKNDVXeDZBNlBNMENQYUZFNDBpSFZVc1pqdm1NUW1CVUs5a0k2cTJSY0ttM3pCal9nVWlsQ0E5TnlHUmlzLTQ4WTBNeEgydF9lSkxDNHd6QUFuUHRERkU3Qi1SaHhDNVFLQ0NiNHdnUUx5S0xMeVlVWFItNDE2X2xHOU10Q252emJjZXczLVZSX1BfUUl5d3hKRVJ1Y0FLbERsVnR1cE5scFE?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-12-05T18:02:00.000Z",
+     "senales": [
+      "inundacion"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0010",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Vecinos del sector Los Polvorines, en Piura, alertan sobre los riesgos sanitarios que enfrentan debido a las inundaciones. La falta de desagüe provocó el colapso de los silos, generando preocupación por la aparición de enfe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOekV0YXA3cmRRck1jOGFmZFBQOTNxUk9CTXJZRmhBcDRqTGJLNURQSUVWM2VRVno1Z3JneGxoc05YVFJJRF9Ic3pDYnBqcVgtZkU0RDUzNmVrUTJZZ0ZXWnoxenczdzVDZ3h5YXFVSE9nVnhKZ3EwNDZQQl91MXBoc3FtZjJmQXNFTTVmOWhCTWxHc045d3JLbndNbVRPcUNobzF5Q1h1SzJBdUVRTU1peTRmOVpRZkhqaVl2ZC1Vejl3Y21pSml4LU5GUG9BNGk5Z1UzeUFaUV8zdWYzWlI4NUdlRVZJbl9xU1Uw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T17:26:39.000Z",
+     "senales": [
+      "inundacion",
+      "agua",
+      "brecha"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0012",
+     "titulo": "Piura vuelve a quedar bajo el agua tras casi cinco horas de lluvias torrenciales: viviendas, calles y comercios inundados",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMW5obHBYa1lpTExYbmhaanI4azJGVG40dFVLcWlZNE8yblQ3U3pPY3RLaGxFVTZOamN6LVJFUTctYXlUUzhmRHdwQzJZaG43SVIwVi1RNzh3ODFEOXJlcnQza2toVG1zbS0tNzVtS1JFakxxR3NGX0NDT0tMeXJDZ2UxaFptcTZmNkNxTWY5NlN0c3VGMXp3SEZYV2hncFVDSkN6ZGZHSW96NVp2bjlyanlNNzlDeFNtaEdFT1VuWWZ6SnVRLWMySzNGUzNMaTR3aU5sSG53QUpSTDZMUHZ5Rk5fT21oOHhCMnRfLWdBQjYtZ9IBjAJBVV95cUxOWkcza2FKajNtOTlEYllSSGNoTkl2OEZ0andxaTRlQ01SckhNWTEzd2kwOU1VbjlHSFV0MFpxZ0NhV2JNV2p0cFRwQTFpM3ZJMjE0UlFkRG9CT29RekxNVElfaHpQS3J6NGl3WUtCS1A2cXdoMkwtOVNhd0dpWFk5QXR6NjVVWTVKSHpNR015MExvT29zQ0Q4TU42bzRmd3dMSUpqM3QwNWphdUVxVFF1eHZLT0lUdURfTmNUWi03akFuUi1xREpzaGdHMWtWMV9OQm9WZXZsRGgzQmhUWnRzT0Z5ZHg5eDZ6cy0yenNxQklxczVSdE8tRTNRdnd2TDdOSWZJSWsyeHFsbXkx?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-12-05T17:19:00.000Z",
+     "senales": [
+      "inundacion"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Tumbes",
+   "nivel": "departamento",
+   "departamento": "Tumbes",
+   "provincia": "Tumbes",
+   "distrito": null,
+   "puntaje": 560,
+   "menciones": 54,
+   "ultima": "2026-12-05T18:06:04.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 15
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 20
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 11
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 7
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 7
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 7
+    },
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 2
+    },
+    {
+     "id": "electrico",
+     "nombre": "Rayos y riesgo eléctrico",
+     "n": 3
+    }
+   ],
+   "acciones": [
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Llevar ya víveres, agua segura, medicinas y combustible; asegurar comunicación por radio o satélite."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0004",
+     "titulo": "Varias zonas de las regiones de Piura y Tumbes, en el norte de Perú, amanecieron este sábado inundadas tras una intensa lluvia de cinco horas provocada por el fenómeno de El Niño. La emergencia obligó a movilizar a efectivos del Ejército y de la Marina de Guerra para evacuar a los pobladores y drenar el agua acumulada, mientras los vecinos exigen la presencia de la mandataria Dina Boluarte en la zona.",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlJDMDlTTV92WkF0OW83WDNNTHdFYzdvSVVEcnM5aHFjUmkybVZtcTB5ekVjc0FYeXA1N2JXcm9xQTVpRHBhLWs2YVU1UDAyUVcwYml5NkEwaWkweHRHV3JvQlE0QXVqQ2lZcG8zZ3RiSzZWNUd6VHBkQ2tLTzlpclp1a0tOX0NPYnhPMDVablpJdlFvb3ZmVFN6OEhmY3lKTlhBYjFtejN1RXUweHFKSnV5Nkw2dHRfLUY5aVphdFBCY0Fub255Vmk4c1Q1aFMtcXc2d1hDTzdHYlNPTGNZ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T18:06:04.000Z",
+     "senales": [
+      "damnificados",
+      "inundacion",
+      "brecha"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0026",
+     "titulo": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Más de 40 viviendas resultaron afectadas por las inundaciones en el sector El Calamar, en Puerto Pizarro, Tumbes. Ante la acumulación de agua, los vecinos piden apoyo urgente con motobombas para drenar sus viviendas y evitar mayores daños. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSUE2cVdFR1pucVBlQW0xVXkwazk4NGFzSFpVbGdIN2xER2xPY2E2U3dQbDEyUDR0N3NDeGxlZWNFdDJRVU05S3YyclpwSE1jNTA0NzduTk40U1VjVnNwZ1VBTzdqanNVT0RFLU0xbjNXaHVmR2RjanVTNzlJWW9QcFRSNkZIc3l3Nk9lMG0wclBhbjgtcXlrMUJyTTVBN3RzZlRTckJJR0NKbUNHVFpKM1pDNUZMY2NvRnNEZXoyTlBabDQxTW1fWTJvVWFvbGpSZGhvVDdNWDNmZWY1M3hSSy1mZGZ1WjFvRHhYbkgxdW9laEFtZ0RmbzBERmVSNXJSNEhlQTBkZDE?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T16:05:28.000Z",
+     "senales": [
+      "inundacion",
+      "brecha"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0027",
+     "titulo": "Ríos en Piura y Tumbes en alerta roja por riesgo de desbordes",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbU1tQjBoUlhPZTU2alFvckQ1SEgxZ2VPM1pnbDNCVnRONFBDTER0bzhfYjMwSnIzREhwR0lwNElKZW5vNVU4elF3dmVBdVdfdnNxRHl2SGVHUnZ4R0xIc1p3QzBlcHJqNFE4Yi1RTkN5aDl4aW5fMldKeXc1Y1ludmpoS0dBellzLTZDTFpibzhVRTkwcHVhVXhB?oc=5",
+     "medio": "Gestión",
+     "fecha": "2026-12-05T16:05:17.000Z",
+     "senales": [
+      "desborde"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0079",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En la región de Tumbes, el sector Puerto Perú vuelve a registrar calles inundadas y deja a varias familias damnificadas. Ante esta situación, la población exige ayuda a las autoridades. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa2w5blRUX2FudXZGOXNqdjl2bEx0R3VCZWJ6cnRsQjBxbFVIQVJzSE5iWmJteE92NVU1QzBsLXU3U0V5ZlFMaE4xNTQ2YllGQTdRWDU2aTYxbnU3Q3FETVZfMUpyczhEa1Q5d2k3VzcxOWpqNWt4S2lDWm9heVFnYVFjUW1JUnptWTNwV1drRzZfR3JuSU9PR200STRLQ1JpYV9iSWVTV2ZfVXRDM21xb2Y2OF80X2ZLYWpZdFozYmFKT09RZlo5Vmk4QnBqMnNWOGJ2Ymp2cXExNFUzeHFGVjZNLXpidGhtYkVzZXFqb0t1TUdBUDFKVQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T12:20:57.000Z",
+     "senales": [
+      "damnificados",
+      "inundacion",
+      "brecha"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Lambayeque",
+   "nivel": "departamento",
+   "departamento": "Lambayeque",
+   "provincia": "Lambayeque",
+   "distrito": null,
+   "puntaje": 491,
+   "menciones": 43,
+   "ultima": "2026-12-05T17:38:30.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 29
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 6
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 5
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 3
+    },
+    {
+     "id": "muertes",
+     "nombre": "Muertes o personas arrastradas",
+     "n": 2
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 3
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 1
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 1
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Llevar ya víveres, agua segura, medicinas y combustible; asegurar comunicación por radio o satélite."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0009",
+     "titulo": "🚨 Padre Simeón, amigo del papa León XIV muere por dengue en Lambayeque, región que supera los 23 mil contagios",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOXNxeGt0d0plWDB4WEcxRWkyTUZPNFFCandJUXpvdXlaLV9WR0hVUFBmUDA3Rm55c1J1YVJ5WWNQZUx4amk2WWYyQnRreEhHUGdvMnB1OG96Q1lWa21XZlltem44aHQxYklQYld0RmY3MzBSMFAwYVhwcWZveEJWYXR0djVPa083bDFCV0U2ZndJTzdTN0REQjJ5dEtMTFZGU0o2Z0dub3g3Y08tN1ZHOVJyVE1DZjZsdndUd1NsT0dUUGViN1JfMXg3X3E4U2Y3Tlkza0ZSNHBVWFg4cmt5WHRqUUhjeDk3cWJFV3RnQkU?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T17:38:30.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0118",
+     "titulo": "🔴🔵 #InformamosYOpinamos 🗯🗯 | Simeón Gonzales Cruzado, vicario de Lambayeque que mantenía una amistad con el papa León XIV, falleció víctima del dengue. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZExaWi1nNjRnc0J1RGpacDJfRWQtWkVmWHlRellDbXFZZFdDNTZuSXdrNTY5WFVUM3F2cld5b2F5VnN6VEoyeUlSVFdjNFg5V0tfMDh4TUY1ZlZ1OXhHcHhKNkV5ZU9ManN6RHVzWVZBT1JYd2FteEQ4UXVRZ19CTHdSTjZOMkZBM2c2N0R1cldDQUNwRU9scHV4a3d5SlNGeURpMmtnTFhNSldrZnI4Q0wtSzdBSWxxVzJlekU3d0pIdkM5WmMxYzNEVHRfT0xpTWlJZ1dtM2ZXUzR6a3JfeHhBUEpscFEwRUdBLQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T02:24:16.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0129",
+     "titulo": "🔴🔵🚨 #AHORA | En conferencia de prensa, Luis Dyer, ministro de Salud, brindó el reporte de la enfermedad del dengue en las diversas regiones del país siendo Lambayeque la más golpeada registrando una mayor tasa de mortalidad con 51 decesos. 📻 95.5",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRDNVWUJzalQxenM0WUMxWHJOMV9ZcEhscUNkSmdSc0pWTG5hbl9zMnRmSUdyZkdFN3p3bjQ0Uk5HZ1Bncjk1R3ZIZjd0REl1QmNjYU5BcVhiemhBeE5MeGhma200NVlpMEtEQ1l5R0JuWmxFamNpX0dVMHpyazJGSjlqMXd6QnQ5U2hDMEpsb052THRsendYeHV5T2ZmMy1LdXlQQWprT2RCTUIyWnpIOHpSYVhsNGUtNHpjREgwSlZQSjktT0JwVm9PeDNTYXJkTkdvV1Jra2QtR0ZCbUZsX2xzSUI1dw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T01:24:22.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0131",
+     "titulo": "🔴 Dengue en Lambayeque: más de 26 mil niños de seis a nueve años se sumarán a la vacunación",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQk9zMlEtTVdpX1FLV1M5a2UxLVVBbGY2Q2JMOTY0WnYwU08yWHZCa1BxejItMTZ2eVdfZEE2YWZZdTluX2NxLUhvSGV3aUxaZnRYeFdVT1Z3Qi1uWlB0alF6dmRaVG5MQ1dzZGpvQTVFX0txNzVCQXBzRGRkUXMzWUdnRkRicjRwS1lUWWxKeVY0Z2czaVM4MUd0Wmt2ZUVSLTROcDBLa2h5THd1Nlo0Zm9xX0swak1GclFYbWsyWmp5UERxSFlSRVJyaTNmRnJuV2RVaDBJNlhhLW1PZ3ZvMTdVM1pGelZkMjJldDcxSUZ5bmo5SkhF?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T01:20:15.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Áncash",
+   "nivel": "departamento",
+   "departamento": "Áncash",
+   "provincia": null,
+   "distrito": null,
+   "puntaje": 266,
+   "menciones": 41,
+   "ultima": "2026-12-05T15:18:00.000Z",
+   "tendencia": "baja",
+   "senales": [
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 19
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 8
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 7
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 3
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 1
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 1
+    },
+    {
+     "id": "electrico",
+     "nombre": "Rayos y riesgo eléctrico",
+     "n": 2
+    },
+    {
+     "id": "leptospirosis",
+     "nombre": "Leptospirosis",
+     "n": 1
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Albergues con baños, techo, agua y luz; registrar a las familias y a las personas vulnerables.",
+    "Agua segura (cloración, cisternas) y reparación de desagües."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0037",
+     "titulo": "Áncash: suspenden acceso turístico a la Laguna 69 por deslizamiento en Llanganuco",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd1U0VFBNbnlXWWplVDNGeDM2cEFKNklzMzlJcERlMUt4YkhzaXNTenF6ZGNBVVJCb0dEX0EtaFFOb3pXSEV3cjFuOUNPT3lRVG82V2xjeFhIOERLOUZFMVF4M2NvY0dKejNrYlJ3OWx6R0JpVEhKRVc3bHBScEQyMk5JaHpGMk9uaWVucVdjRS1RWWNjVXQtYXJhaUdxQTNydF92WGI4REVzNW12azhxUFBZNXJwV09H?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-05T15:18:00.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0213",
+     "titulo": "Lluvias intensas dañan viviendas, escuela y un puente en Áncash: ¿qué zonas fueron afectadas?",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSFZPMG03VTdaNUtoQjhqT2dLMWlpcF92TUdwSnhjVi1zRUhqS2R5cktqZFRiQVNFdFJXRTM1RlBiY0xvVU95Q0VCV1hzTWFGY1NkTW9TbkVnWWtwOTMtWGJvUThIRzlRWmgtc01QaktDQ3NRVmc5Q3RTTnZvVzRKWExFQ3o0VU5yNUd4YnBmUUVXc1FheWRkblVVQ0dyMFF5bkFMZ0Y1aXQ1ZEZJZWdPUE9oOWVGM0R0SHRacFRLQUJDclFS?oc=5",
+     "medio": "Gestión",
+     "fecha": "2026-12-04T17:14:00.000Z",
+     "senales": [
+      "damnificados"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0320",
+     "titulo": "Refuerzan limpieza de ríos y quebradas en Áncash con maquinaria llegada de Lima",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFJHSlJTa0d2bldPYTBlcldpVnpFNnhtd0NXd2x3eXR6cUt1bG5uWDZrSWFjamY1Nzk2OFpkV0o1MjlNR1FmSkVqY241X1dNNC1aa29iLXRKcU1pZUNVWDYyY0NwQVU2YjlXWWxBbkgxZERkRXhzZGpBT2cta0toSjhTSk0tRDZua1JBVzB3a2lMVl9UWWNTN081eWF1WWQ2RzZZaXpaSk5KdktTQWxhcm44Zw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T00:12:00.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261202-0570",
+     "titulo": "¡DRAMÁTICO! Dengue cobra más vidas en Áncash",
+     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56blI1RWF1UTdjMzZmQzRNTzFNdm5zd2wtT1JqVmpGUEoyQzEtcnZtZldEdmRRSFhUOWxOZEE0d1FWRzJQSHYwNmp1Z2lUTUFKcXBlRWI5UXB3VmtxWGR3am9RSHM5THRlMFhiZUpaMEg0VlB6?oc=5",
+     "medio": "Perú 21",
+     "fecha": "2026-12-02T03:20:53.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "La Libertad",
+   "nivel": "departamento",
+   "departamento": "La Libertad",
+   "provincia": null,
+   "distrito": null,
+   "puntaje": 245,
+   "menciones": 25,
+   "ultima": "2026-12-05T12:01:00.000Z",
+   "tendencia": "sube",
+   "senales": [
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 18
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 4
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 2
+    },
+    {
+     "id": "muertes",
+     "nombre": "Muertes o personas arrastradas",
+     "n": 1
+    },
+    {
+     "id": "electrico",
+     "nombre": "Rayos y riesgo eléctrico",
+     "n": 3
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Llevar la brecha al COER, a INDECI y a la Defensoría del Pueblo, con nombre y lugar.",
+    "Señalizar o cercar el peligro que causó la muerte (ríos, reservorios, zanjas, cables)."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0083",
+     "titulo": "Crisis sanitaria por dengue se agudiza en La Libertad",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONEZHbXpfMkJGdE01NmxTbkd3Y0FWNmxrcU5DV2VMajFqWW1KSUpiMVlpbjNEeHFweHRRQi1MT1Bqa2ZHUG1IdnVXaElXdFh4ZXVGbXJIYm9Rc3NUZ2xId25KSzRwVmlyNE43RERRcExNdUZKdkFMME9RbmZXd0FMTmNuTk05X3lFVV9LNXNLNFdsbGw2cjIxQWNtMnBFS29nTnVQNEpMMGdDc290MnRPdkJDQk92Y3NvTFdZZNIB0AFBVV95cUxOSjNGZk5MdmI4cW52dmJkdF9OaG15eEI2QzZMUmkxZ3dxazhhZENEb3BtMnZJb3kzbUowdFBGd25ESW1sSGYzRUdBVkdxLXd6ZWI3S2dZM0pQVGEtbzJiclk5ZDljbmR6c1ZRRElBaFF3Q2JXT1I4WUI5RV9SWERhU2lNVWF5elpyQkJxZTlITFRmRlVIVkNLUTVsT3BCOTlxVnVicDJiMXlpazlKYnA1eHdfVkZQbjhHUWkzYnNUV0Z0eDVDSVN3WlFLb1lDVDdl?oc=5",
+     "medio": "Diario Correo",
+     "fecha": "2026-12-05T12:01:00.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0291",
+     "titulo": "La Libertad, Lambayeque y Piura concentran la mayor cantidad de casos de dengue en el Perú",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdDlZSzhwV1ZEc0Z4NC1WYV9pMzhfVUxaSklXTFRoWlhGaG1fRFlsZDJURXp6cnZ5Y0RockVoYW5HZkxGYl9tODRVZndkVWtFVG51cXhOMVZUdDRTeGprY3p3X3RSVHNzM200ekhuMS1IVGU1MGxXalNlSFp2azVLcWI1dmg2QnhkSDRWc2o0OEJHRmRKNVRxUTdJRTFQVTZoczhnV3J6UXQ3S0xXaVltUDMwRTZuTU80ekJxV0hlNW9Xdw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T06:44:40.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0352",
+     "titulo": "Dengue en La Libertad: hospitales se quedan sin camas UCI y Gobierno alista declaratoria de emergencia",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzMyTmktWmRERll1QmhMem9ZLURWTnpxVVBUYVhLNUhoRl85X1VaVXdsZ0Q2dGxGc2p2cXFqWVctM3JEemlVYzNlWTh2ZllnZ0o5cWI2ZTFIVXVUR3NhMlp1SjRvX3FNNEJoa09zb2tBNjJyS3l2b0s3alZ2eG1HWA?oc=5",
+     "medio": "Buena Pepa",
+     "fecha": "2026-12-03T20:57:11.000Z",
+     "senales": [
+      "dengue",
+      "brecha"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0356",
+     "titulo": "La Libertad: sube a 23 la cifra de fallecidos por dengue y casos superan los 27 mil en la región",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSGpnNTB0Z0ZENUhETzVkVDJTQnRNcFd3MXFPZFY3X2ljMjBVb20wTFBQT1VYaFhCcHZsYml2bGRGTXlFaDZLLU9zVUMzUTVUYkYtb2hWVjFkSUhPSnFEWW0tT0xZS3RIN1lIcXJFekI4WV9qX2M3b1dEd1BUdHFzSVZzS0Z6SXdHYUpibTdUQU5hdWxJNGJiN2RtLVJuVkUwc18yWUVLbEZHb1dReEd2SzB0WWx4b1d5d21ISWd0ZkM5ZnR6UmR6eEhkeHltMnVBaUczSXRkR0ZNajQ?oc=5",
+     "medio": "RPP Noticias",
+     "fecha": "2026-12-03T20:49:44.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Lima",
+   "nivel": "departamento",
+   "departamento": "Lima",
+   "provincia": "Lima",
+   "distrito": null,
+   "puntaje": 150,
+   "menciones": 20,
+   "ultima": "2026-12-04T07:10:21.000Z",
+   "tendencia": "estable",
+   "senales": [
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 11
+    },
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 3
+    },
+    {
+     "id": "desborde",
+     "nombre": "Desborde o crecida de ríos",
+     "n": 2
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 4
+    },
+    {
+     "id": "damnificados",
+     "nombre": "Damnificados, evacuación o viviendas perdidas",
+     "n": 1
+    },
+    {
+     "id": "brecha",
+     "nombre": "Brecha en la atención",
+     "n": 1
+    },
+    {
+     "id": "agua",
+     "nombre": "Agua potable y desagüe",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Evacuar a tiempo las riberas; vigilar el caudal con el umbral oficial del SENAMHI.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261204-0288",
+     "titulo": "Lima: conoce los puntos críticos donde se ejecutaron trabajos para prevenir desbordes",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmxybElRTm04TVpCRFJNeXBUYVJTZm5nWS1ITmFJbjdaNWZOWmJ3Vkx2a2dKUUVuMlc2dkg5T0pLbHhVX0NDU1FMdG04UHI3ck9XNDYtaW1aQnRXdy1zcVFBQUVMeEpOT3B6ZnRfOWFtMGpDV3AxeEFrVjFoZWdyQm14cHdJU3N2RTFvZHFxa2loVVBzUDM5eWJkTHlNRGMyVXE2STNleW1qTGptMkdScXNvMzlrMnA3UXNXbGNzWWtISzI3QVA3OUZjaw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T07:10:21.000Z",
+     "senales": [
+      "desborde"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0320",
+     "titulo": "Refuerzan limpieza de ríos y quebradas en Áncash con maquinaria llegada de Lima",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFJHSlJTa0d2bldPYTBlcldpVnpFNnhtd0NXd2x3eXR6cUt1bG5uWDZrSWFjamY1Nzk2OFpkV0o1MjlNR1FmSkVqY241X1dNNC1aa29iLXRKcU1pZUNVWDYyY0NwQVU2YjlXWWxBbkgxZERkRXhzZGpBT2cta0toSjhTSk0tRDZua1JBVzB3a2lMVl9UWWNTN081eWF1WWQ2RzZZaXpaSk5KdktTQWxhcm44Zw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T00:12:00.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0365",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | En diálogo con Exitosa, el analista de datos Juan Carbajal informó que aumentó a 16 el número de niños hospitalizados por dengue en Lima Centro. Asimismo, advirtió que esta enfermedad ya ocupa camas en e",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOVdHeWlWbHR6bnllNUNCSkJwM244a2xlb3k3WlBPenFqVWlQV3oyc1RqYmN2dGxFc0g1LXdQS2NSbUdGenRtYVJuR3d4UlRpeUFUdTBYcUJjdnN0amR5al9EcDFGYTQzU0VseXNMUFpSVU41dGZtdU5UdmhxVmdGbzZRakdRcUszZEJKRE9Ta1FQcm91NFl1b0tvQmNBSGNUUlBBajJNdnFRTDhUamZjeUFkdTBfcmt0MFFuS3Q2aWYwdFZfQ2pEZjJxNEo3MGowMG0yaExMUXducDNjUUIxM3NveGRNdw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-03T19:43:52.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0369",
+     "titulo": "Mapa de casos de dengue en distritos de Lima: zonas y calles donde se han reportado pacientes en la capital",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcVdqdTJtOEJKLWJHZjlqY0YtUDQtekhWMTZMUHJMMUpidl83Vjh5VUVwTUFLcTZjRkM0V2ZiNWVXcVV0RmhNcG5wRDlDM3c4dnkyU0VNaXlOeDhINTN3c2xqalkwcHp6VWNTNjBhZXg2VHZ0a3doQ2ZNTVQ0bDhScjFJRzc1Qnk5eWk3MDR1YzR6Sy1MVW5lOUNBb29IamVpRVFXeEZwdFI1Q3ZJRlFwVGl3SXBGM2UxV1Nibk1vR2I1MWVOSHRVbUZ0aGNVNVVRZnBSbHNXWVhkMDZTOGx3NdIB-wFBVV95cUxQckN2cE5DSE5WbGFXbDhaOVpKaVFZZXRWaU4xdlhKZlo1Q2llVWRBTTBNd01DQ2R6S1JBOXRFS2piOFF0TDZYQ0syS3VUaGVIN01FQ1AySG4zZC1MZ1A3YjNXdnMtOFRxM0dMaFJuclY3STRtUGZsb2RFbTI5ajBsdHZUU2tkdjBSbmFlUGx2LTVFZGRzeXlDaHh6a0tadktFSXdTS2hnOVI5RVNzY3VYRi1uSFpZeFlLZEVoWXhtQjZ3cEx1ZE1pQWhvQktqcmxpdmtnYTNPaFJTa3lDTk1JN3B1cVBWRDFZN2JuQ2JWNzk4aXhWSEtWOFRIaw?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-12-03T18:31:00.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Cajamarca",
+   "nivel": "departamento",
+   "departamento": "Cajamarca",
+   "provincia": "Cajamarca",
+   "distrito": null,
+   "puntaje": 48,
+   "menciones": 8,
+   "ultima": "2026-12-03T11:40:08.000Z",
+   "tendencia": "baja",
+   "senales": [
+    {
+     "id": "huaicos",
+     "nombre": "Huaicos y quebradas activas",
+     "n": 6
+    },
+    {
+     "id": "aislamiento",
+     "nombre": "Aislamiento o vías cortadas",
+     "n": 1
+    },
+    {
+     "id": "dengue",
+     "nombre": "Dengue",
+     "n": 1
+    },
+    {
+     "id": "inundacion",
+     "nombre": "Inundaciones urbanas",
+     "n": 1
+    }
+   ],
+   "acciones": [
+    "Hay muertes u hospitalizados: reconocer signos de alarma, referir a tiempo al hospital y asegurar camas, hidratación y sangre.",
+    "Alejar viviendas y tránsito de los cauces; vigías comunitarios en las quebradas.",
+    "Llevar ya víveres, agua segura, medicinas y combustible; asegurar comunicación por radio o satélite.",
+    "Eliminar criaderos, fumigar, vacunar y reforzar la atención de fiebre.",
+    "Motobombas y limpieza de drenes; advertir que el agua acumulada puede estar contaminada."
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261203-0425",
+     "titulo": "El Búho.pe. . PASÓ EN EL PERÚ | Información desde las regiones: 1. Piura: inundaciones y críticas a las autoridades 2. Junín: declaran nula la venta de terrenos de Morococha 3. Cajamarca: rondas campesinas rechazan ampliación del REINFO 4. Ayacucho",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNckt3b1RNbTZldVZrNFB0V1R0c0JGZ0drOUZZLW1NQTh2RHhXLTdkanpuVnpiYjNjUUdFUlNvYUxFQkxnaUgySERuMnZ0eXNSYXpWRWdQYTdicFFWMndPbXpFeXFIV2lRRC1mb0VIdFZaM285QmhadFg2SjYzRXg2aDRIZk5ndlBYY0lLVVlJcmkwWXZ6NGwyT3NYTDBYMDFzVzlaejFBUTNpcHltZjZ6cnBSRHgyb0NlLXJXQWdLUDRXNWFoTncyZXhMSGVJQXhMQWdwNVJNT0xJU0ltTk5yLUxhWVM?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-03T11:40:08.000Z",
+     "senales": [
+      "inundacion"
+     ]
+    },
+    {
+     "id": "USF-N-261202-0574",
+     "titulo": "Lluvias intensas en Cajamarca activan quebradas y afectan tránsito vehicular en provincias",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOelFScFVrMW9DZEtGX3ZYdzRlaTRHeGxPLXZLTVItS3FvcnZqR0FZWEpLa3pvZVNLTW41OWpKWUpjMEluTUZ6VzhlLUl1YmdtR2xrc2h3LWJSLW9GYlJfZVlEaHIwR2hHNW1lUW1OWF9DVEVqME5xSWJNSHBKSXRkcnNiOHlHNGdraV81N0lqdTBSNk42WmZ4N1N1OC1WNmU1SFBfNmtsTi1pcmpSZHBqQ0wzLXljSTZQbE5hT0lFeU5xSUF0VkdmNlpaVQ?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-02T02:49:05.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261201-0695",
+     "titulo": "GOBIERNO REGIONAL DE CAJAMARCA Y NEWMONT YANACOCHA ARTICULAN ESFUERZOS TÉCNICOS Y DE AYUDA HUMANITARIA FRENTE A LLUVIAS INTENSAS Y HUAICOS",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdHlsNU4zLWoxbkNJTmstMWM2OVRnbE56YmVZQkhNRk9ad2dyN2hpZVFzV2RZQ1FYMDNBV2lFR1pzcmUxVWRMeEh6c19fYUZCY1pyVWZHTGYxM1hoYnBCWjVFRjZBOFA0QXhZRG5kY0ItcmJLSnd1aDJuM21kcS0wM3RjUWZiVVd2SEcweGE1aG9WVndHV0N2akF6OS1LOW5xdnNBSllLSnRnM2tfSVdqWTdVSDB3SUNFelpzX1ZPN2hpSUl1Z0hfeFZibkZfS2szak5ZZ05rcWdXR1dPNnd1LUcxa2JhWVFxTDZJeFhxZVJuQXM1MUE?oc=5",
+     "medio": "RCR Peru",
+     "fecha": "2026-12-01T00:04:34.000Z",
+     "senales": [
+      "huaicos"
+     ]
+    },
+    {
+     "id": "USF-N-261128-0878",
+     "titulo": "Dengue en Cajamarca: 1.106 casos y dos cuadros graves",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZlZPelN0SVRRV3I5alc0TXB6bjdpRDFNSEwyczIzZVVWWFhGVUNhQm12aFdOOTQ0SGRudUd1SG90N1lkSU9IZjlZak5GM0hHaTM2aEJSSXNUSTZtdFFWdWliakQtejFia04tUWN2WEo4ck9tNzgycXdoNG50TXMxRg?oc=5",
+     "medio": "La Rotativa",
+     "fecha": "2026-11-28T05:02:16.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  }
+ ],
+ "salud": [
+  {
+   "departamento": "Tumbes",
+   "dengue": 2,
+   "leptospirosis": 0,
+   "agua": 0,
+   "oficiales": [
+    {
+     "indicador": "Casos de dengue 2026",
+     "valor": 2394,
+     "corte": "2026-10-29",
+     "fuente": "Diresa Tumbes (reporte regional)",
+     "url": "https://elpopular.pe/actualidad/2026/10/29/dengue-se-dispara-en-tumbes-casos-superan-los-2300-y-lluvias-por-el-nino-encienden-las-alertas-que-zonas-preocupan-2504121"
+    }
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261204-0284",
+     "titulo": "Región Tumbes reporta entre 60 a 100 nuevos casos de dengue por día",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEFnbXZ1SktGX25YZW00eDE0dHpXQWtQV0VwYUNRRzA5Znk2b3hSMUlvVGVNLVVDXy1nWTB0M1JrTnZQVlg1bzlvSkZMZlRURElJTm9PUENRZ3VrV0ZaTmFJeVl6bzZIQnp2eVFhRmxlVVBleG9NdHV2aVFLM3hGdTU0eDlYVzByRE1veUtVdGlBclVqX04tVUQtQVN0MTE2RUtqNUx5U0FyWjg?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T08:50:51.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261117-1512",
+     "titulo": "Tumbes: hospitales y centros de salud no tienen pruebas rápidas para detectar dengue",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOek5leXV6RGZGR2hEdDMxTVA2ZFFxelNSZl9WcV9KV05tS3pxNkVWY0Jwb3pGOGk4UTlVbndPRWZ5bHZYSHp3REdhcVFRU0JGM0RNRzV1d2x3VGhUYkFWLWpjd0VVTVRoYm0yV2Jaa1RhT0lrVUYyazZWWWcyZUM4V2lNZF9qT0lzdHdNVjJodVpXQW1tV2VpZm9LMEJpNEF6ZEZ4dXdOS0Y0Wjk2bjNxeGhyTkdBMkU?oc=5",
+     "medio": "Gestión",
+     "fecha": "2026-11-17T08:00:00.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "departamento": "Piura",
+   "dengue": 22,
+   "leptospirosis": 5,
+   "agua": 15,
+   "oficiales": [
+    {
+     "indicador": "Casos de dengue 2026",
+     "valor": 15716,
+     "corte": "2026-10-31",
+     "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+     "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+    },
+    {
+     "indicador": "Fallecidos por dengue 2026 (12 confirmados + 5 en investigación)",
+     "valor": 17,
+     "corte": "2026-10-31",
+     "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+     "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+    },
+    {
+     "indicador": "Casos de leptospirosis 2026 (probables y confirmados)",
+     "valor": 3280,
+     "corte": "2026-10-31",
+     "fuente": "CDC-MINSA (SE 43)",
+     "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448"
+    },
+    {
+     "indicador": "Fallecidos por leptospirosis 2026",
+     "valor": 9,
+     "corte": "2026-10-31",
+     "fuente": "CDC-MINSA (SE 43)",
+     "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448"
+    }
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0010",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Vecinos del sector Los Polvorines, en Piura, alertan sobre los riesgos sanitarios que enfrentan debido a las inundaciones. La falta de desagüe provocó el colapso de los silos, generando preocupación por la aparición de enfe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOekV0YXA3cmRRck1jOGFmZFBQOTNxUk9CTXJZRmhBcDRqTGJLNURQSUVWM2VRVno1Z3JneGxoc05YVFJJRF9Ic3pDYnBqcVgtZkU0RDUzNmVrUTJZZ0ZXWnoxenczdzVDZ3h5YXFVSE9nVnhKZ3EwNDZQQl91MXBoc3FtZjJmQXNFTTVmOWhCTWxHc045d3JLbndNbVRPcUNobzF5Q1h1SzJBdUVRTU1peTRmOVpRZkhqaVl2ZC1Vejl3Y21pSml4LU5GUG9BNGk5Z1UzeUFaUV8zdWYzWlI4NUdlRVZJbl9xU1Uw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T17:26:39.000Z",
+     "senales": [
+      "inundacion",
+      "agua",
+      "brecha"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0078",
+     "titulo": "El Niño golpea a Perú: inundaciones, dengue y preocupación por el futuro del agro",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOU5DenI1UjMxZGpiTmFxZC1VdnlVbVFCTS1iYUFVdDQ0RFluSmR1MGVWY2xBWUlGQUVaejNkOWxXbVRMRGdZTFByVzZpVWNPbHJJdGw0cVVrQnJfd3UwYkZJaDcySkFXRFRHX0R5QTRTSWpBektrakR0WjBabmV0MFVaYnFOSFVSOHFDdUdzdVpTcFZEWTRZWjdNcVdzWVlCaFl1VE5vVFNhR3RZc3dRUXVWTld5RHlRUTRCbUhhakJ0N2s?oc=5",
+     "medio": "AgroLatam",
+     "fecha": "2026-12-05T12:23:52.000Z",
+     "senales": [
+      "inundacion",
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0098",
+     "titulo": "Minsa ampliará capacidad de atención por dengue ante saturación del Hospital Santa Rosa de Piura",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVZHOTJnaWJnSGgzU3RhWkhfZkEwandfQXRMTlhNZDJXSzFlTC1TcXlnTnNHdjVCQXVmYV82bDNIN1NpcmlHM2RrdTM3X3czR1lrbmtrYWpJUkFfMVBra25rVTlaTnRtRm5TcXdWTDZBbVNHRzRGNzNJZGN4UkxSb2EwWVZLb1Q1UFN1Qm1TNkZCOWM?oc=5",
+     "medio": "Canal N",
+     "fecha": "2026-12-05T03:46:24.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0121",
+     "titulo": "🔴🔵 Con este deceso en el hospital de Sullana, la región Piura alcanza 23 muertes y supera los 23,000 casos confirmados de dengue, escenario al que se suman cerca de 3,700 diagnósticos de leptospirosis.",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUExJMkIwdnJZQUE1Y0xDUHFOb3lncjR0bGVhWWk4akJkSmlUdjZRdkp6dFRBa0o1TUlXLTcySjkteVhVOHR6anZZd1M4Nk1CWE1iY1E2aVJpTlhKRlZiV2pxYmJvOWpjNUl0ajZsU1BDR3dDNGtNTGJDdnAtNDRWb1U1aU1nM2RZanFncnFqRGU3dnltN0huQlBZbEtORGJ0VDV6TVhSckJ5NnVJM21Qa0RoaHMtNVRuMWMydFBuLWpvMTNxWWNQVHQ0SGNKYzRNYTI5TmpNRGdYeHJLWnRzUGVEaWk?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T02:14:17.000Z",
+     "senales": [
+      "dengue",
+      "leptospirosis"
+     ]
+    }
+   ]
+  },
+  {
+   "departamento": "Lambayeque",
+   "dengue": 35,
+   "leptospirosis": 0,
+   "agua": 2,
+   "oficiales": [
+    {
+     "indicador": "Casos de dengue 2026",
+     "valor": 10559,
+     "corte": "2026-11-05",
+     "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+     "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+    },
+    {
+     "indicador": "Fallecidos por dengue 2026",
+     "valor": 25,
+     "corte": "2026-10-31",
+     "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+     "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+    }
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0009",
+     "titulo": "🚨 Padre Simeón, amigo del papa León XIV muere por dengue en Lambayeque, región que supera los 23 mil contagios",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOXNxeGt0d0plWDB4WEcxRWkyTUZPNFFCandJUXpvdXlaLV9WR0hVUFBmUDA3Rm55c1J1YVJ5WWNQZUx4amk2WWYyQnRreEhHUGdvMnB1OG96Q1lWa21XZlltem44aHQxYklQYld0RmY3MzBSMFAwYVhwcWZveEJWYXR0djVPa083bDFCV0U2ZndJTzdTN0REQjJ5dEtMTFZGU0o2Z0dub3g3Y08tN1ZHOVJyVE1DZjZsdndUd1NsT0dUUGViN1JfMXg3X3E4U2Y3Tlkza0ZSNHBVWFg4cmt5WHRqUUhjeDk3cWJFV3RnQkU?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T17:38:30.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0060",
+     "titulo": "Fallece el vicario de Lambayeque tras registrar complicaciones de salud por dengue en Chiclayo",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVXF1TXc4WGI3Um9NeXlCV1JKMUlkdDdHWUxYMkstb0JELWYyQzVpYU96VWNzeFBjUWdvR0hLTmFIQlhIQ1RlR2lPSTdLNzR0cmdOYjg4YUN2ODE5OWFBTnc5dHUxSFlIVHZBcmh6akpYTDhNRkZGYnVob0VLYUlMcmJ3dVRjclZIbmdIQWZWQTh1dHg0b2tYY0xnYWs1MlhNNW9NaFVRNHR3NTdEcWc5VzlEamNrdWRUYUZSYlZnMFlUaU96SnBsMGVoV1FFNkRqdVhYLUV4eUczV2JHdUctbTdVa9IB9wFBVV95cUxQTzBRMUtBc1ZvU1I0aC1lMFAtNWZmSHlUbDZ1S0ZnYldCcmwwWUZVN2NZb0RMT212OFFZNnR2TnQxVUVtdnpUMktTZ1ZrMl9TbElNX1pJbmNtbTJ0QmRieW1iTHRJMi1xTDlud3NCSkVRRzduRml2c08xUURPS01RdW80dEgwa3NiOEo5elcxYkhKXy1kX0NrTURxZDUxT2d2UTVDMmFsaFJUd2RJVEtDRVk4dkJCTW9ja21HaEhMMnJsVEk4VHNXaXJBUGIzbzlpRElpdjNRTFQxYlM5ajVFMXlkdmVMMkFnUEhCVFVwYy1tNmxjMVVV?oc=5",
+     "medio": "El Comercio Perú",
+     "fecha": "2026-12-05T13:48:04.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0085",
+     "titulo": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | En Chiclayo, la comunidad católica de Lambayeque se encuentra de luto tras el fallecimiento del vicario Simeón Gonzales Cruzado, amigo del papa León XIV, a causa del dengue. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnlrQldja3lWcFg1eXJ6OTRMV0V5M0lfOFhKbjFPaFJqNWdpeFlXVGRvUmNJZXJneHlWZWNPekpHN1I0YzdQX1hLVkRDQk1jYTdtT3plbHg1VXdocGtONDNLUkRXMVZua2ZfeFZBTkd2UlM5cEpEcEJucDliZFA4bHMtM1dZYU0zcFZSbm1kMlBnVldmVm13Q2Z1UmtlZjIxSE5DM0thOUQyVEhvcXkzdDlVOFRHOFdxSUJBM29CTi1wemR5MVdvcTQ3WmhFVGZKZHVCUGh3clVYeXUtVkpGOFFyZS10MXpjV1RZ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T11:45:09.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261205-0129",
+     "titulo": "🔴🔵🚨 #AHORA | En conferencia de prensa, Luis Dyer, ministro de Salud, brindó el reporte de la enfermedad del dengue en las diversas regiones del país siendo Lambayeque la más golpeada registrando una mayor tasa de mortalidad con 51 decesos. 📻 95.5",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRDNVWUJzalQxenM0WUMxWHJOMV9ZcEhscUNkSmdSc0pWTG5hbl9zMnRmSUdyZkdFN3p3bjQ0Uk5HZ1Bncjk1R3ZIZjd0REl1QmNjYU5BcVhiemhBeE5MeGhma200NVlpMEtEQ1l5R0JuWmxFamNpX0dVMHpyazJGSjlqMXd6QnQ5U2hDMEpsb052THRsendYeHV5T2ZmMy1LdXlQQWprT2RCTUIyWnpIOHpSYVhsNGUtNHpjREgwSlZQSjktT0JwVm9PeDNTYXJkTkdvV1Jra2QtR0ZCbUZsX2xzSUI1dw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T01:24:22.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "departamento": "Cajamarca",
+   "dengue": 4,
+   "leptospirosis": 0,
+   "agua": 0,
+   "oficiales": [],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0070",
+     "titulo": "Simeón Gonzales, amigo del papa León XIV, fallece en Chiclayo tras complicaciones de salud: habría sido internado por dengue",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXFBRG53aFU5WFZOX25LVV9GajdNY1JfMzRyNEUtV0t4bXhnMUhDNkRSZU9RYjRwYmQtLXNwTHMtY3V4eVkzQ3lrc0tsd0pFc0F5WElfNFBmT3FJZE5uY3lVeERENmVLbUVhb1NLM0xNV0MxdThTSVowM3VERzNVcnpfSV9yREl2VXB2NzliZUdKZXR0dDQ0LVNfd3Jqb2hjc3paSEV3RXQ0dXhDWEtYSTJpMmduNFl4c2hOalYwaXpBSWdRb05pNG9kTHFjX2dPM0ZKQ0NOTHZJYkNidS0zM2FMbzA?oc=5",
+     "medio": "Revista Caretas",
+     "fecha": "2026-12-05T13:14:10.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0287",
+     "titulo": "Investigador de San Marcos desarrolla una app para el cuidado de pacientes con dengue",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjlLRWhDWTUxcWh3cWdvbnRkTkJwdmhEeUpCMU9SNTFHWDkxQUt2ZGI5LXNfNllpMjJCZFJxVWdWdm5qMzJsY0NMbXgzVFBSLWs0WkhOWlFQNmdDa1YzNUx0SXNpNmNvZkdKb1ptOEJYOER6eTFxcVhibXFJLWZkeDZaM2RCWU5BZDh1T3RHVGlNZlZ1OUJSNkhlbFVuTktZRVZseXk2REZOLTdpa29uVlh6c1JoaXZwcVlj?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T08:00:00.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261128-0878",
+     "titulo": "Dengue en Cajamarca: 1.106 casos y dos cuadros graves",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZlZPelN0SVRRV3I5alc0TXB6bjdpRDFNSEwyczIzZVVWWFhGVUNhQm12aFdOOTQ0SGRudUd1SG90N1lkSU9IZjlZak5GM0hHaTM2aEJSSXNUSTZtdFFWdWliakQtejFia04tUWN2WEo4ck9tNzgycXdoNG50TXMxRg?oc=5",
+     "medio": "La Rotativa",
+     "fecha": "2026-11-28T05:02:16.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "departamento": "La Libertad",
+   "dengue": 27,
+   "leptospirosis": 0,
+   "agua": 0,
+   "oficiales": [
+    {
+     "indicador": "Casos de dengue 2026",
+     "valor": 17953,
+     "corte": "2026-10-31",
+     "fuente": "MINSA – Sala Situacional (SE 43)",
+     "url": "https://elbuho.pe/?p=442404"
+    },
+    {
+     "indicador": "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación)",
+     "valor": 7,
+     "corte": "2026-10-31",
+     "fuente": "MINSA – Sala Situacional (SE 43)",
+     "url": "https://elbuho.pe/?p=442404"
+    }
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0083",
+     "titulo": "Crisis sanitaria por dengue se agudiza en La Libertad",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONEZHbXpfMkJGdE01NmxTbkd3Y0FWNmxrcU5DV2VMajFqWW1KSUpiMVlpbjNEeHFweHRRQi1MT1Bqa2ZHUG1IdnVXaElXdFh4ZXVGbXJIYm9Rc3NUZ2xId25KSzRwVmlyNE43RERRcExNdUZKdkFMME9RbmZXd0FMTmNuTk05X3lFVV9LNXNLNFdsbGw2cjIxQWNtMnBFS29nTnVQNEpMMGdDc290MnRPdkJDQk92Y3NvTFdZZNIB0AFBVV95cUxOSjNGZk5MdmI4cW52dmJkdF9OaG15eEI2QzZMUmkxZ3dxazhhZENEb3BtMnZJb3kzbUowdFBGd25ESW1sSGYzRUdBVkdxLXd6ZWI3S2dZM0pQVGEtbzJiclk5ZDljbmR6c1ZRRElBaFF3Q2JXT1I4WUI5RV9SWERhU2lNVWF5elpyQkJxZTlITFRmRlVIVkNLUTVsT3BCOTlxVnVicDJiMXlpazlKYnA1eHdfVkZQbjhHUWkzYnNUV0Z0eDVDSVN3WlFLb1lDVDdl?oc=5",
+     "medio": "Diario Correo",
+     "fecha": "2026-12-05T12:01:00.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0164",
+     "titulo": "Dengue en La Libertad: hospitales de Trujillo...",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHE5aWl3Ull3UGJjTWRkVHJJbTNlUmNMd3FTQ0Y0UW5XNFZwN0wyUTVWSjZpQ1lvNTlXWV96clFfQTVCUVctTlhGRGRrQTdqck5wcHdxUy15U01vQUZyX1owNERKVHFPbndfU0k2bEw2X1BRYjNKNF92UlBnRk9ERDlLREUtVlBRczBFRXNueU9uWmpWMzU5OWlEMWRsM09ibzZub1g0aVAxTnlTa3p4SdIBsAFBVV95cUxQMHE5aWl3Ull3UGJjTWRkVHJJbTNlUmNMd3FTQ0Y0UW5XNFZwN0wyUTVWSjZpQ1lvNTlXWV96clFfQTVCUVctTlhGRGRrQTdqck5wcHdxUy15U01vQUZyX1owNERKVHFPbndfU0k2bEw2X1BRYjNKNF92UlBnRk9ERDlLREUtVlBRczBFRXNueU9uWmpWMzU5OWlEMWRsM09ibzZub1g0aVAxTnlTa3p4SQ?oc=5",
+     "medio": "Panamericana TV",
+     "fecha": "2026-12-04T22:17:36.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0216",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Los centros de salud de Trujillo continúan desbordados ante el incremento de casos de dengue. Pacientes deben esperar en los pasillos mientras reciben atención en instalaciones que no se encuentran en óptimas condiciones. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQN202QkYtejB2TlNpWUJhakozMXJIS21RQUJHMXZBSGtQWHVXS2JVZE8yLXJsR25LV1pEX1ZpaUdIcnVLc1BnWFlrYWtnN0hia3RMWWFXUThjVUUwQnRLUWNCSWFId3RtLTFUNmlfU3hjMzlaczNRT0w3dG5LYjVGS3dMNnhDV2U2bG5Hd0hpeTYwMnhDREtFNi15SWwzSlhubXhGQjdueEplUFN6QjNKaUtlcVk3NFlvcmxOZXg1X2NGM29yOGhYeHBEMFNRZ2RnUzg5MHFYU3lmcE1zUkkyaEI3b2Q2akpxeHdEbmFuTmg?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-04T17:04:46.000Z",
+     "senales": [
+      "desborde",
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261204-0291",
+     "titulo": "La Libertad, Lambayeque y Piura concentran la mayor cantidad de casos de dengue en el Perú",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdDlZSzhwV1ZEc0Z4NC1WYV9pMzhfVUxaSklXTFRoWlhGaG1fRFlsZDJURXp6cnZ5Y0RockVoYW5HZkxGYl9tODRVZndkVWtFVG51cXhOMVZUdDRTeGprY3p3X3RSVHNzM200ekhuMS1IVGU1MGxXalNlSFp2azVLcWI1dmg2QnhkSDRWc2o0OEJHRmRKNVRxUTdJRTFQVTZoczhnV3J6UXQ3S0xXaVltUDMwRTZuTU80ekJxV0hlNW9Xdw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T06:44:40.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "departamento": "Áncash",
+   "dengue": 36,
+   "leptospirosis": 1,
+   "agua": 5,
+   "oficiales": [],
+   "fichas": [
+    {
+     "id": "USF-N-261204-0221",
+     "titulo": "Huaraz: adulto mayor de 86 años con dengue grave permanece en UCI",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnZoS0syRUxNNEplUlVqTExyQkdOVmFqcWZ4RkNPdjd4X0Y0VWRTQThuRFdZS2FOT2wtODM2RUY5SWg5cUR3SGRNNEVmS2JxbExSOEZoNGh6RVYyX2lzSS10NmRGTU5kQmxjb2ZSdWJ1S1ZtWFoyT1lIS3VFcDluWFZ2U0E4bHJwVkNuR2gwTlpTZmVtaHF4cGo2UTBJZ2lRVnRIdDJB0gGrAUFVX3lxTE01SHNxc0kzTktQT3h6b2NxN1QwS20xcWdCYzRTeUQxWWQyN1dHak1WQ0syWjhGMzFHQWlpa2dkRWRraXV0a3BYa2tZQ3BvZXpWNnVMOEhfaG1zQS1Jb2tud1V6WkdmYWlEQm1yTWQzcFlHS0loMVBZR2ptLURrcWpiMGI1eVVWYXhfUERCVlFoUE9OUW82VHROampLc0ZMcFRab3BaVXBIdm5qSQ?oc=5",
+     "medio": "Ancash Noticias",
+     "fecha": "2026-12-04T16:10:15.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0333",
+     "titulo": "Áncash: lluvias y huaico afectan 5 viviendas y servicio de agua potable en Carhuaz",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3prZjlTLUN1TUpXUTlMZFlDS1ZzVTFQMVg0LXVQZWI5R1pOZ3dCRVdTWEMzUDdRalNDWjdpLVc4OVVyNGNEMkNkT2lBVW5haUdhX3JsVUtKSjhXT1M4TEVtbkdmTnUzU3BTNGN6bjlIdEhLbklocUZibVZocEFMcHpmaUpsR3NnWFRRQjJvSUpFeWJ4d19HaXRtNzFzYU9IcEJZODh2bnJEU0U1MGFV?oc=5",
+     "medio": "Radio RSD",
+     "fecha": "2026-12-03T22:47:41.000Z",
+     "senales": [
+      "huaicos",
+      "damnificados",
+      "agua"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0338",
+     "titulo": "DENGUE NO DA TREGUA | Áncash: mujer de 78 años muere en Chimbote y es la víctima 12 en un mes",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaG9OZldPUmhuclM5Y195V3ViN0lzN01jVmtkNGRVcG9TZFhQVDRWTHlJNkRDVWVnQnM0M1pidnhrek5mWjFaR0JuTnZFQlVLaFNvdUlvTGU3Q3dEU05FZV96eUJfWGhaTUsxOEdzVTcxWFdrQ3BZei0tSG10Y2p2TUJaMzExWUpLdkhDR3E2TkdXM2JHSmdURkRGckpJSFd4Qm4tZXo1bl9XYWRaUC16cHB5V1ZoZ2N2Y3dvSWNuSVgzMFlPWGVqRg?oc=5",
+     "medio": "Radio RSD",
+     "fecha": "2026-12-03T22:15:34.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0371",
+     "titulo": "Áncash: detectan presuntas larvas del zancudo del dengue en hospital de Chimbote de EsSalud",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzNmSEppM3hTTS1FcjBtajdDNF9zdmhzcnFlbVFEZGotTG1OQXdxZjY4NGNlQVJYOHlZT3JOSmlfX2NQSkFVZVVKRGdEa0ZyUjJXUWdRb1RGeldVX0kyckF3Y2ExR280NktTaU9qbnRxSURyRnNsMC0xLVl3RTRzdDI0Ri14UlJRbHhzSlplTjRoUlU3cVNVemNFcFJPVTJIcWprTDcwNl9qbE5PWVNicUxpNzctNFliTW9iNXUxSEozVGF0R01CemdscTNjZw?oc=5",
+     "medio": "RPP Noticias",
+     "fecha": "2026-12-03T18:23:53.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  },
+  {
+   "departamento": "Lima",
+   "dengue": 11,
+   "leptospirosis": 0,
+   "agua": 2,
+   "oficiales": [],
+   "fichas": [
+    {
+     "id": "USF-N-261203-0365",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | En diálogo con Exitosa, el analista de datos Juan Carbajal informó que aumentó a 16 el número de niños hospitalizados por dengue en Lima Centro. Asimismo, advirtió que esta enfermedad ya ocupa camas en e",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOVdHeWlWbHR6bnllNUNCSkJwM244a2xlb3k3WlBPenFqVWlQV3oyc1RqYmN2dGxFc0g1LXdQS2NSbUdGenRtYVJuR3d4UlRpeUFUdTBYcUJjdnN0amR5al9EcDFGYTQzU0VseXNMUFpSVU41dGZtdU5UdmhxVmdGbzZRakdRcUszZEJKRE9Ta1FQcm91NFl1b0tvQmNBSGNUUlBBajJNdnFRTDhUamZjeUFkdTBfcmt0MFFuS3Q2aWYwdFZfQ2pEZjJxNEo3MGowMG0yaExMUXducDNjUUIxM3NveGRNdw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-03T19:43:52.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261203-0369",
+     "titulo": "Mapa de casos de dengue en distritos de Lima: zonas y calles donde se han reportado pacientes en la capital",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcVdqdTJtOEJKLWJHZjlqY0YtUDQtekhWMTZMUHJMMUpidl83Vjh5VUVwTUFLcTZjRkM0V2ZiNWVXcVV0RmhNcG5wRDlDM3c4dnkyU0VNaXlOeDhINTN3c2xqalkwcHp6VWNTNjBhZXg2VHZ0a3doQ2ZNTVQ0bDhScjFJRzc1Qnk5eWk3MDR1YzR6Sy1MVW5lOUNBb29IamVpRVFXeEZwdFI1Q3ZJRlFwVGl3SXBGM2UxV1Nibk1vR2I1MWVOSHRVbUZ0aGNVNVVRZnBSbHNXWVhkMDZTOGx3NdIB-wFBVV95cUxQckN2cE5DSE5WbGFXbDhaOVpKaVFZZXRWaU4xdlhKZlo1Q2llVWRBTTBNd01DQ2R6S1JBOXRFS2piOFF0TDZYQ0syS3VUaGVIN01FQ1AySG4zZC1MZ1A3YjNXdnMtOFRxM0dMaFJuclY3STRtUGZsb2RFbTI5ajBsdHZUU2tkdjBSbmFlUGx2LTVFZGRzeXlDaHh6a0tadktFSXdTS2hnOVI5RVNzY3VYRi1uSFpZeFlLZEVoWXhtQjZ3cEx1ZE1pQWhvQktqcmxpdmtnYTNPaFJTa3lDTk1JN3B1cVBWRDFZN2JuQ2JWNzk4aXhWSEtWOFRIaw?oc=5",
+     "medio": "Infobae",
+     "fecha": "2026-12-03T18:31:00.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261202-0552",
+     "titulo": "Dengue en Lima: los distritos con más casos y la alerta por una ola en el 2027 que podría superar a la del 2024",
+     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNR011UV9sZTFvM2gtQzJGUE5vcHJXemdxNVl6RTJyRkc1SDViRWkyOFl4MGhmaDRoNkVVMWlxVS1YdUM5bVNmUVp0aDFXSDhfQjVBRG1sSjVDZnV1NVUzSTl1RTUzdHN1cVphcXpubThLc0k5UHBJSW8wd1ZZMzBiRk0wXzhQTGpGUl8yOWp5Q29PT2E2eF8zTktvS1Y4RUJwREwyS00tUFFOSmdFYVJHSlM0VFB6WTk5ZGpvdE5EZG9MUTBrYl9aMncwOEFTYmN0N2lSQXAtb0ttV3poWW9LRC1ubWNCYXQ5RGFXTm9Wdzg3Zy1INmdzMkdvNUZBQzE00gGUAkFVX3lxTE14RnZwcVYwZHFENmRvREF1eWZYYWFOVGhScm1zeDFKTy1kWlp2Z2VKWnVNQ2REYkhzX2k2aTFxN1M2Q2h4WER6WmU2NU5aS3QyQzNzbklRb2lCRERZOC1KZHV1aHNCLWZzS2w3ckpzZDZxeTM0M1VrSktKVWpldEpVS3hDOHZQQ285YlpzX0wyUk5nc2l4c0JXN2pHVmRTUkZOQ3o1WGNYS082T1dYRF9aSkRGTzc3akNtNmlBb3dkM3QzQXRlRkotcE9zTFpkRzVObUlTUklQelhKbnA2VjM1MWRsLTVfNW93cmRzemJjcU95S3UxR2ZyalhaWXNrVUNrM3Y2R1ZRWVJIcGExTWJoWHFyMQ?oc=5",
+     "medio": "El Comercio Perú",
+     "fecha": "2026-12-02T12:08:03.000Z",
+     "senales": [
+      "dengue"
+     ]
+    },
+    {
+     "id": "USF-N-261130-0707",
+     "titulo": "Dengue en Perú: La Libertad y Lambayeque lideran en número de casos, ¿cómo está Lima?",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUdmUkRXQXNZTHZiSnJ4N1p4OVZNaGgyU0I3T1hNYTFiWVpMWl9CSGdMM2MxZW9kOFFyc0ZIeUY0ZVVxMVhnOHdhdTNZXzF4VDdiVjYyTmJ5QnA0eHpOLWRUWU9xQzhOcGx5Zy1HR2dLX0sxcVBodjZQbmpnN2x2blNseEpicjh1ZzZxTDJOcXZZVmZqWk01SnFrN05aUUYyMlFheUVqNFlJQVAybV9wSnh4OG8?oc=5",
+     "medio": "Gestión",
+     "fecha": "2026-11-30T20:52:00.000Z",
+     "senales": [
+      "dengue"
+     ]
+    }
+   ]
+  }
+ ],
+ "brechas": [
+  {
+   "id": "USF-N-261205-0004",
+   "titulo": "Varias zonas de las regiones de Piura y Tumbes, en el norte de Perú, amanecieron este sábado inundadas tras una intensa lluvia de cinco horas provocada por el fenómeno de El Niño. La emergencia obligó a movilizar a efectivos del Ejército y de la Marina de Guerra para evacuar a los pobladores y drenar el agua acumulada, mientras los vecinos exigen la presencia de la mandataria Dina Boluarte en la zona.",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlJDMDlTTV92WkF0OW83WDNNTHdFYzdvSVVEcnM5aHFjUmkybVZtcTB5ekVjc0FYeXA1N2JXcm9xQTVpRHBhLWs2YVU1UDAyUVcwYml5NkEwaWkweHRHV3JvQlE0QXVqQ2lZcG8zZ3RiSzZWNUd6VHBkQ2tLTzlpclp1a0tOX0NPYnhPMDVablpJdlFvb3ZmVFN6OEhmY3lKTlhBYjFtejN1RXUweHFKSnV5Nkw2dHRfLUY5aVphdFBCY0Fub255Vmk4c1Q1aFMtcXc2d1hDTzdHYlNPTGNZ?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-05T18:06:04.000Z",
+   "senales": [
+    "damnificados",
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Tumbes, Piura"
+  },
+  {
+   "id": "USF-N-261205-0010",
+   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Vecinos del sector Los Polvorines, en Piura, alertan sobre los riesgos sanitarios que enfrentan debido a las inundaciones. La falta de desagüe provocó el colapso de los silos, generando preocupación por la aparición de enfe",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOekV0YXA3cmRRck1jOGFmZFBQOTNxUk9CTXJZRmhBcDRqTGJLNURQSUVWM2VRVno1Z3JneGxoc05YVFJJRF9Ic3pDYnBqcVgtZkU0RDUzNmVrUTJZZ0ZXWnoxenczdzVDZ3h5YXFVSE9nVnhKZ3EwNDZQQl91MXBoc3FtZjJmQXNFTTVmOWhCTWxHc045d3JLbndNbVRPcUNobzF5Q1h1SzJBdUVRTU1peTRmOVpRZkhqaVl2ZC1Vejl3Y21pSml4LU5GUG9BNGk5Z1UzeUFaUV8zdWYzWlI4NUdlRVZJbl9xU1Uw?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-05T17:26:39.000Z",
+   "senales": [
+    "inundacion",
+    "agua",
+    "brecha"
+   ],
+   "lugar": "Piura"
+  },
+  {
+   "id": "USF-N-261205-0013",
+   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Vecinos del sector Los Polvorines, en Piura, continúan afrontando las consecuencias de las inundaciones. Los residentes denunciaron que el Ministerio de Vivienda llevó una motobomba sin combustible al lugar, lo que impid",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeVZpR2N4SWNON0wwRHMtQkdXakFxeWJwNU1Oak1Hb0tGbU9hMjJycGkxTkZMY1QtZmpkSTZZVHZNTzJwQlRwTmlZTDZmTWxtM1ZveWl1UzROTU9MZ1RwdDZxb0tMckZDbWRCLWhCNnhRaGd0QzZkbE5xNFdpZUc3UjR3UDNKYldBU25LR2R6NXZKbkxEQjlNbjR3azJqSXB3aTRaNDFHU1ZKRjRKYWl0NGN6VFZscG5sUDcxWlRYSzQta2Z2R0ZGNFYzQXZOUWUxX09yZ3BKZk9hTjk0M3c1RkVzLUkwQmdqSGVFelhjNHd1dw?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-05T17:12:21.000Z",
+   "senales": [
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Piura"
+  },
+  {
+   "id": "USF-N-261205-0023",
+   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Vecinos del sector Los Algarrobos, en Piura, piden ayuda urgente tras las inundaciones que provocaron el ingreso de agua a sus viviendas y ocasionaron daños materiales. Las familias necesitan apoyo para atender la emer",
+   "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQczc4aVZzZEQ3WmRodlczNjFjYWl3SzdWYTdLR1FXRElEbzJZamRUWTN2ZElYQ01ydjNzNVl0SElRTFE1U3hWa0ZSMlhQcDFyOXA3YkMxbnppUnczSWhYQzctMGRLWmE5Zl9IaTB1R3c0ZVRaYzJkQTRGNXd1MnJPZk1PUVQyM2NudUVwYXhOaE9PUi1NVlo3bUJIOEdlVlQyME95RWxEeFFJN1JMYzhzeXBsMUpEbGtmN1ZuVTJPMUhFOXQ4X1E0S2RtZGE1OGRYZHYzQ3c2RTBXNmJCMTdtTXllRkhDeHZuV0dzWXpDVHFPUzBQQnFVSFdaSG1rcWsx?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-05T16:14:43.000Z",
+   "senales": [
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Piura"
+  },
+  {
+   "id": "USF-N-261205-0026",
+   "titulo": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Más de 40 viviendas resultaron afectadas por las inundaciones en el sector El Calamar, en Puerto Pizarro, Tumbes. Ante la acumulación de agua, los vecinos piden apoyo urgente con motobombas para drenar sus viviendas y evitar mayores daños. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSUE2cVdFR1pucVBlQW0xVXkwazk4NGFzSFpVbGdIN2xER2xPY2E2U3dQbDEyUDR0N3NDeGxlZWNFdDJRVU05S3YyclpwSE1jNTA0NzduTk40U1VjVnNwZ1VBTzdqanNVT0RFLU0xbjNXaHVmR2RjanVTNzlJWW9QcFRSNkZIc3l3Nk9lMG0wclBhbjgtcXlrMUJyTTVBN3RzZlRTckJJR0NKbUNHVFpKM1pDNUZMY2NvRnNEZXoyTlBabDQxTW1fWTJvVWFvbGpSZGhvVDdNWDNmZWY1M3hSSy1mZGZ1WjFvRHhYbkgxdW9laEFtZ0RmbzBERmVSNXJSNEhlQTBkZDE?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-05T16:05:28.000Z",
+   "senales": [
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Tumbes"
+  },
+  {
+   "id": "USF-N-261205-0029",
+   "titulo": "Piura amanece bajo el agua tras casi cinco horas de lluvia: vecinos denuncian fallas en las motobombas",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVUhuRjZTRTUtMkF3SXoyNkZ1cDdaOHNSUlRuQjNnZzZWRnM2UzZjcVBDWHdnX0RlOHgwNnpWeWI5Q2xSUFVDRDRhUkVBVzNiZ083R3hmSU1kM2JRM2hCa3B5N3NxMWd6TWFqUU1sdkNoZDlCSDA1WlJMclZTb1E3MVlYTWRvMXRjQnVLUlhqazhMWkExdVQ1dkNqY25IdHRfUy1PZnJKVHhpcVFRZk43UWI2ajJRdENfNjM2c3ZBUW1WTERkUi1fWjJOdUE4RkZKY1A5ZEpIblQ4aWNXTHB3TmJzT29EUdIB6wFBVV95cUxPeTBSV1dBQmU0VnVpQXgxdlVIbGhmaU9aS0d4Y1hNY09xMVhqZkZKQ2pMWlYyNEJNR3NRVGNkak9PWUFrQVY2NVR6ZDJCWWtZN1lDZkxMYWp0Tkh0Zm5ybGR1Z0hQa0ViZWdURDZwTEZJR2IwV09id2hsUVZSNWVMam9ZSkprejI0cjBkc25zM2ZVWmJmNzJkbkk1TGlZUFpYMTc4U0l5X2tRblVHTzJWX1VNclhJUGNFS0ZGVGdSNV9WbEJ2WXlOaUtLLWxQQXFzZHVNM0dQYTN1WXhzcHRkaW5aelVEMEhaRktJ?oc=5",
+   "medio": "La República",
+   "fecha": "2026-12-05T15:55:29.000Z",
+   "senales": [
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Piura"
+  },
+  {
+   "id": "USF-N-261205-0064",
+   "titulo": "Piura: Denunciarán al Ministerio de Vivienda por incumplir con la reposición de pavimentos en Sullana",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONjJVbWdJM2RLWEZ0eHc2QUwtd0ZRZlpoSnpRWmFxeENzU1F3a2d0TXNBVWdVQ0xDZ2l1ZGhmM2ltSlNJWDBlVUo1bzdXWVhRZ0ZWQ252SW1aLXBrS0Z0MTVLUHZ5dVZPVDhYWTV2Mkh0NFdIRHduMFdIQWpoNzBqS0s5Q1ZIc1Y1UXVxVlVLOVhxcUtpSDFISUR3NWVNV2duUk1UNW5hd0RCdnJGYXFaTmpNUkRJblFWdklKUDVIb1VHYjF6ZXhHYkhrTlBtU1hTNjhhRTZYZV8?oc=5",
+   "medio": "Diario Correo",
+   "fecha": "2026-12-05T13:26:17.000Z",
+   "senales": [
+    "brecha"
+   ],
+   "lugar": "Sullana"
+  },
+  {
+   "id": "USF-N-261205-0066",
+   "titulo": "Piura: Vecinos de cinco urbanizaciones piden atención inmediata ante nuevas inundaciones",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObENkQWdJallnSDI2cVI5clpScGpOand0c1A3ZnAzand4UEREWnJ4WWRtcVh1V3RKSzhvOUdENmFzOUVCTlBWRHdUQWt0WENrTVRodWo2RWdkaWVtVHZReWVqdExEdndNV3c3TTdPM2Q2V0ZNWVkzUjVyVXF4SUxHSlhCQzhGc0M4QkFOSXNBbnZ1NFFlbnN2VkhVWTAwMC00TVNVN1lTUQ?oc=5",
+   "medio": "Canal N",
+   "fecha": "2026-12-05T13:21:37.000Z",
+   "senales": [
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Piura"
+  },
+  {
+   "id": "USF-N-261205-0079",
+   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En la región de Tumbes, el sector Puerto Perú vuelve a registrar calles inundadas y deja a varias familias damnificadas. Ante esta situación, la población exige ayuda a las autoridades. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPa2w5blRUX2FudXZGOXNqdjl2bEx0R3VCZWJ6cnRsQjBxbFVIQVJzSE5iWmJteE92NVU1QzBsLXU3U0V5ZlFMaE4xNTQ2YllGQTdRWDU2aTYxbnU3Q3FETVZfMUpyczhEa1Q5d2k3VzcxOWpqNWt4S2lDWm9heVFnYVFjUW1JUnptWTNwV1drRzZfR3JuSU9PR200STRLQ1JpYV9iSWVTV2ZfVXRDM21xb2Y2OF80X2ZLYWpZdFozYmFKT09RZlo5Vmk4QnBqMnNWOGJ2Ymp2cXExNFUzeHFGVjZNLXpidGhtYkVzZXFqb0t1TUdBUDFKVQ?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-05T12:20:57.000Z",
+   "senales": [
+    "damnificados",
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Tumbes"
+  },
+  {
+   "id": "USF-N-261205-0113",
+   "titulo": "🔴🔵 El alcalde provincial de Piura, Juan Cevallos, advirtió que las intensas lluvias de este 4 de diciembre complican Castilla, especialmente El Indio y avenida Irazola, donde el aumento del agua amenaza con inundar el Hospital Cayetano Heredia. 🌐Más info",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcVkxY1I0TWF2MlU5OUgxRkkxZE11WGRoV0J2c0dFaGhkQlQtVHdxY0k1U3h0LTJiSU1Pd19QQmJUOE4xMm1qczZ3d0hPWnVROGRpY3F6NmdkRVlzdVFJTnpxNE4wZXlKSGV1UzRncnhMbXdidTdOVC1iOGtlNG5OSkxaMldTTGo0c1RLWEl2SEprcHhXcWZTVDBEdDk4MjM1ZVNoT3VybUxmTm9makVYemFBWHZZLXZ0TlA3X2JWZ2NkWTZCME5EMWFON2JNU0pCTGEtVHZRTm9ZaFM5dWhOVXoxZXphUQ?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-05T02:54:09.000Z",
+   "senales": [
+    "inundacion",
+    "brecha"
+   ],
+   "lugar": "Castilla"
+  },
+  {
+   "id": "USF-N-261204-0206",
+   "titulo": "Piura: Defensoría del Pueblo advierte grave deterioro en geobolsas del río Piura y exige intervención urgente ante lluvia",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOUcwWG1fclV1bGN6MWFPczdHVmV6NUstQk5rU0taUGRleW1DZFQzX1gzSVZqWDBhcEJoNnFCN0pOaFVsTHF2bXo1bnBBbFhxZTY5OElKQW5jaGpkRFZvMXNqQjZiYS0tNkVCTzRtalUzLW8wWFNSTU54eXowbFh1NC1YTVZGODdiMGd4TTZCVWFLNTJhbFFNeU56Ykk0NjkwOEgtQnBRMGo4Z2R6azN0dTZLWS1fU0NaVjBBR0plOWFkZFZibllyWlFLUmllLUplcjlhNzk5S3VQSVI1YkhNcXNNNVV6UQ?oc=5",
+   "medio": "Defensoria del Pueblo Peru",
+   "fecha": "2026-12-04T17:48:09.000Z",
+   "senales": [
+    "brecha"
+   ],
+   "lugar": "Piura"
+  },
+  {
+   "id": "USF-N-261204-0224",
+   "titulo": "Piura: Defensoría del Pueblo advierte riesgo de saturación de servicios de salud y exige respuesta articulada ante incremento del dengue",
+   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM2FUNlJHeko0bUNUeDlpV21xYkhOUVVsdlFlU1pYY1NWYXlRVzk4M0M5YnRNR0xoa1JhSGdWQ1k2UHU4REJsLUU2TXBKZEpZODdLOHF6cXYzdXgwZUFXTDI3Y2duM1l1Q1kwcXVHaUJyMVE1cVF3WkhmMkc4XzhJZFpIZ2JrWmlkMUN6RVU3YW55dmQyQmZieG85YWZkXzhEcmtDWTEzUktveGtCbXNjUXJiTHBGUVNVVUl4aHBGMVVfNXpidDdtWTZlQmtzekxJR18yM25fMU5rNE5DVnhfTDB1TkRoamFnUXRxRWxwT0RRSFFWd09FYW9n?oc=5",
+   "medio": "Defensoria del Pueblo Peru",
+   "fecha": "2026-12-04T16:03:15.000Z",
+   "senales": [
+    "dengue",
+    "brecha"
+   ],
+   "lugar": "Piura"
+  },
+  {
+   "id": "USF-N-261204-0266",
+   "titulo": "Piura: Vecinos denuncian colapso de desagues desde hace 15 días en Sullana",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMllmN0FzQjhHUFFsMTVjQVZVQWswdFVZQkxRZ3UtUmJ4YXRxVlVfX0JWeGxIUnJVd0ctSWVHYS1HZ1ZuSnN3T0paRk42SzhrZXdrVDVEdGhRTHROMGUxaTZBcVdxUm5NWFhIRTgzLUxVb1hQa0lFX3VyTDQ0UmhMMXlQM09fVHN0eFJfWjhTaHNvcmo5T0pmRkdNTzlHV09KdnJTTFB1eTBYQVlXYnBKeTY5S1TSAcgBQVVfeXFMUEpFbnpMVll3MVdfM1J6TGRNVXR3YU9Nb3l0QnZtem9BXzBiV0YzTmlLZVB6ektXdHk1ekxMN0cza2dHNWdGdXZlQTBxalhhX2tfTDJWb0JsV1FfR2hqMy1FYTdhekVNQ0lLT2FuamVSNDdsOF9XVDNkUTNmSTJhYXE5cURreWcxSEQxRDhaWUFZUlZnaGstTVR2MURaSjlPaWg5ckE3NE93RXQxN2tQcXZ4SEgxWHlfYzBYQWktazByOVJHczE4N3g?oc=5",
+   "medio": "Diario Correo",
+   "fecha": "2026-12-04T12:52:05.000Z",
+   "senales": [
+    "agua",
+    "brecha"
+   ],
+   "lugar": "Sullana"
+  },
+  {
+   "id": "USF-N-261203-0352",
+   "titulo": "Dengue en La Libertad: hospitales se quedan sin camas UCI y Gobierno alista declaratoria de emergencia",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzMyTmktWmRERll1QmhMem9ZLURWTnpxVVBUYVhLNUhoRl85X1VaVXdsZ0Q2dGxGc2p2cXFqWVctM3JEemlVYzNlWTh2ZllnZ0o5cWI2ZTFIVXVUR3NhMlp1SjRvX3FNNEJoa09zb2tBNjJyS3l2b0s3alZ2eG1HWA?oc=5",
+   "medio": "Buena Pepa",
+   "fecha": "2026-12-03T20:57:11.000Z",
+   "senales": [
+    "dengue",
+    "brecha"
+   ],
+   "lugar": "La Libertad"
+  }
+ ],
+ "pronostico": [
+  {
+   "id": "USF-N-261205-0007",
+   "titulo": "Piura soporta otra lluvia torrencial: más de 100 mm, según Senamhi [FOTOS]",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZTVGSjhDQXU2VEtJRzhPMnh6WXFZM1BGWUZjWjU0dDlva1Z2TGRWLTNBTko4Z3pGV19mYkw4RHNEUk5paThMZEY1NnZ3Zy1uSkZwel9McGtxd0pteXdLTXZzTTE2aG1qQ1l2bEVJaWRLNDhvdE5YaFJDRWQxcmY4amhIbFNDdE1wY2ZZZmFIZDY5bGNQS3ZZZkZhQXNLVjBY?oc=5",
+   "medio": "Norte Sostenible",
+   "fecha": "2026-12-05T17:40:40.000Z",
+   "senales": []
+  },
+  {
+   "id": "USF-N-261205-0027",
+   "titulo": "Ríos en Piura y Tumbes en alerta roja por riesgo de desbordes",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbU1tQjBoUlhPZTU2alFvckQ1SEgxZ2VPM1pnbDNCVnRONFBDTER0bzhfYjMwSnIzREhwR0lwNElKZW5vNVU4elF3dmVBdVdfdnNxRHl2SGVHUnZ4R0xIc1p3QzBlcHJqNFE4Yi1RTkN5aDl4aW5fMldKeXc1Y1ludmpoS0dBellzLTZDTFpibzhVRTkwcHVhVXhB?oc=5",
+   "medio": "Gestión",
+   "fecha": "2026-12-05T16:05:17.000Z",
+   "senales": [
+    "desborde"
+   ]
+  },
+  {
+   "id": "USF-N-261205-0054",
+   "titulo": "Río Tumbes en umbral rojo y Senamhi reporta riesgo de desborde en 21 poblados",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT3lRRXNtUWtyZ2hJWFlQbjd0VFpEbDZOOWxrRTlRSVVhdGdHWi1ZMVcxZTRkelVXUmw3c3JXU2w4OFdWNGlwV3VJamFNZ0NJSUo5ZjdoRkxFelhJeTVGZV9KZ2xBLTllQ3VvT0JMLTZGM1ZlOUotaEFVVXNfeTFqdjlpQVIxdFk0NFdrSy1KanI1Y3psakd0MzNwak5pbDE2dE5YWkh2QnFrcWdidWFqZVJ4YzhEWThm?oc=5",
+   "medio": "Crónica Viva",
+   "fecha": "2026-12-05T14:18:42.000Z",
+   "senales": [
+    "desborde"
+   ]
+  },
+  {
+   "id": "USF-N-261205-0081",
+   "titulo": "Lluvias en Piura y Tumbes: Senamhi reporta hasta 90.8 mm de agua en regiones del norte",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWU9OZDBwdlgxV0JtWnFJVllSdl9uQXZobXZHZzFjZGJPYVlqT1NRSWdpSlRHSldOZ29BbHlkR2VOWUhDRWIxWjZHRUEwZS1NWHQ5U2V4U3hCZll5azQ3bzN4Qk1BcG1hOUdqV3h1VlpiMEMzNXh3NUxsY3lrX3QtaXdMUnVsZDhFeDNqT2JVSVpGaXpfcTQwR3FRcEM?oc=5",
+   "medio": "Crónica Viva",
+   "fecha": "2026-12-05T12:08:42.000Z",
+   "senales": []
+  },
+  {
+   "id": "USF-N-261205-0088",
+   "titulo": "Emergencia en el norte: Senamhi alerta continuación de lluvias intensas en provincias de Tumbes, Piura y Lambayeque",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbjZvQ0FjTWxzOGQwa2tpWk9VdmZiQXhvNkJ6aTh4bExsVnJkOElmblBOMmtDNEEzUXV4TEt6V28xNnhFUmdWSkxyLVB4ME5Oc0FCQlpzbFVXeG5yOGdYeUdDYmUwbUVJT2VfTWlZRkpFaVk5UW1QazJ1a1RRQVZPR2NCYm5mS2hTbTNQX3JlZC1WcTdYYmg1WVA0dkNueDg1NGM3TXNOSlF4aVA1eXRkbkhJeHEwZWpOdFZqalJsTEF5dkhvbDJGSEY4Q0lHUnNURjhSbEhQT0RreFZxT1FfeVJn?oc=5",
+   "medio": "Exitosa Noticias",
+   "fecha": "2026-12-05T11:00:00.000Z",
+   "senales": []
+  },
+  {
+   "id": "USF-N-261204-0160",
+   "titulo": "🔴🔵 Esta tarde, Piura registró una lluvia torrencial que alertó a la población de distintos sectores de la región norteña. El Senamhi advirtió que, junto a Tumbes, precipitaciones podrían dejar acumulados de 80 mm o más esta noche y la madrugada del sábado",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV25SWUNuQ3RYcXpyZldPanhsYU1sa2xkWGM2NXU1Uk5IZUgzNXB0UEdNOTJfRnprck4xbk1qUWo4MDRHb2FnbEhCRzNXcGNVUXR4R0Z6d2VmRkpESHFib0R3Q1VMbFA2djZKOHhhQUpIcnFVRnJKMjNkNjVLLXJOdG5DTkRkRFVieGU4WHFRb1E5ajJQemxwWFR3Q2VCZEphMzM4cUExalotMFVIaTlucjVXUzI0RGkweEtEb3B2VmpZM0hBenhRUHlxTVkxM3lTM2tJQzIzMEhsODZGV3YxVEZLeWtUZVBTRHNlV1hVTGpLZw?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-04T22:46:34.000Z",
+   "senales": []
+  },
+  {
+   "id": "USF-N-261204-0184",
+   "titulo": "El Búho.pe. . INUSUAL ESPECTÁCULO | Ciudadanos de la provincia de Contralmirante Villar, en Tumbes, fueron testigos de un fenómeno inusual frente al litoral peruano, la aparición de trombas marinas. Estas formaciones sobre el mar fueron registradas por los propios habitantes y causaron asombro entre quienes aseguraron no haber presenciado nunca antes un evento similar. La subdirectora del Senamhi, Rosario Julca, explicó que las trombas marinas se forman sobre el mar debido a la combinación de temperaturas cálidas y nubosidad en las partes altas de la atmósfera, condiciones que favorecen la formación de columnas de aire giratorias, similares a remolinos. Asimismo, precisó que su aparición es inusual en la costa peruana y estaría relacionada con las condiciones asociadas al fenómeno de El Niño extraordinario que se desarrolla en el país. #noticiasperu #loultimonoticiasperu #noticiashoyperu #noticiashoy #noticiasperu #fenomenodelniño #fenomenodelniñoperu #tumbes #tumbesperu",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSDFfZmY0RGdWY3A0TVFPR3k3LW5TMjBQRWZsbGxQSmE1cnhzSVlUNjdzRDRmR2VLTGVIZGlER29NclJadmpuLTFWTXlZNm9rMXhRM2stblVjRmo5enh3ZWQ5T2VWSnpWSlN4NTlMbXl6VEZ3TVJXbm96RXdydlhrUHZsN0x1MEZ3Z2ZpQXpwNm1CZFFrNVpfaGgyeGlHbDBZVjVHeGZUMnhzeGU2b1lhQmd3V2FEZXUwVXdLbHQ0b0dOUk9EcTBIaS1vcnRNUmJHcDdpS25BejVXRGxVNlE?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-04T20:12:08.000Z",
+   "senales": []
+  },
+  {
+   "id": "USF-N-261204-0219",
+   "titulo": "Senamhi alerta que trombas marinas frente a Tumbes y Piura podrían llegar a tierra y causar daños",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1pOV1lDd1Q2V0VQN0dxZHlDMGdQbTFvc0dGaUxkZTAtYndFVTBMQUc1WDJKSDdrRjhpeDRXN1hDLWc3OG5nZmdoUjZEZUk3WTNJcWJuY3FVQkFUV3QyYnIzUHBfZXBiVWowYTNtbHRTOFhVb2NJdHdJS2c0TU84QkN5YmVpRG04dS1Cd1FpWVpCbFlhVzMzaWo2SjhmUGRkZEdXbUJsQzdmUHk1dWJlUUdvZWgzUEotdVlWYklQRzl1WnJkNWlEOUN3?oc=5",
+   "medio": "Gestión",
+   "fecha": "2026-12-04T16:48:00.000Z",
+   "senales": []
+  }
+ ],
+ "proyectos": [
+  {
+   "id": "defensas",
+   "nombre": "Defensas ribereñas y descolmatación",
+   "menciones": 11,
+   "estados": {
+    "En curso": 8,
+    "Pedido": 1,
+    "Mencionado": 2
+   },
+   "lugares": [
+    "La Libertad",
+    "Huaura",
+    "Áncash",
+    "Lima",
+    "Tumbes",
+    "Zarumilla",
+    "Piura",
+    "Salas"
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0006",
+     "titulo": "La Libertad: Avanzan trabajos de limpieza y descolmatación",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcGNmMkF1MVNxQXdoY3dsLWVOU3hsQm9YMVo5M1BNQjllNWxWcmkxNlg1Vm1UdVV6b0F0VVZMMUxUNGZRXzFHVU9RUDRESTQ1THl3OFpDSU5RTUxrMmdKRE4zaDhrRENJRWNMOHVGbWF6ei1FUUlZZWEzMk13MXdndjlqUFh0TlNUX2o5RmZibVd0QmNEQlo5b2puTUhHNkJOX1Njb1FzUUdmMnFZb3d4cER0cXdUQdIBygFBVV95cUxQaGszWjhnOGhpQ0JGYTJ0bXRaSW9YTUtTbVVKcERQYlBiSVlYMUZSREVoLUNnYWRJV0pULVIwSnM3OWM5RkVoOGZVRDJ6QXVPSTYtYWZsNWdCT2RpSXZiYjVTakZqLTZtRDVyS2d2MjNfYURqMWNyYWplX1dhTHZralhRLWdhXzI1dlN5RF9ZQ1Q3YzBfTXpXN1c2eW1KZEZIdnVQY2xSeWwxOVpxSFdjVTMxMzVURTBJVFpkRUpfaVYySzRnaTZyZXV3?oc=5",
+     "medio": "Diario Correo",
+     "fecha": "2026-12-05T17:44:32.000Z",
+     "senales": [],
+     "estado": "En curso"
+    },
+    {
+     "id": "USF-N-261204-0320",
+     "titulo": "Refuerzan limpieza de ríos y quebradas en Áncash con maquinaria llegada de Lima",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFJHSlJTa0d2bldPYTBlcldpVnpFNnhtd0NXd2x3eXR6cUt1bG5uWDZrSWFjamY1Nzk2OFpkV0o1MjlNR1FmSkVqY241X1dNNC1aa29iLXRKcU1pZUNVWDYyY0NwQVU2YjlXWWxBbkgxZERkRXhzZGpBT2cta0toSjhTSk0tRDZua1JBVzB3a2lMVl9UWWNTN081eWF1WWQ2RzZZaXpaSk5KdktTQWxhcm44Zw?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-04T00:12:00.000Z",
+     "senales": [
+      "huaicos"
+     ],
+     "estado": "En curso"
+    },
+    {
+     "id": "USF-N-261202-0488",
+     "titulo": "Tumbes: ANA supervisa trabajos de descolmatación del río para reducir desbordes",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2ZBNDZLVlNrUHN5b2lySHc2dk01MWV2UkQ2dGpZU1htUjEyWEhFelJDaHV4QWtib0VVb2lWRTBpX0xoS0thTV9lVEZpME1DVE5VcjlheHNENkhZamFEc2VIenZzRTl6WEtjaVkxM1g1Qm4tUy0zbndrU2dSZlJENWVGZEs4MUlsMFlwMnluMGlHaldkRzFHQ0c5T1RkUjgyVEtxSXlObU9jVTBZQVJVSUM3cmNGTk5DV0g4bWh1SHJyZw?oc=5",
+     "medio": "tvperu.gob.pe",
+     "fecha": "2026-12-02T19:55:00.000Z",
+     "senales": [
+      "desborde"
+     ],
+     "estado": "En curso"
+    },
+    {
+     "id": "USF-N-261201-0625",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | Agricultores de Zarumilla, en Tumbes, exigen la descolmatación de una quebrada y la rehabilitación de las vías ante el riesgo de nuevas lluvias. Advirtieron que, si la quebrada se activa, sus cultivos de plátano y limón podrían perderse. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVHduanRPczVod3Jfb2FqZmQyMUJ6YTc3MWRkMlcxWWgydHBZRG5wY08xUmVmX3o2dGRjeWhfTkliOGVjX0V0aERKMWdkSGxPSTZCNzhNV09zYlJyWlBURWhJYUNreW5ucUg1TVFMUUt3N2tfOGpiMk1OdjdLVWxzVm1SUHFWaDZnVTR5Z2F0eVZ6RG9OV3d0MkNBR0RLM3VJaU5iekdPX095Nk5QUE1LN1p5V2VwRlhZbEdodXdEUlJOeEE4bXVfTlBaSjFMUzJBbEM5ZTlvSk1iMG9tUDZ2R0F1M2JjQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-01T17:53:53.000Z",
+     "senales": [
+      "huaicos",
+      "brecha"
+     ],
+     "estado": "Pedido"
+    }
+   ]
+  },
+  {
+   "id": "salud",
+   "nombre": "Hospitales y salud preparada",
+   "menciones": 2,
+   "estados": {
+    "Mencionado": 1,
+    "Pedido": 1
+   },
+   "lugares": [
+    "Lambayeque",
+    "Pátapo"
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261125-1017",
+     "titulo": "🔴🔵🚨 #IMPORTANTE | Frente al incremento de casos de dengue en la región Lambayeque, la Gerencia Regional de Salud ha priorizado la aplicación de 10 mil dosis en la población de 10 a 20 años de edad durante la jornada de vacunación. Se tiene como",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNnd1NzdEX0dTZUxicmlNV1N2R1QzaWp2R285QkFPRHVRWXFSMFBjZURqSmIzRnJkcm1Gb3I2SG12cmJ5WjkzUENvMlZJZm9OeERUblo3Mm9NYnRlSWtvRG01WXJLbmQ3YmhrWVlUU2ZqZlY4NVM4UU9DanlSRXdST2pVdDNNUXBwOFBEVlMxSGVnclo2VFdKYm1PazdxV3lLNk5tNktIY2xLendrQzdDMnpiVFBMYjIyc25tMVNjNEM3R3VtSG1Mamt0M2pSX05OQXNIVkhVNHhhajJPUkQtZnJua0oyQQ?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-11-25T23:02:12.000Z",
+     "senales": [
+      "dengue"
+     ],
+     "estado": "Mencionado"
+    },
+    {
+     "id": "USF-N-261125-1025",
+     "titulo": "Chiclayo: dos médicos contraen dengue en Pátapo y centro de salud solicita refuerzos ante falta de personal",
+     "enlace": "https://rpp.pe/peru/lambayeque/chiclayo-dos-medicos-contrajeron-dengue-en-patapo-y-situacion-obliga-a-centro-de-salud-a-pedir-refuerzos-a-otro-distrito-noticia-1719801",
+     "medio": "RPP Noticias (sección Lambayeque / RPP Chiclayo)",
+     "fecha": "2026-11-25T20:44:43.000Z",
+     "senales": [
+      "dengue",
+      "brecha"
+     ],
+     "estado": "Pedido"
+    }
+   ]
+  },
+  {
+   "id": "drenaje",
+   "nombre": "Drenaje pluvial y alcantarillado",
+   "menciones": 7,
+   "estados": {
+    "Mencionado": 5,
+    "En curso": 2
+   },
+   "lugares": [
+    "Piura",
+    "Chiclayo",
+    "Pariñas",
+    "Végueta"
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261204-0271",
+     "titulo": "Diario Expreso. . PIURA: NUEVE AÑOS DE PROMESAS, MILLONES Y CERO DRENAJE | TERCER REPORTAJE ESPECIAL",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNVc2X2FIMC1OaGwzcjdfQ00teEp0aTVSNjFHMlFKX0FKOUZ1akZHS2xRZDZFRFVMb3lNdFZ2Q28tRl9rVUNLNGQ1aDd3WmVKWUcwUmNnRFNxZE0xRnZCd2lCNnBrcGtYUXJsX3BoR3Z5U3JuakNnVzlzNkxvQkRVYlRVZ1pCTHVYTE5yeXNTM3Bodk9nd0RJVktsN0lTdGc0MGc3UjBwdjVvUEppUDJJckp6OHM5c2tFRlZ6Yms3YTdidXJBRkVzU3Nzb1ZUTkc2SUZpdDRPdTBBaEdIcFFPS2R3?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-04T12:03:51.000Z",
+     "senales": [],
+     "estado": "Mencionado"
+    },
+    {
+     "id": "USF-N-261202-0473",
+     "titulo": "Piura: millones en estudios y casi diez años sin drenaje integral",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVZXQ1piUVgtejdGSzFSbjVGM1lGblM4eGlrWXJjX3lnY0c4dzEtYzhzUEtIbE84VUxJaXA4OGdPUnd5dk5GR0htOWllemVzYXF6Yi05cjFWRXE2RmFuZXRsQXNDNTZ5RVNxY1dkLWZjLUowRC1iWUlaci0zUktEdUp3MDNWWEpxYm1IODFjbmw3Tnd1UW53bHVPSklSUQ?oc=5",
+     "medio": "Vigilante.pe",
+     "fecha": "2026-12-02T21:43:34.000Z",
+     "senales": [],
+     "estado": "Mencionado"
+    },
+    {
+     "id": "USF-N-261130-0740",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #HablemosClaro💬💬 | En diálogo con Exitosa, el candidato al Gobierno Regional de Lambayeque por Fuerza Popular, Rolando Barboza, planteó concretar proyectos de drenaje pluvial en Chiclayo para reducir el impacto de las lluvias. Además, propuso incluir el cambio de las redes de agua potable y desagüe como parte de estas obras. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOE1EbnROYjR1Q3E4SkZqTXE4ZzFibFpLbVNKQ3dldHA1Q1g1QVBNa00zU3JYTG9INWJiZXBZTVdxOXZTb0FLbktpZlpRYy14Vk9iTzNqUk9JYkhEZl9IQmVNeGVJWHlDLVNCZElDMnRGYnRVZVVRQUppSlM4c3Vpc0RyWVhWWncyZFZhWVBnN1pmQnQtUFd0Q2RtSk4wWHpWckFsT1d1OEV2Vm13eEFGN3JnSTI0Z3FPOE5vUlZSaHhxX2dOeGtsOEdjc1hwd09fMHJJQ3ZMNmZ1MDRMYjNoMUVoamtXdw?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-11-30T16:39:55.000Z",
+     "senales": [
+      "agua"
+     ],
+     "estado": "Mencionado"
+    },
+    {
+     "id": "USF-N-261127-0896",
+     "titulo": "Piura: Obra del primer drenaje pluvial duplicó su costo y tiene apenas 26% de avance, pese a que debía culminar en abril",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbGkyemJKWGJHSE13dTJfZlNxWDZfcmNfaXVZMXEwVHpmU3M5cW1fY09QRmxwUVBQMlU4MjJZLVZqY2pZdXJ5N0xac0ZJcG5Na1pDRFBSa0ZENHEtMmF2TER2enlPWHR2eFh1TWdPdFltdlJxZzd1ZDJIX0hYMzZEbmUyTDBLOVphWExfMVRPbHNobWxxQ0JXM1pRNnZHb09iNldKYldIZThVd0lkX3hZem9lMG1CcVF0VXplU1VsYmhkM1JpUlp1US1BeUwtUGxYdkZnR2RNNjBsQlRrQXdncl84em5nR1dNYlhtZDNIZzFjZGhzcHBXUVhn?oc=5",
+     "medio": "RPP Noticias",
+     "fecha": "2026-11-27T22:45:05.000Z",
+     "senales": [],
+     "estado": "En curso"
+    }
+   ]
+  },
+  {
+   "id": "patrimonio",
+   "nombre": "Protección del patrimonio cultural",
+   "menciones": 4,
+   "estados": {
+    "Mencionado": 4
+   },
+   "lugares": [
+    "Tumbes",
+    "Piura",
+    "Cajamarca",
+    "La Libertad"
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261205-0112",
+     "titulo": "🔴🔵 Las intensas lluvias registradas en Piura o Tumbes no causaron daños en el patrimonio cultural de esta región, señaló el ministro de Cultura, Alberto Beingolea, agregando que se invirtió S/ 10 millones. https://www.exitosanoticias.pe/actualidad/patrimonio-cultural-tumbes-piura-vio-afectado-lluvias-intensas-alberto-beingolea-n189704",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdTJmZWdWNzFyN0EzNVlZNzdlVjFqNEt4ZkJhX3FlRUhJa3ctTXRNN1lVVm9vdXFXbjJYUnhMQlZfOHpLY2hCRzJCWmlfV0otd0ZfbkRWTWtKc2NKUTBSbUYxeEk0Z05lby1QMzF2cnBac3VHSUxzOGFhX2pSb0FrQngtdEhkZWZTa2xndXlLZG5HNGF2YkVad1JoWTBwSzlRRHBRSVFUR2V0VU52U25xekJycXhnd0V0TXhRVC01aWFBNTE4ekI5TThlRkF0R2ZiZGRvb05zejU0N2N6ZFJoMmQ4VGE?oc=5",
+     "medio": "Facebook",
+     "fecha": "2026-12-05T02:58:54.000Z",
+     "senales": [],
+     "estado": "Mencionado"
+    },
+    {
+     "id": "USF-N-261204-0281",
+     "titulo": "Realizan labor preventiva en huacas de Piura por El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUJWUHd2WkEwT055dEV5dVBoZzBqMUM4aEJZTHl6cDFWOGhjTl9McEZMMkU0V2hTY2M3UXU5T1VHcVFBOWxsdUdIT0dNalZXSGg1b1dQU1d3Q2tFVGx3Sm9KRHhWcWM4cnZ5UzlLQnVzY1RBc3RPOTdYMnlscU9GRGxsR2JLRkJrMGNfSE92dENHRkd5YVp3?oc=5",
+     "medio": "El Peruano",
+     "fecha": "2026-12-04T10:00:00.000Z",
+     "senales": [],
+     "estado": "Mencionado"
+    },
+    {
+     "id": "USF-N-261203-0325",
+     "titulo": "Fenómeno El Niño: Cajamarca protege su patrimonio arqueológico y colonial ante las lluvias",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM0s2R3cxbjdJMUVXTTRZU3dxaE1KNzkydWYtZzVZS3dTZ0dVTWlMWlBDVjhfZktfU0I4ZE10ZllvVVFSdVFKUm5Pc0E5ZmNFRUlNajJMM0RGSnBZeDJFM29VQ2lXMkdROVU0MEpKRjZ5emtOY1NfYmR6RnBBNW9VV1hfalllUEw5YV9JcUpYS001Sl83bFIwbW1UZFdRU05TTHN4ZUxmenlUT0t0R1Z1Z2pTZWxDZFUzV1NjTWtnMWtkYVpRdXpVclhKdTVZUQ?oc=5",
+     "medio": "Agencia Andina",
+     "fecha": "2026-12-03T23:54:39.000Z",
+     "senales": [],
+     "estado": "Mencionado"
+    },
+    {
+     "id": "USF-N-261110-2048",
+     "titulo": "La Libertad: priorizan obras de prevención en Marcahuamachuco y otros dos sitios arqueológicos ante lluvias por el FEN",
+     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMmR5UkVJVzU0cFVyVUdUbEdpNl8xU1NUMWUyc3dHLTAzYlhOV3BBdDdNczJQTUpleU0tUi1fTXNhNmZxMFpCQlBidmlBcWN2SG8ydll1OFYwZ2ZRWV9ndWhtakpnUkJKVk05TWdBX3JtbWd1U0hnOENENElvVEJNbVROSGFsdENGdVJTbzBCQzlNWUd3RmFqeEJWZm9qRkVHUlFhVExVNnoxUDQyYnFoZW1NcXFmVXhkMEpQelQ0MmNxRUxTNWRfNXh2ZzIzWnhNbjN4T3E5dVJzZHpzYnBoeUJRcTVBcERkQ1lvbTVkVUZPVDdtVVktemVtZ0RwWWdQVmVncGdR?oc=5",
+     "medio": "Trujillo en Línea",
+     "fecha": "2026-11-10T08:00:00.000Z",
+     "senales": [],
+     "estado": "Mencionado"
+    }
+   ]
+  },
+  {
+   "id": "agua",
+   "nombre": "Presas y reservorios de agua",
+   "menciones": 3,
+   "estados": {
+    "En curso": 3
+   },
+   "lugares": [
+    "Cajamarca",
+    "La Florida"
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261203-0408",
+     "titulo": "NUEVAS AUTORIDADES DE CAJAMARCA DEBEN LIDERAR COMISIÓN MULTISECTORIAL PARA IMPULSAR EJECUCIÓN DE PRESA DE CHONTA",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMlhRblBmb25Idm1uRUNENzI5a3NNb2xGT2NVd181SnBqOEhKX1VYa3NENTJ2NGczWk9SUWVqSUVfZ090Qld5eC0zbUF6Yl9qVlNEVnYtLTBYUnhlSEYwMXpHdnFtTjFxZ3d1bFdjOXoxT2lEQ0lXeGRSdWJTZDhwbnBpYXk1dW1kcXg5eG9iNkM0T194NGVFWlBNbVpDNFpZbVN5RjJwME1mam91bEVxRVc5RnJLRnMtVHlJaGR1TUYyUUJwSEZ6MU43S3RQT0xSM3BZ?oc=5",
+     "medio": "RCR Peru",
+     "fecha": "2026-12-03T13:30:00.000Z",
+     "senales": [],
+     "estado": "En curso"
+    },
+    {
+     "id": "USF-N-261116-1612",
+     "titulo": "TODOS LOS SENADORES Y DIPUTADOS DE CAJAMARCA DEBEN IMPULSAR LA INCORPORACIÓN DE LA PRESA DE CHONTA EN EL PRESUPUESTO GENERAL DE LA REPÚBLICA 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFVZN0RiZG5qYTEtbnQ0QThCbGNPS3diTDN5dXpfQzdEZFZKVWluZXFwVDJpWFZGY1Y0bEQyV1d5Vmo0aFpUa2x4czlWa1p0bUZxVVdzOVo1ZW03bGUwUXNsaUl5eDIwcHZCUEMtcXF2M0VaeWxtTkgtaUxEQVVxV0tsQTRRRjdxeVNybmZ2WmoxSGhwQTZZZkVJVkxOYUZfaXk0XzBtOHpOMFJHWDNncjJ1TEFvcnJKTEMwWXZjOGpLTTkzVG9iVVNUQ0JGcjltbUM3dEhCelNWaWE1NGpncDM2Q0NocFdrb0JUenR0ZDdJbVNYNlhTM1VxSGUtNEE?oc=5",
+     "medio": "RCR Peru",
+     "fecha": "2026-11-16T08:00:00.000Z",
+     "senales": [],
+     "estado": "En curso"
+    },
+    {
+     "id": "USF-N-261108-2103",
+     "titulo": "Cajamarca: Qocha La Florida almacenará 149 137,64 m³ de agua para impulsar la agricultura y ganadería",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTQ0Z2IzcGRsR0JmS1k2V2NFZUYtUkQ4cy0xSTJwQnd3M0o3TGFtYnhHODExbER0bWR0dV9TUThmSi1pWV9CUTgxQ0lTQUNQR1VSd1JOSUZwSWdvT05oWFdrbWV2dkVxcWNfZTF0UFR2MG16a2k1d0VNejBZTFhmTGRPeXY4UzlrQ0FFUDREUE83QjVSSVRNZ2l5ZEtlR3dXQjltcURscUJmZ0tBLXlvNTNmOHpuTTM1RlpzaHBaVmNIeUtrRldKOQ?oc=5",
+     "medio": "AGROPERÚ Informa",
+     "fecha": "2026-11-08T08:00:00.000Z",
+     "senales": [],
+     "estado": "En curso"
+    }
+   ]
+  },
+  {
+   "id": "puentes",
+   "nombre": "Puentes y vías definitivas",
+   "menciones": 1,
+   "estados": {
+    "Mencionado": 1
+   },
+   "lugares": [
+    "Celendín",
+    "Sucre"
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261201-0633",
+     "titulo": "Contraloría alerta deterioro prematuro de carretera en Sucre – Celendín que supera los 21 millones",
+     "enlace": "https://radioagriculturacajamarca.com/2026/12/01/contraloria-alerta-deterioro-prematuro-de-carretera-en-sucre-celendin-que-supera-los-21-millones/",
+     "medio": "Radio Agricultura",
+     "fecha": "2026-12-01T16:43:56.000Z",
+     "senales": [],
+     "estado": "Mencionado"
+    }
+   ]
+  },
+  {
+   "id": "mineria",
+   "nombre": "Control de la minería ilegal y sus relaves",
+   "menciones": 1,
+   "estados": {
+    "En curso": 1
+   },
+   "lugares": [
+    "Cajamarca"
+   ],
+   "fichas": [
+    {
+     "id": "USF-N-261113-1837",
+     "titulo": "Cajamarca: ANA inicia trabajos para proteger río Chinchipe de la minería ilegal",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdkdJTVRQZGhyQzNxQmNVSVJaWDhUb3dGQXJYZnl6SHNNZjQwcVhFRnl2UXNVNklvQjVxNVVWTGJzNWVfb1B3YWVYVXBSaURNejVVRFhjdG92SG9lMmNXMDhXZVZYOEFrb2xWMDJMV1NZbEFuV200V2k1eG1YbWRZXzVVZXE3THB2LU1hbmpxdDRiV3RvOWZtTDNfYlY5U2x3Zmh0VU5R?oc=5",
+     "medio": "Rumbo Minero",
+     "fecha": "2026-11-13T08:00:00.000Z",
+     "senales": [],
+     "estado": "En curso"
+    }
+   ]
+  }
+ ],
+ "calidad": {
+  "cuenta": {
+   "coincide": 9,
+   "cercana": 4,
+   "difiere": 53
+  },
+  "sinReferencia": 88,
+  "difieren": [
+   {
+    "indicador": "Personas damnificadas por lluvias",
+    "departamento": "Tumbes",
+    "oficial": 338,
+    "prensa": 135,
+    "medio": "Exitosa Noticias",
+    "fecha": "2026-11-20",
+    "fuente": "INDECI (reporte actualizado al 07/11/2026)",
+    "url": "https://soltvperu.com/lluvias-intensas-tumbes-personas-afectadas/"
+   },
+   {
+    "indicador": "Albergues temporales instalados por lluvias (Aguas Verdes, Nuevo Aguas Verdes y Tumbes)",
+    "departamento": "Tumbes",
+    "oficial": 3,
+    "prensa": 35,
+    "medio": "Agencia Andina",
+    "fecha": "2026-11-06",
+    "fuente": "Ministerio de Defensa (Indeci y Ejército), en El Peruano 08/11/2026",
+    "url": "https://elperuano.pe/noticia/308553-tumbes-cuenta-con-tres-albergues-temporales-para-familias-damnificadas-por-las-lluvias"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Tumbes",
+    "oficial": 2394,
+    "prensa": 100,
+    "medio": "Agencia Andina",
+    "fecha": "2026-12-04",
+    "fuente": "Diresa Tumbes (reporte regional)",
+    "url": "https://elpopular.pe/actualidad/2026/10/29/dengue-se-dispara-en-tumbes-casos-superan-los-2300-y-lluvias-por-el-nino-encienden-las-alertas-que-zonas-preocupan-2504121"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Piura",
+    "oficial": 15716,
+    "prensa": 23000,
+    "medio": "Facebook",
+    "fecha": "2026-12-05",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Piura",
+    "oficial": 15716,
+    "prensa": 3700,
+    "medio": "Canal N",
+    "fecha": "2026-12-03",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Piura",
+    "oficial": 15716,
+    "prensa": 22000,
+    "medio": "Canal N",
+    "fecha": "2026-12-02",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Piura",
+    "oficial": 15716,
+    "prensa": 10435,
+    "medio": "Instagram",
+    "fecha": "2026-11-30",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Piura",
+    "oficial": 15716,
+    "prensa": 4000,
+    "medio": "Instagram",
+    "fecha": "2026-11-30",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Piura",
+    "oficial": 15716,
+    "prensa": 20000,
+    "medio": "Macronorte",
+    "fecha": "2026-11-26",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Piura",
+    "oficial": 15716,
+    "prensa": 716,
+    "medio": "El Tiempo | Diario de Piura",
+    "fecha": "2026-11-07",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (12 confirmados + 5 en investigación)",
+    "departamento": "Piura",
+    "oficial": 17,
+    "prensa": 23,
+    "medio": "Facebook",
+    "fecha": "2026-12-05",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (12 confirmados + 5 en investigación)",
+    "departamento": "Piura",
+    "oficial": 17,
+    "prensa": 23,
+    "medio": "Diario Correo",
+    "fecha": "2026-12-04",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (12 confirmados + 5 en investigación)",
+    "departamento": "Piura",
+    "oficial": 17,
+    "prensa": 24,
+    "medio": "Macronorte",
+    "fecha": "2026-11-26",
+    "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+    "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 10559,
+    "prensa": 23000,
+    "medio": "laindustriadechiclayo.pe",
+    "fecha": "2026-12-05",
+    "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+    "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 10559,
+    "prensa": 23000,
+    "medio": "Facebook",
+    "fecha": "2026-12-04",
+    "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+    "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 10559,
+    "prensa": 4000,
+    "medio": "Instagram",
+    "fecha": "2026-11-30",
+    "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+    "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 10559,
+    "prensa": 22048,
+    "medio": "Facebook",
+    "fecha": "2026-11-27",
+    "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+    "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 10559,
+    "prensa": 18000,
+    "medio": "Facebook",
+    "fecha": "2026-11-19",
+    "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+    "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 10559,
+    "prensa": 18000,
+    "medio": "Infobae",
+    "fecha": "2026-11-19",
+    "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+    "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 10559,
+    "prensa": 6000,
+    "medio": "Facebook",
+    "fecha": "2026-11-06",
+    "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+    "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 51,
+    "medio": "Facebook",
+    "fecha": "2026-12-05",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 59,
+    "medio": "Perú 21",
+    "fecha": "2026-12-05",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 47,
+    "medio": "Facebook",
+    "fecha": "2026-11-27",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 45,
+    "medio": "RPP Noticias (sección Lambayeque / RPP Chiclayo)",
+    "fecha": "2026-11-24",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 41,
+    "medio": "Facebook",
+    "fecha": "2026-11-22",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 41,
+    "medio": "Facebook",
+    "fecha": "2026-11-22",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 41,
+    "medio": "Facebook",
+    "fecha": "2026-11-19",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 41,
+    "medio": "Facebook",
+    "fecha": "2026-11-19",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 41,
+    "medio": "Infobae",
+    "fecha": "2026-11-19",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 41,
+    "medio": "Willax",
+    "fecha": "2026-11-19",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 43,
+    "medio": "La República",
+    "fecha": "2026-11-19",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 41,
+    "medio": "Facebook",
+    "fecha": "2026-11-18",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 18,
+    "medio": "El Búho.pe",
+    "fecha": "2026-11-07",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 18,
+    "medio": "El Búho.pe",
+    "fecha": "2026-11-06",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 18,
+    "medio": "Facebook",
+    "fecha": "2026-11-06",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026",
+    "departamento": "Lambayeque",
+    "oficial": 25,
+    "prensa": 18,
+    "medio": "Facebook",
+    "fecha": "2026-11-06",
+    "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Casos de leptospirosis 2026 (probables y confirmados)",
+    "departamento": "Piura",
+    "oficial": 3280,
+    "prensa": 23000,
+    "medio": "Facebook",
+    "fecha": "2026-12-05",
+    "fuente": "CDC-MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448"
+   },
+   {
+    "indicador": "Fallecidos por leptospirosis 2026",
+    "departamento": "Piura",
+    "oficial": 9,
+    "prensa": 23,
+    "medio": "Facebook",
+    "fecha": "2026-12-05",
+    "fuente": "CDC-MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448"
+   },
+   {
+    "indicador": "Fallecidos por leptospirosis 2026",
+    "departamento": "Piura",
+    "oficial": 9,
+    "prensa": 14,
+    "medio": "Canal N",
+    "fecha": "2026-12-03",
+    "fuente": "CDC-MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448"
+   },
+   {
+    "indicador": "Fallecidos por dengue en el país 2026",
+    "departamento": "*",
+    "oficial": 101,
+    "prensa": 51,
+    "medio": "Facebook",
+    "fecha": "2026-12-05",
+    "fuente": "MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue en el país 2026",
+    "departamento": "*",
+    "oficial": 101,
+    "prensa": 59,
+    "medio": "Perú 21",
+    "fecha": "2026-12-05",
+    "fuente": "MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue en el país 2026",
+    "departamento": "*",
+    "oficial": 101,
+    "prensa": 22,
+    "medio": "Crónica Viva",
+    "fecha": "2026-11-19",
+    "fuente": "MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue en el país 2026",
+    "departamento": "*",
+    "oficial": 101,
+    "prensa": 18,
+    "medio": "Facebook",
+    "fecha": "2026-11-06",
+    "fuente": "MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Fallecidos por dengue en el país 2026",
+    "departamento": "*",
+    "oficial": 101,
+    "prensa": 18,
+    "medio": "Facebook",
+    "fecha": "2026-11-06",
+    "fuente": "MINSA (SE 43)",
+    "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "La Libertad",
+    "oficial": 17953,
+    "prensa": 28000,
+    "medio": "Canal N",
+    "fecha": "2026-12-04",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "La Libertad",
+    "oficial": 17953,
+    "prensa": 10435,
+    "medio": "Instagram",
+    "fecha": "2026-11-30",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "La Libertad",
+    "oficial": 17953,
+    "prensa": 4000,
+    "medio": "Instagram",
+    "fecha": "2026-11-30",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Casos de dengue 2026",
+    "departamento": "La Libertad",
+    "oficial": 17953,
+    "prensa": 10000,
+    "medio": "Canal N",
+    "fecha": "2026-11-30",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación)",
+    "departamento": "La Libertad",
+    "oficial": 7,
+    "prensa": 29,
+    "medio": "Canal N",
+    "fecha": "2026-12-04",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación)",
+    "departamento": "La Libertad",
+    "oficial": 7,
+    "prensa": 22,
+    "medio": "Infobae",
+    "fecha": "2026-11-24",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación)",
+    "departamento": "La Libertad",
+    "oficial": 7,
+    "prensa": 13,
+    "medio": "La República",
+    "fecha": "2026-11-20",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación)",
+    "departamento": "La Libertad",
+    "oficial": 7,
+    "prensa": 22,
+    "medio": "Crónica Viva",
+    "fecha": "2026-11-19",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   },
+   {
+    "indicador": "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación)",
+    "departamento": "La Libertad",
+    "oficial": 7,
+    "prensa": 16,
+    "medio": "Noticias Trujillo",
+    "fecha": "2026-11-18",
+    "fuente": "MINSA – Sala Situacional (SE 43)",
+    "url": "https://elbuho.pe/?p=442404"
+   }
+  ],
+  "vencidas": [
+   "Personas damnificadas por lluvias – Tumbes",
+   "Personas afectadas por lluvias – Tumbes",
+   "Viviendas inhabitables – Tumbes",
+   "Albergues temporales instalados por lluvias (Aguas Verdes, Nuevo Aguas Verdes y Tumbes) – Tumbes",
+   "Casos de dengue 2026 – Tumbes",
+   "Casos de dengue 2026 – Piura",
+   "Fallecidos por dengue 2026 (12 confirmados + 5 en investigación) – Piura",
+   "Casos de dengue 2026 – Lambayeque",
+   "Fallecidos por dengue 2026 – Lambayeque",
+   "Casos de leptospirosis 2026 (probables y confirmados) – Piura",
+   "Fallecidos por leptospirosis 2026 – Piura",
+   "Distritos en estado de emergencia por El Niño (D.S. 149-2026-PCM) – Piura",
+   "Distritos en emergencia en el país (D.S. 149-2026-PCM)",
+   "Fallecidos por dengue en el país 2026",
+   "Fallecidos por leptospirosis en el país 2026",
+   "Casos de leptospirosis en el país 2026",
+   "Casos de dengue 2026 – La Libertad",
+   "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación) – La Libertad"
+  ]
+ }
+}
