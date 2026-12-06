@@ -1,10 +1,13 @@
 {
- "dia": "2026-12-05",
- "fichas": 2412,
+ "dia": "2026-12-06",
+ "fichas": 2386,
  "fuentes": 93,
  "criticos": [
   "Sullana (Piura)",
+  "Tumbes (Tumbes)",
+  "Trujillo (La Libertad)",
   "Carhuaz (Áncash)",
-  "Trujillo (La Libertad)"
+  "Chiclayo (Lambayeque)",
+  "Jayanca (Lambayeque)"
  ]
 }
