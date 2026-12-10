@@ -1,17 +1,14 @@
 {
- "dia": "2026-12-09",
- "fichas": 2299,
+ "dia": "2026-12-10",
+ "fichas": 2033,
  "fuentes": 93,
  "criticos": [
-  "Salas (Lambayeque)",
+  "Huaraz (Áncash)",
   "Suyo (Piura)",
-  "Jayanca (Lambayeque)",
   "Sullana (Piura)",
-  "Pacora (Lambayeque)",
-  "Chiclayo (Lambayeque)",
-  "Chongoyape (Lambayeque)",
+  "Salas (Lambayeque)",
   "Ayabaca (Piura)",
-  "Tumbes (Tumbes)",
-  "Trujillo (La Libertad)"
+  "Chiclayo (Lambayeque)",
+  "Jayanca (Lambayeque)"
  ]
 }
