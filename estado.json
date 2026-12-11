@@ -1,14 +1,10 @@
 {
- "dia": "2026-12-10",
- "fichas": 2033,
+ "dia": "2026-12-11",
+ "fichas": 2152,
  "fuentes": 93,
  "criticos": [
-  "Huaraz (Áncash)",
-  "Suyo (Piura)",
   "Sullana (Piura)",
-  "Salas (Lambayeque)",
-  "Ayabaca (Piura)",
-  "Chiclayo (Lambayeque)",
-  "Jayanca (Lambayeque)"
+  "Huaraz (Áncash)",
+  "Chiclayo (Lambayeque)"
  ]
 }
