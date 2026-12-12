@@ -1,0 +1,1547 @@
+{
+ "lectura": "2026-12-12T15:42:23.840Z",
+ "referencias": "2026-11-14",
+ "cuenta": {
+  "coincide": 0,
+  "cercana": 3,
+  "difiere": 42
+ },
+ "resultados": [
+  {
+   "id": "tumbes-damnificados",
+   "indicador": "Personas damnificadas por lluvias",
+   "departamento": "Tumbes",
+   "tema": "damnificad",
+   "clave": "damnificad",
+   "valor": 338,
+   "corte": "2026-11-07",
+   "fuente": "INDECI (reporte actualizado al 07/11/2026)",
+   "via": "Sol TV Perú, 08/11/2026",
+   "url": "https://soltvperu.com/lluvias-intensas-tumbes-personas-afectadas/",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261127-1411",
+     "fecha": "2026-11-27",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 Según el alcalde provincial de Tumbes, Hildebrando Antón, hay al menos 700 damnificados y afectados por las intensas lluvias, que no han sido evacuados. Agregó que la ayuda brindad no ha sido suficiente.",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdlBTTlI0ajE1bVdPczJ4Zm0tX0pmdTVJTUdpOU53SV9yUmNMcUFBSFJDNnlQeEdTaFpsblBJOUQwM0p6ZWVZTE53cFdZS0hacUQ2enRBbjBvd1dLNXpMVE9Mc2VVVUlGamx1OGZLT1RQbDYtNndYcF9qNnNGdE9LT1lrYmhXNGdjQmY1aV9wNWo2QXNGSWxqUHpKeVdjMWZpOEFuM2szVG82S3ZnaFQtbGZkYS1tZi1FYU16ZTFnWHNFVUstMk1pcVVFemNoOWp0WDBmOW1hR19HeHBkaXNaZVJWeEdXNGVOSVlZ?oc=5",
+     "cifra": 700,
+     "texto": "700 damnificad",
+     "diferencia": 107,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261126-1500",
+     "fecha": "2026-11-26",
+     "medio": "Facebook",
+     "titulo": "🔴🔵#ElInformativoDeExitosa📺📺 | Las intensas lluvias en Tumbes han dejado a más de 700 personas damnificadas y afectadas. Ante esta situación, se solicita al Gobierno brindar apoyo a la municipalidad para fortalecer su capacidad de respuesta y atender a las familias perjudicadas por las precipitaciones. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd1lFZVgxY1lpWFc1SHE2cVJ4dVpndEJzMlNiNnptYWRrVU45Wmh3RlcxRExsTXlSRzV4N1g1VVRCMWhTM3lEMGdIcmhhRHVkU3RJcnJfelhTc2FZTXBsZzZSWkUzRWFRelNZanM2UGtEd2RRaXZnYkZfVThDbV9uWGFUUjlIMldkcE5GYjVhY0dHUHV4cVhES2FtQUZOZTZPNnUwQmlVVGVfMEhIT0k4NHRFVG8yNFc5LU5tcmh6VGNTSWg5R3d4dExSNVJUZmFpazl5bVdaaW80TnQyWC11ZEtkVE8?oc=5",
+     "cifra": 700,
+     "texto": "700 personas damnificad",
+     "diferencia": 107,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261120-1928",
+     "fecha": "2026-11-20",
+     "medio": "Exitosa Noticias",
+     "titulo": "Emergencia en Tumbes: río Zarumilla inunda Puerto Perú y deja 135 personas damnificadas",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaFFMQ2xoYjgtQkpSTW5QMHRDcDJBNGQyNkozNFdJR3Npa1p4eUFicGhKN2ZuV0lLVVgyUUJNbHowSnV5Q002YVVQbXlqMUJtd2luYUlfOXZidkJ2WWlRbkVjWVl0Q0p5a092cEp2OVNUN0dYR1RqbFBaeFJaZlcwN3dTN2RFaFo0bGxfcEdsRjBrdVo5d1pDWkNKX3BGTlcteEptM09jTXR1ZWdCSHh5UEd2TXBuMlNMSHczVzlRLXVKQlJ4Z2ZNZGotckt6dw?oc=5",
+     "cifra": 135,
+     "texto": "135 personas damnificad",
+     "diferencia": -60,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261120-1957",
+     "fecha": "2026-11-20",
+     "medio": "Noticias Trujillo 60",
+     "titulo": "Río Zarumilla se desborda nuevamente y deja a 135 pobladores damnificados",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDYtLTRRSEdYM3VwUDRpSVNMWGhhS0Z0NXA1RmJJVW5tWGNSNFRQVGVoZ2hwVDBZMGNOREZEbE9yaHFCM3VlTDNoX2p5NDJWd3FNQUE2WG9vclNGTnAtZE9OQ0ctb1B6bnZIVlVDclBiS2hVVUFURmpuV3dGakp3V2p4Q1pCaFlZZWJWcHU1SDZzQW8?oc=5",
+     "cifra": 135,
+     "texto": "135 pobladores damnificad",
+     "diferencia": -60,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "tumbes-afectados",
+   "indicador": "Personas afectadas por lluvias",
+   "departamento": "Tumbes",
+   "tema": "afectad",
+   "clave": "afectados(?![a-z])",
+   "valor": 1284,
+   "corte": "2026-11-07",
+   "fuente": "INDECI (reporte actualizado al 07/11/2026)",
+   "via": "Sol TV Perú, 08/11/2026",
+   "url": "https://soltvperu.com/lluvias-intensas-tumbes-personas-afectadas/",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261127-1411",
+     "fecha": "2026-11-27",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 Según el alcalde provincial de Tumbes, Hildebrando Antón, hay al menos 700 damnificados y afectados por las intensas lluvias, que no han sido evacuados. Agregó que la ayuda brindad no ha sido suficiente.",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdlBTTlI0ajE1bVdPczJ4Zm0tX0pmdTVJTUdpOU53SV9yUmNMcUFBSFJDNnlQeEdTaFpsblBJOUQwM0p6ZWVZTE53cFdZS0hacUQ2enRBbjBvd1dLNXpMVE9Mc2VVVUlGamx1OGZLT1RQbDYtNndYcF9qNnNGdE9LT1lrYmhXNGdjQmY1aV9wNWo2QXNGSWxqUHpKeVdjMWZpOEFuM2szVG82S3ZnaFQtbGZkYS1tZi1FYU16ZTFnWHNFVUstMk1pcVVFemNoOWp0WDBmOW1hR19HeHBkaXNaZVJWeEdXNGVOSVlZ?oc=5",
+     "cifra": 700,
+     "texto": "700 damnificados y afectados",
+     "diferencia": -45,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "tumbes-inhabitables",
+   "indicador": "Viviendas inhabitables",
+   "departamento": "Tumbes",
+   "tema": "inhabitable",
+   "clave": "viviendas inhabitables|inhabitables",
+   "valor": 117,
+   "corte": "2026-11-07",
+   "fuente": "INDECI (reporte actualizado al 07/11/2026)",
+   "via": "Sol TV Perú, 08/11/2026",
+   "url": "https://soltvperu.com/lluvias-intensas-tumbes-personas-afectadas/",
+   "referenciaVencida": true,
+   "afirmaciones": []
+  },
+  {
+   "id": "tumbes-albergues",
+   "indicador": "Albergues temporales instalados por lluvias (Aguas Verdes, Nuevo Aguas Verdes y Tumbes)",
+   "departamento": "Tumbes",
+   "tema": "albergue",
+   "clave": "albergues?(?![a-z])",
+   "valor": 3,
+   "corte": "2026-11-08",
+   "fuente": "Ministerio de Defensa (Indeci y Ejército), en El Peruano 08/11/2026",
+   "via": "",
+   "url": "https://elperuano.pe/noticia/308553-tumbes-cuenta-con-tres-albergues-temporales-para-familias-damnificadas-por-las-lluvias",
+   "referenciaVencida": true,
+   "afirmaciones": []
+  },
+  {
+   "id": "tumbes-dengue-casos",
+   "indicador": "Casos de dengue 2026",
+   "departamento": "Tumbes",
+   "tema": "dengue",
+   "clave": "casos|contagi",
+   "valor": 2394,
+   "corte": "2026-10-29",
+   "fuente": "Diresa Tumbes (reporte regional)",
+   "via": "El Popular, 29/10/2026",
+   "url": "https://elpopular.pe/actualidad/2026/10/29/dengue-se-dispara-en-tumbes-casos-superan-los-2300-y-lluvias-por-el-nino-encienden-las-alertas-que-zonas-preocupan-2504121",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261203-1104",
+     "fecha": "2026-12-03",
+     "medio": "Agencia Andina",
+     "titulo": "Región Tumbes reporta entre 60 a 100 nuevos casos de dengue por día",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEFnbXZ1SktGX25YZW00eDE0dHpXQWtQV0VwYUNRRzA5Znk2b3hSMUlvVGVNLVVDXy1nWTB0M1JrTnZQVlg1bzlvSkZMZlRURElJTm9PUENRZ3VrV0ZaTmFJeVl6bzZIQnp2eVFhRmxlVVBleG9NdHV2aVFLM3hGdTU0eDlYVzByRE1veUtVdGlBclVqX04tVUQtQVN0MTE2RUtqNUx5U0FyWjg?oc=5",
+     "cifra": 100,
+     "texto": "100 nuevos casos",
+     "diferencia": -96,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "piura-dengue-casos",
+   "indicador": "Casos de dengue 2026",
+   "departamento": "Piura",
+   "tema": "dengue",
+   "clave": "casos",
+   "valor": 15716,
+   "corte": "2026-10-31",
+   "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+   "via": "El Tiempo",
+   "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261211-0301",
+     "fecha": "2026-12-11",
+     "medio": "Defensoria del Pueblo Peru",
+     "titulo": "DEFENSORÍA DEL PUEBLO EXIGE ACCIONES INMEDIATAS DE LIMPIEZA PÚBLICA EN PIURA ANTE LLUVIAS INTENSAS Y MÁS DE 20 000 CASOS DE DENGUE",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbFV1bHNQYzdvemhjNWhnY3cwV2pib3lVdmJYOV9xTEt4WGlHMzJ0MHZpOVcxMkJBM2xTOVVDemdzRFJvNE45VFQ5Y0dxTm5qYnozcG1mNFFfb2VMc0l2Y1REbkZrd0ZOXzM2OHY2VTY5VnFMWjB3bmVTNTJxUjh1U0NuQ05DRnRlQUl1U0RRSm1xeGRSX1hIRV9YVTN5cDR5cE5ELUJNUnhHbFg1MWJYVkxqYTNFa25LeWF1SVlMdG1LUXQwUnZyendTdENKR0lxMTNmVHJGT3BBcnhhWWgwbEx2SERsWDg4UGdSR0txYzR5UEk?oc=5",
+     "cifra": 20000,
+     "texto": "20 000 CASOS",
+     "diferencia": 27,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261211-0310",
+     "fecha": "2026-12-11",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 El Niño en Piura: Máncora registra 11 casos de dengue y carece de camas UCI en su centro de salud🔽",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOclhGTWVKenRXYzMtazFQUEhJeWtScmw3Snlsc0VhVHpDYThpRy1OV2ZXVXFnaDNRRHpXV2VmY3FCVmxBSFJGN3pDdTdGSU9wS0RWRGpqaUVYU0hIbDNrTjlqdlBib2FaOW9KZVNqbjZtd3FZNzJ1ZURvSXI3bEVLY1RPUFZYUVd2OHBSZ2hPRVQ1UzJ5bGlxQUw2Q2s3OUhhcmZQRUVVZUxULWE0QWhfMzdEdHNBNGJJSVI4YndiV0lnZUlHUFZfNTlGcEFFOE8xY3I4UDN3T3hMUXRfVjVHY09nMkV6UjBGZFlj?oc=5",
+     "cifra": 11,
+     "texto": "11 casos",
+     "diferencia": -100,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261205-0967",
+     "fecha": "2026-12-05",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 Con este deceso en el hospital de Sullana, la región Piura alcanza 23 muertes y supera los 23,000 casos confirmados de dengue, escenario al que se suman cerca de 3,700 diagnósticos de leptospirosis.",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUExJMkIwdnJZQUE1Y0xDUHFOb3lncjR0bGVhWWk4akJkSmlUdjZRdkp6dFRBa0o1TUlXLTcySjkteVhVOHR6anZZd1M4Nk1CWE1iY1E2aVJpTlhKRlZiV2pxYmJvOWpjNUl0ajZsU1BDR3dDNGtNTGJDdnAtNDRWb1U1aU1nM2RZanFncnFqRGU3dnltN0huQlBZbEtORGJ0VDV6TVhSckJ5NnVJM21Qa0RoaHMtNVRuMWMydFBuLWpvMTNxWWNQVHQ0SGNKYzRNYTI5TmpNRGdYeHJLWnRzUGVEaWk?oc=5",
+     "cifra": 23000,
+     "texto": "23,000 casos",
+     "diferencia": 46,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261126-1535",
+     "fecha": "2026-11-26",
+     "medio": "Macronorte",
+     "titulo": "Piura registra 24 fallecidos por dengue y más de 20 mil casos en la región",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUW9lNGFOZFRHSjJqR3JEOElmVk00QXR3c2ZMU1RHX0U0aERGSEdVS2RyMDNsYXNQM1BpUjVhMVhkTWVxMm94dTZtUHpWYkE3d0I0amVaTFpsVVR5QjJjbl9lSEFxdnhTSWhUVUUzVVB1dE51ckZVUVRCZFdrSzlKc2NYbGI5MUxHZmJIbk1jLXh2U3h2STh4bEtLUDktcHhyOUR1ZzYzOVJfdUts?oc=5",
+     "cifra": 20000,
+     "texto": "20 mil casos",
+     "diferencia": 27,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "piura-dengue-fallecidos",
+   "indicador": "Fallecidos por dengue 2026 (12 confirmados + 5 en investigación)",
+   "departamento": "Piura",
+   "tema": "dengue",
+   "clave": "fallecid|muert|decesos",
+   "valor": 17,
+   "corte": "2026-10-31",
+   "fuente": "MINSA – Sala Situacional de Enfermedades Metaxénicas (SE 43)",
+   "via": "El Tiempo",
+   "url": "https://eltiempo.pe/local/dengue-en-piura-casos-aumentan-a-15-mil-716-casos-de-dengue-y-region-registra-17-fallecidos-en-2026/",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261205-0967",
+     "fecha": "2026-12-05",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 Con este deceso en el hospital de Sullana, la región Piura alcanza 23 muertes y supera los 23,000 casos confirmados de dengue, escenario al que se suman cerca de 3,700 diagnósticos de leptospirosis.",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUExJMkIwdnJZQUE1Y0xDUHFOb3lncjR0bGVhWWk4akJkSmlUdjZRdkp6dFRBa0o1TUlXLTcySjkteVhVOHR6anZZd1M4Nk1CWE1iY1E2aVJpTlhKRlZiV2pxYmJvOWpjNUl0ajZsU1BDR3dDNGtNTGJDdnAtNDRWb1U1aU1nM2RZanFncnFqRGU3dnltN0huQlBZbEtORGJ0VDV6TVhSckJ5NnVJM21Qa0RoaHMtNVRuMWMydFBuLWpvMTNxWWNQVHQ0SGNKYzRNYTI5TmpNRGdYeHJLWnRzUGVEaWk?oc=5",
+     "cifra": 23,
+     "texto": "23 muert",
+     "diferencia": 35,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261204-1023",
+     "fecha": "2026-12-04",
+     "medio": "Diario Correo",
+     "titulo": "Piura alcanza al menos 23 fallecidos por dengue tras muerte de joven embarazada en Sullana",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeWtEVVlfalp6QTdvcE93VFJkOUx5NU41dmw4NUZYNG8yWWNRZFAtdzVaWUJTSXhDdkV4OGZDb2EtNFhOSi03NG1qcnNtaWJWNTU5dWh0SDlyRzZkMWpuZnBobG1HTXhJMnMwWGNLRm52d1RZbEJXT2wxM2dNMGZDQmhWVXJ6WHI4by1fay1SM2xaQTU0UFNWTmxfdjhiNy10cEJuNTE4TTBZN0pmRUdzR2ZhTE10X3VwMFBNaHJtVENzZGtIUWFEOENkaS1iS0NHdmdz0gHnAUFVX3lxTFBQX1pIUFU5c0MzaUZDTEp0R1MtS1VManJBRGlITURVYkp4dzhwdHo1TzM5SnV0dlR1clNueGFWV0hBbC02VnFJV1hOMUN1bnJzS1ZhdDVQeXJzcGtlaS12Y19ZQmpBYlBEZzNYbmtZTDE0T3c1MzlrNW10cTVwMFlHNXZwaWM5d1Vlal9nWjVrR0YzT21BRTE0OHZ5WGhDLUpCemJkRWkzWF93VXZqby1kOVBUQXNXWXB6RXZLS0JOVU02dE5ReGl2UUpBWW9Yd1VKeE9NblAxRmZJOW96Q2ZDMXQ2RFBrYw?oc=5",
+     "cifra": 23,
+     "texto": "23 fallecid",
+     "diferencia": 35,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261126-1535",
+     "fecha": "2026-11-26",
+     "medio": "Macronorte",
+     "titulo": "Piura registra 24 fallecidos por dengue y más de 20 mil casos en la región",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUW9lNGFOZFRHSjJqR3JEOElmVk00QXR3c2ZMU1RHX0U0aERGSEdVS2RyMDNsYXNQM1BpUjVhMVhkTWVxMm94dTZtUHpWYkE3d0I0amVaTFpsVVR5QjJjbl9lSEFxdnhTSWhUVUUzVVB1dE51ckZVUVRCZFdrSzlKc2NYbGI5MUxHZmJIbk1jLXh2U3h2STh4bEtLUDktcHhyOUR1ZzYzOVJfdUts?oc=5",
+     "cifra": 24,
+     "texto": "24 fallecid",
+     "diferencia": 41,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "lambayeque-dengue-casos",
+   "indicador": "Casos de dengue 2026",
+   "departamento": "Lambayeque",
+   "tema": "dengue",
+   "clave": "casos",
+   "valor": 10559,
+   "corte": "2026-11-05",
+   "fuente": "CDC-MINSA, sala diaria (el CDC Lambayeque reporta 9793)",
+   "via": "Diario Correo",
+   "url": "https://diariocorreo.pe/edicion/lambayeque/lambayeque-registra-10559-casos-de-dengue-y-17-muertes-en-lo-que-va-del-2026-noticia/",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261210-0453",
+     "fecha": "2026-12-10",
+     "medio": "Agencia Andina",
+     "titulo": "Alerta sanitaria en Lambayeque: dengue deja 72 fallecidos y más de 15,400 casos",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnlOOUJpQndWWFNZYWRvNm1nb0l0ZFl6UkNiSmFLLXVwS3duV1JReEVfWDZ1ajZPaFptbFdLYUVlSDRNclNuZW1HTHc3Sm5aMThLd1NDaXUyYUxGbXZadG84S0ZqSWx2VHYyeGxTY3dQMnBaay1xTTY0T0JrcTBwX0VSMVQyOVluRzBzZFJHLU1mZlZWMG5WbDhzX1AwdFpvSklVNWdlOUwxUDU5X0NETUVwRmZXRFItSlE?oc=5",
+     "cifra": 15400,
+     "texto": "15,400 casos",
+     "diferencia": 46,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261208-0617",
+     "fecha": "2026-12-08",
+     "medio": "Facebook",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | La región Lambayeque registra 72 fallecidos por dengue. Además, las autoridades sanitarias investigan otros 19 casos para determinar si las muertes estuvieron relacionadas con esta enfermedad. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbVN6WjBDY2JnV0ZETHIwZi1FUzdqRGxSd1BFVzBBWHhQV1BaMzhBQkF4WWs2cGZfV0IwSmxjLUpfTzR5dUtrTGNaTkVBek51blFPMElTTFIzUC1kdl9vemthc25ObWhfT1FDX1BjMUtiR0JrWllUOGJMczFLZlctQ3Z6SmZFQnZVZFYyYzR3RDJBMFBPYXRUeHc3akduZEVFX290N3VLaWphMWFjTXlFTkVwYTNKQ3BFRDc5SENoZDk0bUhvVThwV1pOVjZfTUpxOUphaVljVFVPQXY4UGpYaFN3M1ZLQnB0cjl4TQ?oc=5",
+     "cifra": 19,
+     "texto": "19 casos",
+     "diferencia": -100,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261130-1267",
+     "fecha": "2026-11-30",
+     "medio": "Canal N",
+     "titulo": "Dengue: La Libertad supera los 10 mil casos notificados y Lambayeque registra más de 9 mil",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN05WbmNsMlZ5TmNKZFpBYkRrNmlnaXJieUxEVFZ2NGswTUNYOGpZeDFUYWVfanFsUG5fRjFjc001enR5NTVkQ0I5ZWI3S1J0NjFJeG5NZ19mcmZRWnVHaHVBUFNfYWlVWk40UEZqa0kyUzZwaXlad3VlU1pZTmdwaWwyUVh1NmJfM1NJWUlqcEpvc0tYbG40OWx0dTMwWVBTaVI4RVVPbl8zUnBpYTZkcGRxNzBNdWc?oc=5",
+     "cifra": 10000,
+     "texto": "10 mil casos",
+     "diferencia": -5,
+     "estado": "cercana"
+    },
+    {
+     "id": "USF-N-261127-1392",
+     "fecha": "2026-11-27",
+     "medio": "Facebook",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Lambayeque registra 22 048 casos de dengue y se ubica como la segunda región más afectada por esta enfermedad. Además, se reportan 47 fallecidos, una situación que genera preocupación por el incremento de contagios y la presión sobre los servicios de salud. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ2JoaTRGaERkZ21HQTJLQ2Z1Nm4waVlSLUZPVTJUSGg2YjhaOFd0bjMyTHd1c2R4ZWZGWFBfYjFndDhvMWgtYjQ1YTh0X3hfRE5HaklvdGtoMk1aRTlZVkRKcFZnSzBBUUpPRHUtZGx1MjNVWHA1ek5udnJ2YUNieDZ5NEY2MlF5dDZZNW5wdXpIWV9mWm96aml3M0dhalowSFI5bXdhMUltd09DRFdNaGtnY1drdXNEcnJfN3lPUDV5VEZlUElPX0dCOGg1bzY5ak1uaC1SRHJMQkxTaU5seHZMWUFMOWRpMjE4?oc=5",
+     "cifra": 22048,
+     "texto": "22 048 casos",
+     "diferencia": 109,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261119-1996",
+     "fecha": "2026-11-19",
+     "medio": "Infobae",
+     "titulo": "Lambayeque acumula 41 muertes por dengue y más de 18 mil casos en plena alerta por El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGVqSlV3WUFiUlNVN0RmaUVSdi1BeklnNzFTWkNES1hhWDZhd3F4YWpNZGpHU1o3LUtKRnBYY2I1cDBOeUI3TnJlMGtVX0l2UUZvczFVdnQ4QmVXUnhwNS0xSlJ4M3NGU3ctWHpfOEh2WXFBeVM0Z0NXbXNIcWxveUVjek1YR3pQUWpRS1NrM2hRMnBKYkZLbjlEb2FrUlFWaVJOdVc1NEdGeWRWVDBTbzlSXy00MlpzcGdNcTRUN2dZbml6NzVpT1hwUdIB5gFBVV95cUxPOW5KQXI4OWZoeldIM0NncWxrQld4TVVialhoU2VUTEwzRzJHeThhZjhXeVlOYmR4UWlpUzhsWkdPMUlfSGVKaWJteDRHU2N3LXpCV2hTemxhOWV6TE1WdUJCNHJmd1B0cUk3RG92R3hXNWdPa2VtYnE2QmZPMkVSQ0swUURJUDhpNS10dURETHhLWUlOOUhERjA5bG1VRTVjOGFFalNMTkFFN3Iwc1ctTFVHTGQ3NHZWTTc5QzFaVm04WFZrUDVaZ19Ud3EwblFKczZXS3hYMF9BdzNWZkFmb041S0VyUQ?oc=5",
+     "cifra": 18000,
+     "texto": "18 mil casos",
+     "diferencia": 70,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261119-1998",
+     "fecha": "2026-11-19",
+     "medio": "Facebook",
+     "titulo": "🔵⚪️ Lambayeque registra 41 fallecidos y más de 18 mil casos de dengue, con 36 distritos en brote o epidemia. Las autoridades advierten que el fenómeno El Niño podría agravar la emergencia sanitaria. 📸 Foto: Difusión 📲 Visita nuestra página web: https://www.expreso.com.pe/",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUnc3Sm8xWmdrZDhIbVhKZG13cHVSeEVMT2N4TkVwWmRWcGE5LWFNNlhZcmlqOUdFWmJISV9aMVhOazh6VzJ3VjBCakk3LUdIMWRPeVRxamdDMW5YUFJtNHg4NHpkcXdwRDMxWDRnaHh0c3dFcU5oc2c0R2xkTVVFMVRHX0NGQmRBWVRqa3ZkTVp3RzhoVEFGUV8yWkhVT2VvaFFlc3hDN09qUWNjelZ2WWRYOGJ3T3R5X1FwNnM2ZEM2aDhIZ1lKVG40d2Q2WGxMaXVkeXdFYmthRHNpVkR4Zkxqcw?oc=5",
+     "cifra": 18000,
+     "texto": "18 mil casos",
+     "diferencia": 70,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "lambayeque-dengue-fallecidos",
+   "indicador": "Fallecidos por dengue 2026",
+   "departamento": "Lambayeque",
+   "tema": "dengue",
+   "clave": "fallecid|muert|decesos",
+   "valor": 25,
+   "corte": "2026-10-31",
+   "fuente": "CDC-MINSA (SE 43); el CDC Lambayeque reporta 17",
+   "via": "La República, 07/11/2026",
+   "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261211-0143",
+     "fecha": "2026-12-11",
+     "medio": "Diario Correo",
+     "titulo": "Dengue: ya son 80 los fallecidos y más de la mitad eran adultos mayores en Lambayeque",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWhTcGk4bVBpSks2SzdfaC1Dbk03U1BrODFqZi01cl92TzdpUnU3QzlIeGdKMk52Z0JFSW5PdEJfcExUVVZSOEFXZXBSa2ttNjYyZjE2dFlFUllYX1Q3Z1Q4dTVRMG1ua054cVlDbTBYREV2bGppUExxd1dMemFuMm9FYWlZWElSaXp4VDFPNmZjRkd0b1VkVzNhcDdSTExFZXotN0hSVXNNLXA2d3Y0bWdkRmtwS1dkSEJZYkt5MmNyc0xaLWxyenRTS3FibUNST3fSAeYBQVVfeXFMTzJHQ3hjNjl1Y1BsU3VzS2Y5ZE50eS1NR1JwQVJBS0o3clhTS1FTZ2dsaTdtb1JXUHhYN19NTXlHWDZoX2xhTV9HMXo1NWZxbndhTmlUd0JNRTZHMnJEWmw0MlByYWxFVmlHQ0NCVGs5aEQxcWoxNU0yMmJNZFozSFZUM2p3d1p4NjJZbFRNZnJETzAyMzcxNlkza0Q1SVFpd1Bkc1poTkg0NjkxNjhTTEtpMnhzV3VxX1RqNDF5WEs4bDlNYm41Q1FTRWxab0FxOHAycmhxUThyM0xVWnE1NVdsTllyRXc?oc=5",
+     "cifra": 80,
+     "texto": "80 los fallecid",
+     "diferencia": 220,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261210-0453",
+     "fecha": "2026-12-10",
+     "medio": "Agencia Andina",
+     "titulo": "Alerta sanitaria en Lambayeque: dengue deja 72 fallecidos y más de 15,400 casos",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnlOOUJpQndWWFNZYWRvNm1nb0l0ZFl6UkNiSmFLLXVwS3duV1JReEVfWDZ1ajZPaFptbFdLYUVlSDRNclNuZW1HTHc3Sm5aMThLd1NDaXUyYUxGbXZadG84S0ZqSWx2VHYyeGxTY3dQMnBaay1xTTY0T0JrcTBwX0VSMVQyOVluRzBzZFJHLU1mZlZWMG5WbDhzX1AwdFpvSklVNWdlOUwxUDU5X0NETUVwRmZXRFItSlE?oc=5",
+     "cifra": 72,
+     "texto": "72 fallecid",
+     "diferencia": 188,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261210-0466",
+     "fecha": "2026-12-10",
+     "medio": "Infobae",
+     "titulo": "Dengue cobra la vida de un niño de 11 años en Lambayeque: región registra 72 fallecidos y más de 15 mil contagios",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM1ZaZzJ3RURqVWl1WmhRa0x2Y2FSNS1HWGJkdWF0UWZhUHFvdWswbkp1dFFrVXNoeERzU25rem41T0k0RXFuWW1GRzE2SjhxQzNXQzRYWTZnRkhQZ3JiRVhFQ1NtWVdSaGxnYjM0eFJYSUFNZmZVSkI0ZG1abWhVRW91TEN4eU9nSXkxb244RVBMRS1UcFFZV1pYbmE5ZDloT1JiRmp4Q2NyeFYzWmZFb0JmODRNQnloa2VMTW5DenZLOERSTnFZUEpKVHFqWnN4cWhlUjRIUXY0VkM0ZkNHXzlWUEFYeGNo0gGDAkFVX3lxTE94WHZ2dmpGaXNtY3FaV3Q0dnN5NjhJTVNKZmxQVjRMWTEzVVl3REFid2xNdGZoa29oOFNYTzB4UV9mYXVMb3hocnRsMGxaWmZGMzFzbjRfdUd1MWszUHpoRk12MjZ6a2hzcTVSWmMwVVdkaXhSTHRmcTAyYndfLUxYSGJhenNwODJRLWd1LXBfSWlwZzZ5b1luYzJLeC10UzlwRTkyWTJtbFI3M1BITGhTRU9RQ2RsR1BxRExzNEt6Y0NYc1ZDVFpodFNISnVKMGlPRTlJYWtQZGNrRzg5MlN1clBaSnpobzRJTEQxN1JWWVpDeUp6cXlnNl94eEpzRHh5LWc?oc=5",
+     "cifra": 72,
+     "texto": "72 fallecid",
+     "diferencia": 188,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261208-0617",
+     "fecha": "2026-12-08",
+     "medio": "Facebook",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaTeEscucha 🎤 | La región Lambayeque registra 72 fallecidos por dengue. Además, las autoridades sanitarias investigan otros 19 casos para determinar si las muertes estuvieron relacionadas con esta enfermedad. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbVN6WjBDY2JnV0ZETHIwZi1FUzdqRGxSd1BFVzBBWHhQV1BaMzhBQkF4WWs2cGZfV0IwSmxjLUpfTzR5dUtrTGNaTkVBek51blFPMElTTFIzUC1kdl9vemthc25ObWhfT1FDX1BjMUtiR0JrWllUOGJMczFLZlctQ3Z6SmZFQnZVZFYyYzR3RDJBMFBPYXRUeHc3akduZEVFX290N3VLaWphMWFjTXlFTkVwYTNKQ3BFRDc5SENoZDk0bUhvVThwV1pOVjZfTUpxOUphaVljVFVPQXY4UGpYaFN3M1ZLQnB0cjl4TQ?oc=5",
+     "cifra": 72,
+     "texto": "72 fallecid",
+     "diferencia": 188,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261205-0973",
+     "fecha": "2026-12-05",
+     "medio": "Perú 21",
+     "titulo": "Lambayeque registra 59 muertes por dengue y encabeza cifras a nivel nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOHpmQkp0ekxmQXp4cWdmWGdmeWV3RE05cEh4eEhZSklrckVRdmJEMU1wNTBlS0pYWmRLeGlEWEl1UkREZmphSVZUZDdTdW5tTDF2bDk3UENnOXVlU2tOQm43NllESVJZWHpOY2NoUWZxVlRfeWdZZElyR3pGZEdEZDlPOW1xc2p0NWFR?oc=5",
+     "cifra": 59,
+     "texto": "59 muert",
+     "diferencia": 136,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261127-1392",
+     "fecha": "2026-11-27",
+     "medio": "Facebook",
+     "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Lambayeque registra 22 048 casos de dengue y se ubica como la segunda región más afectada por esta enfermedad. Además, se reportan 47 fallecidos, una situación que genera preocupación por el incremento de contagios y la presión sobre los servicios de salud. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ2JoaTRGaERkZ21HQTJLQ2Z1Nm4waVlSLUZPVTJUSGg2YjhaOFd0bjMyTHd1c2R4ZWZGWFBfYjFndDhvMWgtYjQ1YTh0X3hfRE5HaklvdGtoMk1aRTlZVkRKcFZnSzBBUUpPRHUtZGx1MjNVWHA1ek5udnJ2YUNieDZ5NEY2MlF5dDZZNW5wdXpIWV9mWm96aml3M0dhalowSFI5bXdhMUltd09DRFdNaGtnY1drdXNEcnJfN3lPUDV5VEZlUElPX0dCOGg1bzY5ak1uaC1SRHJMQkxTaU5seHZMWUFMOWRpMjE4?oc=5",
+     "cifra": 47,
+     "texto": "47 fallecid",
+     "diferencia": 88,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261125-1607",
+     "fecha": "2026-11-25",
+     "medio": "http://laindustriadechiclayo.pe/",
+     "titulo": "45 fallecidos por dengue en Lambayeque",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNUp1czd0VFpuUGgxY0V0bHkxcUJqak9hWG1iWVhWY3A5ZXNxc3R3b1NlbEJIZHF1YnpMS2lRbUxjWHpVOWxXclJlcjEybnNRTzFGRy1wZHozUHdjWnF2YVVTRG9CcFkzakY2Y1BUQjJvd1RTZW9vVE03aG54cG5mbHY5QkxyY2JZbHFwclVDZFc1WkdX?oc=5",
+     "cifra": 45,
+     "texto": "45 fallecid",
+     "diferencia": 80,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261124-1635",
+     "fecha": "2026-11-24",
+     "medio": "RPP Noticias (sección Lambayeque / RPP Chiclayo)",
+     "titulo": "Se registran 45 fallecidos por dengue en Lambayeque y casos superan los 20 mil",
+     "enlace": "https://rpp.pe/peru/actualidad/dengue-en-lambayeque-se-registran-45-fallecidos-y-casos-superan-los-20-mil-noticia-1719505",
+     "cifra": 45,
+     "texto": "45 fallecid",
+     "diferencia": 80,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261122-1803",
+     "fecha": "2026-11-22",
+     "medio": "Diario Correo",
+     "titulo": "Lambayeque: dengue deja 43 fallecidos en 2026, entre ellos tres menores de edad",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRENOcXdPX3E4YVVtSmRxM1BLZmxKeXBKZnFsNE8wTHpPWkt4dTlxbS1UUVd6dVltZjl0MERBV1VQaldLLVVHaWsySU1xeW9jbUpSLTNKdjdQQVVNQ0dwZ3BZOUtNSnppT3BjdklnS3BkQ3Rwc3R4ZTZBS0FKVzB1bEhtMWdCV3ZKZllvOEV5TVpNZkRmZmNIMHlGTkY5UHhZX3lMQUlUUDZNTE8tOTZNRU1uRXRGcjRybFVLTmVPS243d3kwYXkwdtIB3AFBVV95cUxQZDc2VzhSQVdybDRxV0J3b3dzMzlWc0tiNnFYcFYxdDlPS2E0TFdsZnd5N21iMHI1ZjFJc0R5MVFEZzN0U2swVmJIM0ZHTWM4NnJRaVViRXNKUG4wNldUcXpIUktlTXMwMjh0ZmljWmNub0JUS0x1elFfRklHOF91c2pUQld2eWo2SUE0QjE0amVXcndjWnRHV1p3ZDl6emFQblFHajlJZmFrLVNMbEVaYU5udmRsQWkzQ0FxVnhYU3czbmp3Q3NWcFZpV3kxZGNmMFF5T2JtekFwZXR1?oc=5",
+     "cifra": 43,
+     "texto": "43 fallecid",
+     "diferencia": 72,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261122-1827",
+     "fecha": "2026-11-22",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 #ExitosaPerú | La región Lambayeque registra hasta la fecha 41 fallecidos por dengue en medio de las condiciones del fenómeno El Niño. Además, se han registrado más de 18 mil contagios en 36 de los 38 distritos de la región; solo Cañaris e Incahuasi no reportan casos. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTFlOSnh6T3BlQm1JTU1LM09BeFZWOFZOaENMRXotdFpfWWhZS2Q4eW1MNFB0ZWpoOWt2Mk5aVVpTdlJBbXkwcDd0SUt6Z2FvTU1XT3JXZUZWLUZhd0FteVhLMzFMU2tPS0ZrRVM5c2MtZXNjUWNpcnFIRGtobHM4Y1NJT2RiX1E3R1FDa1I4OTd2aHdNZ2J3eDBVbjFjalROUkNHbFpsNUhiZkVyR0JhRDdwYUViSTBEUms2cl9GVkszeXNOYVp6MHRYVGlqeEp2VXRvQXVlM19MNnM3ZF85al9fNzBkSFlxLXFZ?oc=5",
+     "cifra": 41,
+     "texto": "41 fallecid",
+     "diferencia": 64,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261119-1996",
+     "fecha": "2026-11-19",
+     "medio": "Infobae",
+     "titulo": "Lambayeque acumula 41 muertes por dengue y más de 18 mil casos en plena alerta por El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGVqSlV3WUFiUlNVN0RmaUVSdi1BeklnNzFTWkNES1hhWDZhd3F4YWpNZGpHU1o3LUtKRnBYY2I1cDBOeUI3TnJlMGtVX0l2UUZvczFVdnQ4QmVXUnhwNS0xSlJ4M3NGU3ctWHpfOEh2WXFBeVM0Z0NXbXNIcWxveUVjek1YR3pQUWpRS1NrM2hRMnBKYkZLbjlEb2FrUlFWaVJOdVc1NEdGeWRWVDBTbzlSXy00MlpzcGdNcTRUN2dZbml6NzVpT1hwUdIB5gFBVV95cUxPOW5KQXI4OWZoeldIM0NncWxrQld4TVVialhoU2VUTEwzRzJHeThhZjhXeVlOYmR4UWlpUzhsWkdPMUlfSGVKaWJteDRHU2N3LXpCV2hTemxhOWV6TE1WdUJCNHJmd1B0cUk3RG92R3hXNWdPa2VtYnE2QmZPMkVSQ0swUURJUDhpNS10dURETHhLWUlOOUhERjA5bG1VRTVjOGFFalNMTkFFN3Iwc1ctTFVHTGQ3NHZWTTc5QzFaVm04WFZrUDVaZ19Ud3EwblFKczZXS3hYMF9BdzNWZkFmb041S0VyUQ?oc=5",
+     "cifra": 41,
+     "texto": "41 muert",
+     "diferencia": 64,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261119-1998",
+     "fecha": "2026-11-19",
+     "medio": "Facebook",
+     "titulo": "🔵⚪️ Lambayeque registra 41 fallecidos y más de 18 mil casos de dengue, con 36 distritos en brote o epidemia. Las autoridades advierten que el fenómeno El Niño podría agravar la emergencia sanitaria. 📸 Foto: Difusión 📲 Visita nuestra página web: https://www.expreso.com.pe/",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUnc3Sm8xWmdrZDhIbVhKZG13cHVSeEVMT2N4TkVwWmRWcGE5LWFNNlhZcmlqOUdFWmJISV9aMVhOazh6VzJ3VjBCakk3LUdIMWRPeVRxamdDMW5YUFJtNHg4NHpkcXdwRDMxWDRnaHh0c3dFcU5oc2c0R2xkTVVFMVRHX0NGQmRBWVRqa3ZkTVp3RzhoVEFGUV8yWkhVT2VvaFFlc3hDN09qUWNjelZ2WWRYOGJ3T3R5X1FwNnM2ZEM2aDhIZ1lKVG40d2Q2WGxMaXVkeXdFYmthRHNpVkR4Zkxqcw?oc=5",
+     "cifra": 41,
+     "texto": "41 fallecid",
+     "diferencia": 64,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261119-2016",
+     "fecha": "2026-11-19",
+     "medio": "Willax",
+     "titulo": "Lambayeque: reportan 41 muertes por dengue y 36 distritos en alerta epidemiológica",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcy11MWxDTjFUajdfMnhIakptendKWGlyNTRLeDl1ZEx3WDNoRzZTTnVjU2E1TVJ6dVdLeU94U2g4b3hKR3VIQWd0S25FNm5jSllCMzVaQjhnd1RISzlYLW9CNDUxN3VKSzNmV3o2YmVrT2J5NjNHbFFDN0taR3RSdFQ1WHV5U1RrdVB5MTRia0wycmtPbnhReEIyT0Q4dw?oc=5",
+     "cifra": 41,
+     "texto": "41 muert",
+     "diferencia": 64,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261118-2082",
+     "fecha": "2026-11-18",
+     "medio": "Facebook",
+     "titulo": "Exitosa Noticias. . 🔴🔵#InformamosYOpinamos 🗯️🗯️ | De acuerdo al último reporte de la Gerencia Regional de Salud de Lambayeque, hasta la fecha en la región se han registrado 18 mil infectados y 41 fallecidos por dengue. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUZneU5GelpWclFPallKR0xCLVdNWjVkTV9kb3VlVUduajRPdXlwWS1XYk1aMDEwT2d5cmRFY0RjZHkxUWp1VFkxMTlxWU1sc1o0dWR6VHJ1WXNqQTFnVE9MeXE3eW1MLWRmcVR2NmJxRFFuaGhyWmg1aFptWl94ZzdPRlEyN3RLVTFmdmp6bDJ2cXQzN2F1MElRNk1qWkRmNTRfTjNtMXZMVTNCUUJQYzRiWWpEaDZ0OVV3QnhtbF9wYldNVy1GRkVZWmZZaDh6aTBBN1RpQkJFOGFGMjF6VXRkYXNZdw?oc=5",
+     "cifra": 41,
+     "texto": "41 fallecid",
+     "diferencia": 64,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "piura-lepto-casos",
+   "indicador": "Casos de leptospirosis 2026 (probables y confirmados)",
+   "departamento": "Piura",
+   "tema": "leptospir",
+   "clave": "casos",
+   "valor": 3280,
+   "corte": "2026-10-31",
+   "fuente": "CDC-MINSA (SE 43)",
+   "via": "La República, 09/11/2026",
+   "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261205-0967",
+     "fecha": "2026-12-05",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 Con este deceso en el hospital de Sullana, la región Piura alcanza 23 muertes y supera los 23,000 casos confirmados de dengue, escenario al que se suman cerca de 3,700 diagnósticos de leptospirosis.",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUExJMkIwdnJZQUE1Y0xDUHFOb3lncjR0bGVhWWk4akJkSmlUdjZRdkp6dFRBa0o1TUlXLTcySjkteVhVOHR6anZZd1M4Nk1CWE1iY1E2aVJpTlhKRlZiV2pxYmJvOWpjNUl0ajZsU1BDR3dDNGtNTGJDdnAtNDRWb1U1aU1nM2RZanFncnFqRGU3dnltN0huQlBZbEtORGJ0VDV6TVhSckJ5NnVJM21Qa0RoaHMtNVRuMWMydFBuLWpvMTNxWWNQVHQ0SGNKYzRNYTI5TmpNRGdYeHJLWnRzUGVEaWk?oc=5",
+     "cifra": 23000,
+     "texto": "23,000 casos",
+     "diferencia": 601,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "piura-lepto-fallecidos",
+   "indicador": "Fallecidos por leptospirosis 2026",
+   "departamento": "Piura",
+   "tema": "leptospir",
+   "clave": "fallecid|muert|decesos",
+   "valor": 9,
+   "corte": "2026-10-31",
+   "fuente": "CDC-MINSA (SE 43)",
+   "via": "La República, 09/11/2026",
+   "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261205-0967",
+     "fecha": "2026-12-05",
+     "medio": "Facebook",
+     "titulo": "🔴🔵 Con este deceso en el hospital de Sullana, la región Piura alcanza 23 muertes y supera los 23,000 casos confirmados de dengue, escenario al que se suman cerca de 3,700 diagnósticos de leptospirosis.",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUExJMkIwdnJZQUE1Y0xDUHFOb3lncjR0bGVhWWk4akJkSmlUdjZRdkp6dFRBa0o1TUlXLTcySjkteVhVOHR6anZZd1M4Nk1CWE1iY1E2aVJpTlhKRlZiV2pxYmJvOWpjNUl0ajZsU1BDR3dDNGtNTGJDdnAtNDRWb1U1aU1nM2RZanFncnFqRGU3dnltN0huQlBZbEtORGJ0VDV6TVhSckJ5NnVJM21Qa0RoaHMtNVRuMWMydFBuLWpvMTNxWWNQVHQ0SGNKYzRNYTI5TmpNRGdYeHJLWnRzUGVEaWk?oc=5",
+     "cifra": 23,
+     "texto": "23 muert",
+     "diferencia": 156,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "piura-distritos-emergencia",
+   "indicador": "Distritos en estado de emergencia por El Niño (D.S. 149-2026-PCM)",
+   "departamento": "Piura",
+   "tema": "emergencia",
+   "clave": "distritos",
+   "valor": 65,
+   "corte": "2026-11-03",
+   "fuente": "El Peruano, D.S. N.° 149-2026-PCM (60 días)",
+   "via": "conteo del anexo según Sol TV",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2571017-4",
+   "referenciaVencida": true,
+   "afirmaciones": []
+  },
+  {
+   "id": "peru-distritos-emergencia",
+   "indicador": "Distritos en emergencia en el país (D.S. 149-2026-PCM)",
+   "departamento": "*",
+   "tema": "emergencia",
+   "clave": "distritos",
+   "valor": 1380,
+   "corte": "2026-11-03",
+   "fuente": "El Peruano, D.S. N.° 149-2026-PCM",
+   "via": "La República (Sol TV cuenta 1363: revisar el anexo)",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2571017-4",
+   "referenciaVencida": true,
+   "afirmaciones": []
+  },
+  {
+   "id": "peru-dengue-fallecidos",
+   "indicador": "Fallecidos por dengue en el país 2026",
+   "departamento": "*",
+   "tema": "dengue",
+   "clave": "fallecid|muert|decesos",
+   "valor": 101,
+   "corte": "2026-10-31",
+   "fuente": "MINSA (SE 43)",
+   "via": "La República, 07/11/2026",
+   "url": "https://larepublica.pe/sociedad/2026/11/07/peru-supera-los-100-muertos-por-dengue-cifra-va-en-aumento-y-casi-duplica-los-registros-de-2025-202825",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261205-0973",
+     "fecha": "2026-12-05",
+     "medio": "Perú 21",
+     "titulo": "Lambayeque registra 59 muertes por dengue y encabeza cifras a nivel nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOHpmQkp0ekxmQXp4cWdmWGdmeWV3RE05cEh4eEhZSklrckVRdmJEMU1wNTBlS0pYWmRLeGlEWEl1UkREZmphSVZUZDdTdW5tTDF2bDk3UENnOXVlU2tOQm43NllESVJZWHpOY2NoUWZxVlRfeWdZZElyR3pGZEdEZDlPOW1xc2p0NWFR?oc=5",
+     "cifra": 59,
+     "texto": "59 muert",
+     "diferencia": -42,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261120-1976",
+     "fecha": "2026-11-20",
+     "medio": "Trujillo en Línea",
+     "titulo": "La Libertad: suma a 22 muertes por dengue y es la segunda región con más decesos en el país",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRThOQlVpVUFnZjVreC1QeER4VVRXYUhiZmhjZEx1bXhDVkxleDhUZ2wzbzZEN3BoWkJSZGVzTVgzU1VUaFp1Tzlhb2FCTU5tdDdDRHpNOGI1NTVZcWRPdjRJdTJZYXBjeUFjc05jemhqaXdodFRTa2tVQ2JHcDlQbFFtd0NpRWdMcFF3NDEwRkFxdmxNVEkxMXpYMzNIQ19mSElwa0VWOVYyY3NmbVAyZmwyb1ZCbi1DaDJDX2QzaHY5bUxjXy1KaERUTTgwZjRsRjVHa2ludGZxNVk?oc=5",
+     "cifra": 22,
+     "texto": "22 muert",
+     "diferencia": -78,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "peru-lepto-fallecidos",
+   "indicador": "Fallecidos por leptospirosis en el país 2026",
+   "departamento": "*",
+   "tema": "leptospir",
+   "clave": "fallecid|muert|decesos",
+   "valor": 54,
+   "corte": "2026-10-31",
+   "fuente": "CDC-MINSA (SE 43)",
+   "via": "La República, 09/11/2026",
+   "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448",
+   "referenciaVencida": true,
+   "afirmaciones": []
+  },
+  {
+   "id": "peru-lepto-casos",
+   "indicador": "Casos de leptospirosis en el país 2026",
+   "departamento": "*",
+   "tema": "leptospir",
+   "clave": "casos",
+   "valor": 15518,
+   "corte": "2026-10-31",
+   "fuente": "CDC-MINSA (SE 43)",
+   "via": "La República, 09/11/2026",
+   "url": "https://larepublica.pe/sociedad/2026/11/09/leptospirosis-aumenta-109-en-peru-y-deja-54-muertos-en-lo-que-va-de-2026-497448",
+   "referenciaVencida": true,
+   "afirmaciones": []
+  },
+  {
+   "id": "lalibertad-dengue-casos",
+   "indicador": "Casos de dengue 2026",
+   "departamento": "La Libertad",
+   "tema": "dengue",
+   "clave": "casos",
+   "valor": 17953,
+   "corte": "2026-10-31",
+   "fuente": "MINSA – Sala Situacional (SE 43)",
+   "via": "El Búho, 09/11/2026",
+   "url": "https://elbuho.pe/?p=442404",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261210-0344",
+     "fecha": "2026-12-10",
+     "medio": "Macronorte",
+     "titulo": "Minsa reporta 19 980 casos de dengue confirmados en La Libertad",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY05FUTJNcWtKMVZlMlVVYWZGbE1yZ21tVTFxVWY5YkdCRUVva2RMUkFpOHZFTTdTSXdoU18zMHMzd1ZwZFhOZWk1OGtWLVBtdFBQV01felNTMFRoS0tsRHB5c1B4T2tPZWozNTRlZ3Y2ejVOV2dlcjRxaXlLSUFCeUV3VDFROVNfNGR2N3d2ZE9wbHlicFRhcGpYcksyZw?oc=5",
+     "cifra": 19980,
+     "texto": "19 980 casos",
+     "diferencia": 11,
+     "estado": "cercana"
+    },
+    {
+     "id": "USF-N-261206-0851",
+     "fecha": "2026-12-06",
+     "medio": "Facebook",
+     "titulo": "El Búho.pe. . PASÓ EN EL PERÚ | La Libertad: hospitales colapsados y el dengue sigue avanzando antes de las lluvias La Libertad enfrenta una crisis sanitaria: hospitales colapsados, camas UCI insuficientes y 15,257 casos positivos de dengue registrados hasta noviembre. La Defensoría del Pueblo advierte que la infraestructura de salud está en situación crítica, incluso antes de comenzar las lluvias asociadas al Fenómeno El Niño. 📌 Programa de la Red de Medios Regionales del Perú",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZTdybm96ZndHYnVZZ0twQkVuOWs4cnJxcngxazBtZkhuWEFhV3NxUFpSaDNSRmxEWG5uRlVWRDlNMXowRU5wdEs4T3piejhRMXU4VDMwaHJ6S21VVkl1Z1EyR3J1T29KYnZadS1URG1lN0NLQllyeUhoUHJkYXY0SG1fSzBya0RBbF9HTk1BZlYyc3c1RFpYOElDTXhjN3Z6NzJLUkY1aERHTTEzZXRiMXNoRGRCMGp2WHBSbTVVTkN6QXVWaV9sajZkbWRteEYyV1oxQmZMQXE5UE5pNnoyUUszVVk?oc=5",
+     "cifra": 15257,
+     "texto": "15,257 casos",
+     "diferencia": -15,
+     "estado": "cercana"
+    },
+    {
+     "id": "USF-N-261204-1011",
+     "fecha": "2026-12-04",
+     "medio": "Canal N",
+     "titulo": "Decano del Colegio Médico de La Libertad: En Trujillo hay aproximadamente 28 mil casos de dengue y 29 fallecidos",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTjhNcEdWNTc0LWRMdlV5SE1MTDN6YmZvRXVTV2NaQkdWWXM3UmhPc1dMcFdWbE0xSmNPZjE5VFFCemZ0Zk9UMFNPbVNfZkFFZHgxTi0yVU9uX1BkUEoxS09GbkxDelFnNnk5WmV4TmtWRWZMTFhuQjVCVUcwVWNZLVdpTEE4MlVLLU1JUEpCa3cwSUU0UDRVYnlrbUZ4RElzWkVBczctczk4cDREQ0pyVnJaVmhwbWx2V3FEczdsQnEtTXhpczh0cklPanE?oc=5",
+     "cifra": 28000,
+     "texto": "28 mil casos",
+     "diferencia": 56,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261130-1267",
+     "fecha": "2026-11-30",
+     "medio": "Canal N",
+     "titulo": "Dengue: La Libertad supera los 10 mil casos notificados y Lambayeque registra más de 9 mil",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN05WbmNsMlZ5TmNKZFpBYkRrNmlnaXJieUxEVFZ2NGswTUNYOGpZeDFUYWVfanFsUG5fRjFjc001enR5NTVkQ0I5ZWI3S1J0NjFJeG5NZ19mcmZRWnVHaHVBUFNfYWlVWk40UEZqa0kyUzZwaXlad3VlU1pZTmdwaWwyUVh1NmJfM1NJWUlqcEpvc0tYbG40OWx0dTMwWVBTaVI4RVVPbl8zUnBpYTZkcGRxNzBNdWc?oc=5",
+     "cifra": 10000,
+     "texto": "10 mil casos",
+     "diferencia": -44,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261123-1791",
+     "fecha": "2026-11-23",
+     "medio": "Facebook",
+     "titulo": "Exitosa Noticias. . 🔴🔵 #HablemosClaro💬💬 | La Libertad enfrenta una preocupante situación por el dengue, con más de 33 mil casos reportados en la región. La alta demanda de atención ha generado saturación en los centros de salud, mientras pacientes piden respuestas urgentes de las autoridades ante la emergencia sanitaria. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcHI5d0J0eGx6OTZCcmRMZzBIaUtyMlVYVWlrMHotYnl4WU9WUnNLWjRBbFc1VkYxUUtYYXY0d2pEbUZZWDh5MXc0UFhXVjV5Zk1LZS12aVltS3A0a255LWhJZUI0N3F5OVdzYUQ3NFFwb0U5cTd1d2RENHFsSlFjTkh5ZTNrYXVJUnVsMVVrY2NCZWZQRWFjSjJUcWx0OGdKd3ZnQ29tWnJpWTRyWk9SLTJFdk5fSWhRZFY2cmIwdXZ4YzBJQU9KV3V4TXpnWVlka1hoMHViTEZ3WUxQWDBIVVpTbzlzdw?oc=5",
+     "cifra": 33000,
+     "texto": "33 mil casos",
+     "diferencia": 84,
+     "estado": "difiere"
+    }
+   ]
+  },
+  {
+   "id": "lalibertad-dengue-fallecidos",
+   "indicador": "Fallecidos por dengue 2026 (Geresa: 5 confirmados y 5 en investigación)",
+   "departamento": "La Libertad",
+   "tema": "dengue",
+   "clave": "fallecid|muert|decesos",
+   "valor": 7,
+   "corte": "2026-10-31",
+   "fuente": "MINSA – Sala Situacional (SE 43)",
+   "via": "El Búho, 09/11/2026",
+   "url": "https://elbuho.pe/?p=442404",
+   "referenciaVencida": true,
+   "afirmaciones": [
+    {
+     "id": "USF-N-261204-1011",
+     "fecha": "2026-12-04",
+     "medio": "Canal N",
+     "titulo": "Decano del Colegio Médico de La Libertad: En Trujillo hay aproximadamente 28 mil casos de dengue y 29 fallecidos",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTjhNcEdWNTc0LWRMdlV5SE1MTDN6YmZvRXVTV2NaQkdWWXM3UmhPc1dMcFdWbE0xSmNPZjE5VFFCemZ0Zk9UMFNPbVNfZkFFZHgxTi0yVU9uX1BkUEoxS09GbkxDelFnNnk5WmV4TmtWRWZMTFhuQjVCVUcwVWNZLVdpTEE4MlVLLU1JUEpCa3cwSUU0UDRVYnlrbUZ4RElzWkVBczctczk4cDREQ0pyVnJaVmhwbWx2V3FEczdsQnEtTXhpczh0cklPanE?oc=5",
+     "cifra": 29,
+     "texto": "29 fallecid",
+     "diferencia": 314,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261120-1976",
+     "fecha": "2026-11-20",
+     "medio": "Trujillo en Línea",
+     "titulo": "La Libertad: suma a 22 muertes por dengue y es la segunda región con más decesos en el país",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRThOQlVpVUFnZjVreC1QeER4VVRXYUhiZmhjZEx1bXhDVkxleDhUZ2wzbzZEN3BoWkJSZGVzTVgzU1VUaFp1Tzlhb2FCTU5tdDdDRHpNOGI1NTVZcWRPdjRJdTJZYXBjeUFjc05jemhqaXdodFRTa2tVQ2JHcDlQbFFtd0NpRWdMcFF3NDEwRkFxdmxNVEkxMXpYMzNIQ19mSElwa0VWOVYyY3NmbVAyZmwyb1ZCbi1DaDJDX2QzaHY5bUxjXy1KaERUTTgwZjRsRjVHa2ludGZxNVk?oc=5",
+     "cifra": 22,
+     "texto": "22 muert",
+     "diferencia": 214,
+     "estado": "difiere"
+    },
+    {
+     "id": "USF-N-261120-1978",
+     "fecha": "2026-11-20",
+     "medio": "La República",
+     "titulo": "\"No hay camas ni sombra, esperamos al sol\": centros de salud de Trujillo colapsan ante ola de dengue que ya deja 13 muertos en La Libertad",
+     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOd2c3czJCdDZ0TmJEQlRyME9rb0hJcnIxbVVycGVDazMtXzdmZnNTbVcyTTdLbWlYV3NUX2c0dDJGbHY5cDRlcTNERkRiNVozTjRpYm5XNjVsQzFUd3hfdEREbjZROWxkc2YtY0JtVjhQRWNGb1pBZl85MUotSVBXRVduNFFrUXdhX3J2Y1lBT0syRnVmUF9qSkFPNDVLaGg2Wm9wWnNQSHR5MzVaZ29tVzk0Zm5YY1d6RGJ2eVJWZDluQkV2RHZMWHdjdkVpUVRFWmJTSEdUNU51TTR2aE5ObXduQmJ6bjg3NUpqbTFIZ1RxVUxWbGZLQWpnOGNpTHpKVm1WNTREelVDVkNMM2pHWklR0gGXAkFVX3lxTE5EOXVfSmNtVTBZakktWHRybHZJSG8xRHlXRVE4amtySkhwNDVpRFJ5MmNsd1JGQWVPMkIyM0RqckFGQjU1Nmk5YXhyQ3FLUXBHQ0JBRzdDc1AzckN6QVRLbW5WWWRKeVRnMTh6MW9veEVqZmJjVlhaVmNRanBIMm5kWV8zZGQySjNaanpOTmQzSjExT1ZwejF0NmlXeTRlVl84MVVoZ0FuWXE4Qmw5UWJOMHJfZHd2UFg1YzhXeGlNVmp6VWl6SDZFcWhYemFVWmpEdFZ0Ry14dXJFcFI3OEN4VjNvZ3Z3NXA2cFpfS1NXS2UyU2l4N2VCYVJ4ZllLVGVDLS1GT1pleDUzZWpQbFpURUI3enBPVQ?oc=5",
+     "cifra": 13,
+     "texto": "13 muert",
+     "diferencia": 86,
+     "estado": "difiere"
+    }
+   ]
+  }
+ ],
+ "sinReferencia": [
+  {
+   "id": "USF-N-261212-0002",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Diario Correo",
+   "texto": "124 litros",
+   "titulo": "Paita colapsa con lluvia de 124 litros por metro cuadrado"
+  },
+  {
+   "id": "USF-N-261212-0045",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Facebook",
+   "texto": "90 damnificad",
+   "titulo": "🔴🔵 Las intensas lluvias en Lambayeque provocaron el colapso del puente Tarata, en Olmos, y dejaron aislados a cerca de 5.000 pobladores de cinco caseríos. La emergencia también ocasionó daños en viviendas, caminos y accesos. El COER reportó 90 damnificados y 800 familias afectadas, mientras las autoridades atienden las zonas perjudicadas por las precipitaciones. Más información en: https://www.exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261212-0045",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Facebook",
+   "texto": "800 familias",
+   "titulo": "🔴🔵 Las intensas lluvias en Lambayeque provocaron el colapso del puente Tarata, en Olmos, y dejaron aislados a cerca de 5.000 pobladores de cinco caseríos. La emergencia también ocasionó daños en viviendas, caminos y accesos. El COER reportó 90 damnificados y 800 familias afectadas, mientras las autoridades atienden las zonas perjudicadas por las precipitaciones. Más información en: https://www.exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261212-0065",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Facebook",
+   "texto": "52 mil personas",
+   "titulo": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Rafael Macedo, jefe regional de Gestión del Riesgo de Desastres y coordinador COER del Gobierno Regional de Áncash, señaló que su región cuenta con carpas que funcionarían ante eventuales lluvias así como albergues en el sector del Señor de la Soledad. Además, enfatizó que un aproximado de 52 mil personas serían afectadas tras eventuales activaciones que quebradas de las cuales 7 mil resultarían damnificados. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261212-0065",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Facebook",
+   "texto": "7 mil resultarían damnificad",
+   "titulo": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Rafael Macedo, jefe regional de Gestión del Riesgo de Desastres y coordinador COER del Gobierno Regional de Áncash, señaló que su región cuenta con carpas que funcionarían ante eventuales lluvias así como albergues en el sector del Señor de la Soledad. Además, enfatizó que un aproximado de 52 mil personas serían afectadas tras eventuales activaciones que quebradas de las cuales 7 mil resultarían damnificados. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261212-0081",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "soltv peru",
+   "texto": "284 familias",
+   "titulo": "Paita: lluvias dejan 284 familias damnificadas y 12.346 afectadas"
+  },
+  {
+   "id": "USF-N-261212-0081",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "soltv peru",
+   "texto": "12.346 afectad",
+   "titulo": "Paita: lluvias dejan 284 familias damnificadas y 12.346 afectadas"
+  },
+  {
+   "id": "USF-N-261212-0103",
+   "fecha": "2026-12-12",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Agencia Andina",
+   "texto": "142.8 litros",
+   "titulo": "Piura soportó lluvia de extrema intensidad que alcanzó los 142.8 litros por metro cuadrado"
+  },
+  {
+   "id": "USF-N-261211-0107",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Cajamarca"
+   ],
+   "medio": "Agencia Andina",
+   "texto": "1,400 casos",
+   "titulo": "Cajamarca supera los 1,400 casos de dengue y registra dos fallecidos por esta enfermedad"
+  },
+  {
+   "id": "USF-N-261211-0114",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "La República",
+   "texto": "150.4 mm",
+   "titulo": "Piura soportó lluvia extrema de 150.4 mm en 24 horas: agua alcanzó hasta dos metros de altura, inundó urbanizaciones y provocó colapso de viviendas"
+  },
+  {
+   "id": "USF-N-261211-0145",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Cosmos Televisión",
+   "texto": "10 viviendas",
+   "titulo": "Piura: deslizamiento sepulta 10 viviendas en Ayabaca y deja un fallecido"
+  },
+  {
+   "id": "USF-N-261211-0154",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Cajamarca"
+   ],
+   "medio": "RCR Peru",
+   "texto": "1,431 CASOS",
+   "titulo": "CAJAMARCA REPORTA A LA FECHA 1,431 CASOS DE DENGUE Y DOS FALLECIDOS"
+  },
+  {
+   "id": "USF-N-261211-0159",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Lima"
+   ],
+   "medio": "El Popular",
+   "texto": "10 distritos",
+   "titulo": "ATENCIÓN | Lima enfrenta RIESGO EXTREMO DE INUNDACIONES en 10 distritos: revisa aquí qué zonas están bajo ALTERA ROJA"
+  },
+  {
+   "id": "USF-N-261211-0167",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "RPP Noticias",
+   "texto": "10 viviendas",
+   "titulo": "Piura: lluvias provocaron deslizamiento que sepultó 10 viviendas en un caserío de Ayabaca, informa Indeci"
+  },
+  {
+   "id": "USF-N-261211-0177",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Facebook",
+   "texto": "15 viviendas",
+   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Carlos Falla, alcalde de Motupe (Lambayeque), informó que al menos 15 viviendas colapsaron debido a las intensas lluvias que afectan el distrito. Asimismo, reportó daños en infraestructura pública y pidió atención ante la emergencia. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261211-0192",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "RPP Noticias",
+   "texto": "150.4 mm",
+   "titulo": "Piura soportó la lluvia más fuerte del año: estación de Miraflores reportó impresionantes 150.4 mm"
+  },
+  {
+   "id": "USF-N-261211-0201",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Perú 21",
+   "texto": "142.8 litros",
+   "titulo": "Piura soportó lluvia extrema de 142.8 litros por metro cuadrado: quebradas se desbordaron"
+  },
+  {
+   "id": "USF-N-261211-0205",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Diario El Tiempo Piura",
+   "texto": "150.4 mm",
+   "titulo": "Senamhi: Piura soportó un día «extremadamente lluvioso» con acumulados de hasta 150.4 mm en Castilla"
+  },
+  {
+   "id": "USF-N-261211-0209",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Ancash Noticias",
+   "texto": "13 casos",
+   "titulo": "Hospital de Huaraz reporta 13 casos de dengue importado; cinco siguen internados"
+  },
+  {
+   "id": "USF-N-261211-0226",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Radio RSD",
+   "texto": "3 nuevas muert",
+   "titulo": "LO ÚLTIMO | Se reportan 3 nuevas muertes por dengue en Áncash"
+  },
+  {
+   "id": "USF-N-261211-0240",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Facebook",
+   "texto": "40 familias",
+   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | La emergencia por las intensas lluvias continúa en Piura. En el distrito de La Unión, más de 40 familias resultaron afectadas por las inundaciones. Los vecinos denuncian que la municipalidad no acude a brindarles ayuda y piden atención urgente ante la acumulación de agua. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261211-0245",
+   "fecha": "2026-12-11",
+   "departamentos": [
+    "Cajamarca"
+   ],
+   "medio": "soltv peru",
+   "texto": "2.400 casos",
+   "titulo": "Cajamarca supera los 2.400 casos de dengue; Jaén y San Ignacio son las provincias más afectadas"
+  },
+  {
+   "id": "USF-N-261210-0340",
+   "fecha": "2026-12-10",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Ancash Noticias",
+   "texto": "25 viviendas",
+   "titulo": "Huaraz: lluvias intensas dejan 25 viviendas afectadas y tres inhabitables en diez sectores"
+  },
+  {
+   "id": "USF-N-261210-0370",
+   "fecha": "2026-12-10",
+   "departamentos": [
+    "La Libertad"
+   ],
+   "medio": "Macronorte",
+   "texto": "8 distritos",
+   "titulo": "SAMU Ascope fortalece la atención de emergencias en los 8 distritos en la lucha contra el dengue"
+  },
+  {
+   "id": "USF-N-261210-0411",
+   "fecha": "2026-12-10",
+   "departamentos": [
+    "La Libertad"
+   ],
+   "medio": "Rumbo Minero",
+   "texto": "10,000 personas",
+   "titulo": "Ferreyros inaugura centro de salud en La Libertad a través de Obra por Impuestos para 10,000 personas"
+  },
+  {
+   "id": "USF-N-261210-0482",
+   "fecha": "2026-12-10",
+   "departamentos": [
+    "Tumbes"
+   ],
+   "medio": "Facebook",
+   "texto": "500 familias",
+   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, el alcalde del distrito tumbesino de Papayal, Elmer Saavedra Reyes, precisó que en su jurisdicción hay más de 500 familias afectadas por las lluvias intensas y más de 1000 se registran en toda la provincia de Zarumilla. Indicó que no hay familias aisladas por inundaciones y que la mayoría de los perjudicados son agricultores. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261208-0668",
+   "fecha": "2026-12-08",
+   "departamentos": [
+    "Piura",
+    "Lambayeque"
+   ],
+   "medio": "Agencia Andina",
+   "texto": "118.7 litros",
+   "titulo": "Lambayeque y Piura registraron acumulados de lluvia de 118.7 litros por metro cuadrado"
+  },
+  {
+   "id": "USF-N-261208-0690",
+   "fecha": "2026-12-08",
+   "departamentos": [
+    "Lima"
+   ],
+   "medio": "RPP Noticias",
+   "texto": "126 000 casos",
+   "titulo": "Dengue en Lima: Colegio Médico del Perú proyecta pico de 126 000 casos para mediados de enero"
+  },
+  {
+   "id": "USF-N-261207-0713",
+   "fecha": "2026-12-07",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Noticias Piura 3.0",
+   "texto": "46.9 mm",
+   "titulo": "Lluvias intensas azotan en Piura: Morropón lidera con 46.9 mm"
+  },
+  {
+   "id": "USF-N-261206-0867",
+   "fecha": "2026-12-06",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "El Comercio Perú",
+   "texto": "17 zonas afectad",
+   "titulo": "Piura afronta la segunda vuelta regional con al menos 17 zonas afectadas por las lluvias y locales de votación reasignados"
+  },
+  {
+   "id": "USF-N-261206-0877",
+   "fecha": "2026-12-06",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "RPP Noticias (sección Lambayeque / RPP Chiclayo)",
+   "texto": "150 damnificad",
+   "titulo": "Lambayeque: lluvias y desbordes de ríos y quebradas dejan unos 150 damnificados y 400 viviendas afectadas en Jayanca"
+  },
+  {
+   "id": "USF-N-261206-0877",
+   "fecha": "2026-12-06",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "RPP Noticias (sección Lambayeque / RPP Chiclayo)",
+   "texto": "400 viviendas",
+   "titulo": "Lambayeque: lluvias y desbordes de ríos y quebradas dejan unos 150 damnificados y 400 viviendas afectadas en Jayanca"
+  },
+  {
+   "id": "USF-N-261205-0909",
+   "fecha": "2026-12-05",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "La República",
+   "texto": "25 familias",
+   "titulo": "Lambayeque: 25 familias damnificadas tras desborde del río Salas en caserío de Jayanca"
+  },
+  {
+   "id": "USF-N-261205-0915",
+   "fecha": "2026-12-05",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Agencia Andina",
+   "texto": "25 damnificad",
+   "titulo": "Lambayeque: desborde del río Salas deja alrededor de 25 damnificados en Nuevo Dinamarca"
+  },
+  {
+   "id": "USF-N-261205-0918",
+   "fecha": "2026-12-05",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Norte Sostenible",
+   "texto": "100 mm",
+   "titulo": "Piura soporta otra lluvia torrencial: más de 100 mm, según Senamhi [FOTOS]"
+  },
+  {
+   "id": "USF-N-261205-0919",
+   "fecha": "2026-12-05",
+   "departamentos": [
+    "Tumbes"
+   ],
+   "medio": "Crónica Viva",
+   "texto": "143.9 mm",
+   "titulo": "Puerto Pizarro registra 143.9 mm de lluvia en 14 horas; río Tumbes supera el umbral rojo"
+  },
+  {
+   "id": "USF-N-261205-0949",
+   "fecha": "2026-12-05",
+   "departamentos": [
+    "Tumbes",
+    "Piura"
+   ],
+   "medio": "Crónica Viva",
+   "texto": "90.8 mm",
+   "titulo": "Lluvias en Piura y Tumbes: Senamhi reporta hasta 90.8 mm de agua en regiones del norte"
+  },
+  {
+   "id": "USF-N-261205-0969",
+   "fecha": "2026-12-05",
+   "departamentos": [
+    "La Libertad"
+   ],
+   "medio": "La República",
+   "texto": "4 personas",
+   "titulo": "La Libertad: Quién ordenó asesinar a ‘Ares’, investigado por secuestro de empresario y asesinato de 4 personas"
+  },
+  {
+   "id": "USF-N-261204-0984",
+   "fecha": "2026-12-04",
+   "departamentos": [
+    "Tumbes",
+    "Piura"
+   ],
+   "medio": "Facebook",
+   "texto": "80 mm",
+   "titulo": "🔴🔵 Esta tarde, Piura registró una lluvia torrencial que alertó a la población de distintos sectores de la región norteña. El Senamhi advirtió que, junto a Tumbes, precipitaciones podrían dejar acumulados de 80 mm o más esta noche y la madrugada del sábado 5 de diciembre. 🌐Más información en: https://www.exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261204-1054",
+   "fecha": "2026-12-04",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Gestión",
+   "texto": "300 familias",
+   "titulo": "Lluvias en Lambayeque: más de 300 familias en peligro ante activación de quebradas"
+  },
+  {
+   "id": "USF-N-261203-1061",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "La República",
+   "texto": "947 damnificad",
+   "titulo": "Inundación en Piura deja 947 damnificados y 539 viviendas inhabitables por lluvias intensas"
+  },
+  {
+   "id": "USF-N-261203-1061",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "La República",
+   "texto": "539 viviendas",
+   "titulo": "Inundación en Piura deja 947 damnificados y 539 viviendas inhabitables por lluvias intensas"
+  },
+  {
+   "id": "USF-N-261203-1067",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Agencia Andina",
+   "texto": "947 damnificad",
+   "titulo": "El Niño: inundación en Piura ha dejado 947 damnificados y 539 viviendas inhabitables"
+  },
+  {
+   "id": "USF-N-261203-1067",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Agencia Andina",
+   "texto": "539 viviendas",
+   "titulo": "El Niño: inundación en Piura ha dejado 947 damnificados y 539 viviendas inhabitables"
+  },
+  {
+   "id": "USF-N-261203-1083",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Agencia Andina",
+   "texto": "312,000 afectad",
+   "titulo": "Piura: más de 312,000 afectados por fallas del sistema de agua provocadas por las lluvias"
+  },
+  {
+   "id": "USF-N-261203-1105",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Infobae",
+   "texto": "1.000 damnificad",
+   "titulo": "Fenómeno El Niño golpea Piura: Casi 1.000 damnificados y más de 500 viviendas inhabitables tras las inundaciones"
+  },
+  {
+   "id": "USF-N-261203-1105",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Infobae",
+   "texto": "500 viviendas",
+   "titulo": "Fenómeno El Niño golpea Piura: Casi 1.000 damnificados y más de 500 viviendas inhabitables tras las inundaciones"
+  },
+  {
+   "id": "USF-N-261203-1107",
+   "fecha": "2026-12-03",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Radio RSD",
+   "texto": "5 viviendas",
+   "titulo": "Áncash: lluvias y huaico afectan 5 viviendas y servicio de agua potable en Carhuaz"
+  },
+  {
+   "id": "USF-N-261202-1164",
+   "fecha": "2026-12-02",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "La República",
+   "texto": "120 viviendas",
+   "titulo": "Piura: reportan 120 viviendas afectadas por lluvias en Sullana y denuncian que motobombas no funcionaban"
+  },
+  {
+   "id": "USF-N-261201-1197",
+   "fecha": "2026-12-01",
+   "departamentos": [
+    "La Libertad"
+   ],
+   "medio": "Diario Correo",
+   "texto": "3,500 viviendas",
+   "titulo": "La Libertad: Fumigan más de 3,500 viviendas en la provincia de Virú para frenar el avance del dengue"
+  },
+  {
+   "id": "USF-N-261201-1219",
+   "fecha": "2026-12-01",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "El Comercio Perú",
+   "texto": "20 viviendas",
+   "titulo": "Lluvias en Piura: mercadillo de Sullana queda inundado y colapsan 20 viviendas en La Molina 2"
+  },
+  {
+   "id": "USF-N-261130-1244",
+   "fecha": "2026-11-30",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Ancash Noticias",
+   "texto": "26 casos",
+   "titulo": "Huaraz: Hospital Víctor Ramos Guardia reporta 26 casos de VIH en pacientes desde los 16 años"
+  },
+  {
+   "id": "USF-N-261130-1272",
+   "fecha": "2026-11-30",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "RPP Noticias",
+   "texto": "1 000 casos",
+   "titulo": "Alarma en Áncash: Diresa advierte que la región registra casi 1 000 casos de dengue por semana"
+  },
+  {
+   "id": "USF-N-261129-1289",
+   "fecha": "2026-11-29",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Exitosa Noticias",
+   "texto": "2 200 litros",
+   "titulo": "Piura en emergencia: ministro Rafael Belaúnde Llosa anuncia arribo del B.A.P. Tacna a Paita con 2 200 litros de agua potable"
+  },
+  {
+   "id": "USF-N-261129-1292",
+   "fecha": "2026-11-29",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "El Peruano",
+   "texto": "18 mil litros",
+   "titulo": "B.A.P. Tacna llega a Paita con 18 mil litros de agua potable para afectados por El Niño"
+  },
+  {
+   "id": "USF-N-261129-1312",
+   "fecha": "2026-11-29",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Facebook",
+   "texto": "2 200 litros",
+   "titulo": "🔴🔵🚨 #EXCLUSIVO | En entrevista con Exitosa, el ministro de Defensa, Rafael Belaúnde Llosa, indicó que esta mañana arribó a Paita (Piura) el BAP Tacna con 2 200 litros de agua potable y medicamentos para atender a los damnificados y personas afectadas por las intensas lluvias en la región. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261128-1327",
+   "fecha": "2026-11-28",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Perú 21",
+   "texto": "18 mil litros",
+   "titulo": "Perú desplaza el segundo buque a Piura: B.A.P Tacna transporta 18 mil litros de agua para afectados por El Niño"
+  },
+  {
+   "id": "USF-N-261128-1357",
+   "fecha": "2026-11-28",
+   "departamentos": [
+    "Cajamarca"
+   ],
+   "medio": "La Rotativa",
+   "texto": "1.106 casos",
+   "titulo": "Dengue en Cajamarca: 1.106 casos y dos cuadros graves"
+  },
+  {
+   "id": "USF-N-261128-1362",
+   "fecha": "2026-11-28",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Infobae",
+   "texto": "18 mil litros",
+   "titulo": "Piura recibirá 18 mil litros de agua potable: segundo buque de la Marina navega hacia Paita para atender a los afectados"
+  },
+  {
+   "id": "USF-N-261128-1364",
+   "fecha": "2026-11-28",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "Exitosa Noticias",
+   "texto": "18 mil litros",
+   "titulo": "Damnificados en Piura: Gobierno traslada 18 mil litros de agua potable para familias afectadas por El Niño"
+  },
+  {
+   "id": "USF-N-261126-1510",
+   "fecha": "2026-11-26",
+   "departamentos": [
+    "Tumbes"
+   ],
+   "medio": "Ozono Televisión",
+   "texto": "10 horas inunda viviendas",
+   "titulo": "Tumbes: lluvia de 10 horas inunda viviendas"
+  },
+  {
+   "id": "USF-N-261125-1579",
+   "fecha": "2026-11-25",
+   "departamentos": [
+    "Tumbes",
+    "Piura"
+   ],
+   "medio": "Infobae",
+   "texto": "100 litros",
+   "titulo": "Piura y Tumbes tendrán entre hoy y mañana lluvias de hasta 100 litros por metro cuadrado, advierte el Senamhi"
+  },
+  {
+   "id": "USF-N-261124-1650",
+   "fecha": "2026-11-24",
+   "departamentos": [
+    "Cajamarca",
+    "Lambayeque"
+   ],
+   "medio": "Diario Correo",
+   "texto": "20.9 mm",
+   "titulo": "Lluvias en Cajamarca alcanzan los 20.9 mm en la cuenca Chancay-Lambayeque"
+  },
+  {
+   "id": "USF-N-261124-1678",
+   "fecha": "2026-11-24",
+   "departamentos": [
+    "Piura"
+   ],
+   "medio": "La República",
+   "texto": "134 litros",
+   "titulo": "Fenómeno El Niño: Piura soportó lluvias de hasta 134 litros por m² e inundaciones afectaron Tambogrande, Chulucanas y Paita"
+  },
+  {
+   "id": "USF-N-261123-1796",
+   "fecha": "2026-11-23",
+   "departamentos": [
+    "La Libertad"
+   ],
+   "medio": "Diario Correo",
+   "texto": "3,754 casos",
+   "titulo": "El dengue también golpea a Virú: 3,754 casos"
+  },
+  {
+   "id": "USF-N-261122-1827",
+   "fecha": "2026-11-22",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Facebook",
+   "texto": "38 distritos",
+   "titulo": "🔴🔵 #ExitosaPerú | La región Lambayeque registra hasta la fecha 41 fallecidos por dengue en medio de las condiciones del fenómeno El Niño. Además, se han registrado más de 18 mil contagios en 36 de los 38 distritos de la región; solo Cañaris e Incahuasi no reportan casos. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261120-1953",
+   "fecha": "2026-11-20",
+   "departamentos": [
+    "Tumbes"
+   ],
+   "medio": "Canal N",
+   "texto": "30 viviendas",
+   "titulo": "Río Zarumilla se desborda en Aguas Verdes: unas 30 viviendas fueron afectadas por la inundación"
+  },
+  {
+   "id": "USF-N-261119-1998",
+   "fecha": "2026-11-19",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Facebook",
+   "texto": "36 distritos",
+   "titulo": "🔵⚪️ Lambayeque registra 41 fallecidos y más de 18 mil casos de dengue, con 36 distritos en brote o epidemia. Las autoridades advierten que el fenómeno El Niño podría agravar la emergencia sanitaria. 📸 Foto: Difusión 📲 Visita nuestra página web: https://www.expreso.com.pe/"
+  },
+  {
+   "id": "USF-N-261119-2002",
+   "fecha": "2026-11-19",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Radio RSD",
+   "texto": "6 familias",
+   "titulo": "Áncash: entregan ayuda humanitaria a 6 familias afectadas por lluvias en Huaraz"
+  },
+  {
+   "id": "USF-N-261119-2016",
+   "fecha": "2026-11-19",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Willax",
+   "texto": "36 distritos",
+   "titulo": "Lambayeque: reportan 41 muertes por dengue y 36 distritos en alerta epidemiológica"
+  },
+  {
+   "id": "USF-N-261118-2060",
+   "fecha": "2026-11-18",
+   "departamentos": [
+    "Tumbes"
+   ],
+   "medio": "Facebook",
+   "texto": "300 familias",
+   "titulo": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | En diálogo con Exitosa, el alcalde de Pampas de Hospital (Tumbes), Fredy Rosales, alertó sobre las afectaciones provocadas por el incremento del caudal del río, que alcanzó el umbral rojo. La emergencia viene perjudicando la producción agrícola y a cerca de 300 familias del distrito. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
+  },
+  {
+   "id": "USF-N-261118-2076",
+   "fecha": "2026-11-18",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "RPP Noticias",
+   "texto": "83 casas afectad",
+   "titulo": "Áncash: COER reporta 83 casas afectadas y cuatro inhabitables por emergencias en lo que va de noviembre"
+  },
+  {
+   "id": "USF-N-261117-2118",
+   "fecha": "2026-11-17",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Ancash Noticias",
+   "texto": "10 viviendas",
+   "titulo": "Áncash: Granizada dañó 10 viviendas y afectó a 20 personas en Huari"
+  },
+  {
+   "id": "USF-N-261117-2118",
+   "fecha": "2026-11-17",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Ancash Noticias",
+   "texto": "20 personas",
+   "titulo": "Áncash: Granizada dañó 10 viviendas y afectó a 20 personas en Huari"
+  },
+  {
+   "id": "USF-N-261117-2134",
+   "fecha": "2026-11-17",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Radio RSD",
+   "texto": "10 viviendas",
+   "titulo": "Áncash: granizada afecta 10 viviendas de material rústico en Huari"
+  },
+  {
+   "id": "USF-N-261117-2170",
+   "fecha": "2026-11-17",
+   "departamentos": [
+    "Áncash"
+   ],
+   "medio": "Radio RSD",
+   "texto": "2 primeras muert",
+   "titulo": "DENGUE LETAL | Chimbote reporta sus 2 primeras muertes y Áncash acumula 7"
+  },
+  {
+   "id": "USF-N-261116-2202",
+   "fecha": "2026-11-16",
+   "departamentos": [
+    "Lambayeque"
+   ],
+   "medio": "Gestión",
+   "texto": "40 litros",
+   "titulo": "Fenómeno El Niño en Lambayeque: lluvias de 40 litros sorprenden a Olmos y Motupe"
+  }
+ ]
+}
