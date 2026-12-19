@@ -1,0 +1,24 @@
+{
+ "generado": "2026-12-19T18:41:45.291Z",
+ "estado": "bien",
+ "alertas": [],
+ "avisos": [],
+ "noticias": {
+  "ok": true,
+  "ultimaBuena": "2026-12-19T18:41:41.168Z",
+  "datosAl": "2026-12-19T18:41:41.168Z",
+  "fichas": 2541,
+  "anterior": 2325,
+  "fuentes": 93
+ },
+ "indeci": {
+  "ok": true,
+  "ultimaBuena": "2026-12-19T18:41:44.905Z",
+  "datosAl": "2026-12-19T18:41:44.905Z",
+  "reportes": 1955,
+  "anterior": 1955,
+  "distritos": 363,
+  "fallasSeguidas": 0,
+  "ultimoMensaje": "INDECI: 4 páginas, 0 reportes nuevos (0 leídos, 0 con falla); 1955 en el periodo; 443 filas; Perú: 3684 damnificados, 29048 afectados, 30 fallecidos."
+ }
+}
