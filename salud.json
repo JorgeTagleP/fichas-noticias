@@ -1,0 +1,26 @@
+{
+ "generado": "2026-12-26T20:42:35.014Z",
+ "estado": "alerta",
+ "alertas": [
+  "La lectura del INDECI falló 134 veces seguidas (INDECI: el portal no respondió (UND_ERR_CONNECT_TIMEOUT); se mantienen los datos de la lectura anterior.). Revisar si cambió el nombre de su cortafuegos (portal.indeci.gob.pe.P8853039083.fortiwebcloud.net) o su dirección."
+ ],
+ "avisos": [],
+ "noticias": {
+  "ok": true,
+  "ultimaBuena": "2026-12-26T20:41:47.440Z",
+  "datosAl": "2026-12-26T20:41:47.440Z",
+  "fichas": 2457,
+  "anterior": 2512,
+  "fuentes": 93
+ },
+ "indeci": {
+  "ok": false,
+  "ultimaBuena": "2026-12-21T21:41:47.929Z",
+  "datosAl": "2026-12-21T21:41:47.929Z",
+  "reportes": 2021,
+  "anterior": 2021,
+  "distritos": 370,
+  "fallasSeguidas": 134,
+  "ultimoMensaje": "INDECI: el portal no respondió (UND_ERR_CONNECT_TIMEOUT); se mantienen los datos de la lectura anterior."
+ }
+}
